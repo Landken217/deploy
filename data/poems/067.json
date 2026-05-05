@@ -1,0 +1,163 @@
+{
+  "id": "067",
+  "title": "示儿",
+  "dynasty": "",
+  "author": "",
+  "fullText": "死去元知万事空，但悲不见九州同。王师北定中原日，家祭无忘告乃翁。",
+  "sentences": [
+    "死去元知万事空，",
+    "但悲不见九州同。",
+    "王师北定中原日，",
+    "家祭无忘告乃翁。"
+  ],
+  "audioUrl": "./audio/reading/067.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/067/1.png",
+    "2": "./images/puzzle/067/2.png",
+    "3": "./images/puzzle/067/3.png",
+    "4": "./images/puzzle/067/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "死去元知万事空",
+        "但悲不见九州同",
+        "王师北定中原日",
+        "家祭无忘告乃翁"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《示儿》的作者是（）",
+          "options": [
+            "A. 陆游",
+            "B. 苏轼"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“元知”的意思是（）",
+          "options": [
+            "A. 本来就知道",
+            "B. 元宝"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“乃翁”指的是（）",
+          "options": [
+            "A. 你们的父亲",
+            "B. 你的爷爷"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "死去元知万事空",
+          "options": [
+            "A. 人死本来知道一切皆空",
+            "B. 人死之后什么都记得"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "但悲不见九州同",
+          "options": [
+            "A. 只悲伤没能见到国家统一",
+            "B. 只悲伤没有吃饱饭"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "王师北定中原日",
+          "options": [
+            "A. 朝廷军队收复中原之日",
+            "B. 敌人占领中原之日"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "家祭无忘告乃翁",
+          "options": [
+            "A. 家祭时不要忘记告诉我",
+            "B. 家祭时不要忘记吃饭"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：死去元知万（）空，但悲不见九（）同。王师北定中原（），家祭无忘告乃（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 至死不渝的爱国情怀",
+            "B. 对生活的满足"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现爱国的诗句是（）",
+          "options": [
+            "A. 王师北定中原日",
+            "B. 低头思故乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

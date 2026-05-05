@@ -1,0 +1,147 @@
+{
+  "id": "009",
+  "title": "静夜思",
+  "dynasty": "",
+  "author": "",
+  "fullText": "床前明月光，疑是地上霜。举头望明月，低头思故乡。",
+  "sentences": [
+    "床前明月光，",
+    "疑是地上霜。",
+    "举头望明月，",
+    "低头思故乡。"
+  ],
+  "audioUrl": "./audio/reading/009.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/009/1.png",
+    "2": "./images/puzzle/009/2.png",
+    "3": "./images/puzzle/009/3.png",
+    "4": "./images/puzzle/009/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "床前明月光",
+        "疑是地上霜",
+        "举头望明月",
+        "低头思故乡"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《静夜思》作者是（）",
+          "options": [
+            "A. 李绅",
+            "B. 李白"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“疑是地上霜”中“疑”的意思是（）",
+          "options": [
+            "A. 怀疑",
+            "B. 好像"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "床前明月光",
+          "options": [
+            "A. 床前洒满温暖的阳光",
+            "B. 床前洒满明亮的月光"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "疑是地上霜",
+          "options": [
+            "A. 好像是地上的雪花",
+            "B. 好像是地上的白霜"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "举头望明月",
+          "options": [
+            "A. 低头看着地上的影子",
+            "B. 抬头仰望明亮的月亮"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：床前明月（），疑是地上（）。举头望明（），低头思（）乡。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 赞美荷花",
+            "B. 思念家乡"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现思乡之情的诗句是（）",
+          "options": [
+            "A. 处处闻啼鸟",
+            "B. 低头思故乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

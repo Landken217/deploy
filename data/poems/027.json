@@ -1,0 +1,163 @@
+{
+  "id": "027",
+  "title": "所见",
+  "dynasty": "",
+  "author": "",
+  "fullText": "牧童骑黄牛，歌声振林樾。意欲捕鸣蝉，忽然闭口立。",
+  "sentences": [
+    "牧童骑黄牛，",
+    "歌声振林樾。",
+    "意欲捕鸣蝉，",
+    "忽然闭口立。"
+  ],
+  "audioUrl": "./audio/reading/027.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/027/1.png",
+    "2": "./images/puzzle/027/2.png",
+    "3": "./images/puzzle/027/3.png",
+    "4": "./images/puzzle/027/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "牧童骑黄牛",
+        "歌声振林樾",
+        "意欲捕鸣蝉",
+        "忽然闭口立"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《所见》的作者是（）",
+          "options": [
+            "A. 袁枚",
+            "B. 白居易"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 清"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“歌声振林樾”中“振”的意思是（）",
+          "options": [
+            "A. 震动、回荡",
+            "B. 停止"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“意欲捕鸣蝉”中“意欲”的意思是（）",
+          "options": [
+            "A. 想要",
+            "B. 已经"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "牧童骑黄牛",
+          "options": [
+            "A. 放牛的孩子骑着马",
+            "B. 放牛的孩子骑着黄牛"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "歌声振林樾",
+          "options": [
+            "A. 歌声在树林里回荡",
+            "B. 歌声在教室里回荡"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "意欲捕鸣蝉",
+          "options": [
+            "A. 想要捕捉鸣叫的知了",
+            "B. 想要捕捉飞舞的蝴蝶"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "忽然闭口立",
+          "options": [
+            "A. 忽然张开嘴巴唱歌",
+            "B. 忽然闭上嘴巴站着不动"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：牧童骑（），歌声（）林樾。意欲（）鸣蝉，忽然（）口立。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描写的是（）",
+          "options": [
+            "A. 牧童天真活泼的童趣",
+            "B. 农民劳作的辛苦"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现牧童可爱的诗句是（）",
+          "options": [
+            "A. 床前明月光",
+            "B. 忽然闭口立"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

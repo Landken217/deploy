@@ -1,0 +1,168 @@
+{
+  "id": "112",
+  "title": "浣溪沙",
+  "dynasty": "",
+  "author": "",
+  "fullText": "游蕲水清泉寺，寺临兰溪，溪水西流。山下兰芽短浸溪，松间沙路净无泥，萧萧暮雨子规啼。谁道人生无再少？门前流水尚能西！休将白发唱黄鸡。",
+  "sentences": [
+    "游蕲水清泉寺，寺临兰溪，溪水西流。",
+    "山下兰芽短浸溪，",
+    "松间沙路净无泥，",
+    "萧萧暮雨子规啼。",
+    "谁道人生无再少？",
+    "门前流水尚能西！",
+    "休将白发唱黄鸡。"
+  ],
+  "audioUrl": "./audio/reading/112.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/112/1.png",
+    "2": "./images/puzzle/112/2.png",
+    "3": "./images/puzzle/112/3.png",
+    "4": "./images/puzzle/112/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "山下兰芽短浸溪",
+        "松间沙路净无泥",
+        "萧萧暮雨子规啼",
+        "谁道人生无再少",
+        "门前流水尚能西",
+        "休将白发唱黄鸡"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首词作者是（）",
+          "options": [
+            "A. 苏轼",
+            "B. 黄庭坚"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“浸”的意思是（）",
+          "options": [
+            "A. 浸泡",
+            "B. 侵犯"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“休”的意思是（）",
+          "options": [
+            "A. 不要",
+            "B. 休息"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "山下兰芽短浸溪",
+          "options": [
+            "A. 山脚下兰草嫩芽，浅浅浸泡在溪水中",
+            "B. 兰草枯萎，溪水干涸"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "松间沙路净无泥",
+          "options": [
+            "A. 松林间的沙路，干净没有泥土",
+            "B. 沙路泥泞，沾满泥土"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "谁道人生无再少？门前流水尚能西",
+          "options": [
+            "A. 谁说人生不能再年轻？门前流水还能向西流",
+            "B. 人生只能变老，不能年轻"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "休将白发唱黄鸡",
+          "options": [
+            "A. 不要因年老而感叹时光流逝",
+            "B. 因年老而悲伤叹息"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：山下兰芽短浸（），松间沙路净无（），萧萧暮雨子规（）。谁道人生无再（）？门前流水尚能（）！休将白发唱黄（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首词表达词人（）",
+          "options": [
+            "A. 乐观豁达、珍惜时光、不服老",
+            "B. 悲伤衰老、感叹时光"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现豁达的诗句是（）",
+          "options": [
+            "A. 门前流水尚能西",
+            "B. 低头思故乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

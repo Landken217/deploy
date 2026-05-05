@@ -1,0 +1,163 @@
+{
+  "id": "014",
+  "title": "小儿垂钓",
+  "dynasty": "",
+  "author": "",
+  "fullText": "蓬头稚子学垂纶，侧坐莓苔草映身。路人借问遥招手，怕得鱼惊不应人。",
+  "sentences": [
+    "蓬头稚子学垂纶，",
+    "侧坐莓苔草映身。",
+    "路人借问遥招手，",
+    "怕得鱼惊不应人。"
+  ],
+  "audioUrl": "./audio/reading/014.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/014/1.png",
+    "2": "./images/puzzle/014/2.png",
+    "3": "./images/puzzle/014/3.png",
+    "4": "./images/puzzle/014/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "蓬头稚子学垂纶",
+        "侧坐莓苔草映身",
+        "路人借问遥招手",
+        "怕得鱼惊不应人"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《小儿垂钓》的作者是（）",
+          "options": [
+            "A. 贺知章",
+            "B. 胡令能"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“学垂纶”的意思是（）",
+          "options": [
+            "A. 学习放牛",
+            "B. 学习钓鱼"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“路人借问”中“借问”的意思是（）",
+          "options": [
+            "A. 借钱",
+            "B. 询问"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "蓬头稚子学垂纶",
+          "options": [
+            "A. 头发整齐的小孩学习钓鱼",
+            "B. 头发蓬乱的小孩学习钓鱼"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "侧坐莓苔草映身",
+          "options": [
+            "A. 正面坐在石头上，身影显眼",
+            "B. 侧身坐在青苔上，野草遮住身影"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "路人借问遥招手",
+          "options": [
+            "A. 路人询问，小孩大声回答",
+            "B. 路人询问，小孩远远招手示意"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "怕得鱼惊不应人",
+          "options": [
+            "A. 喜欢鱼儿，不想理路人",
+            "B. 怕惊动鱼儿，不回应路人"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：蓬头稚子学垂（），侧坐莓苔草（）身。路人借问（）招手，怕得鱼（）不应人。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描写的是（）",
+          "options": [
+            "A. 农民种地的辛苦",
+            "B. 小孩钓鱼的天真可爱"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现小孩可爱的诗句是（）",
+          "options": [
+            "A. 锄禾日当午",
+            "B. 路人借问遥招手"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

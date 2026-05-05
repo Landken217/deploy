@@ -1,0 +1,163 @@
+{
+  "id": "016",
+  "title": "望庐山瀑布",
+  "dynasty": "",
+  "author": "",
+  "fullText": "日照香炉生紫烟，遥看瀑布挂前川。飞流直下三千尺，疑是银河落九天。",
+  "sentences": [
+    "日照香炉生紫烟，",
+    "遥看瀑布挂前川。",
+    "飞流直下三千尺，",
+    "疑是银河落九天。"
+  ],
+  "audioUrl": "./audio/reading/016.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/016/1.png",
+    "2": "./images/puzzle/016/2.png",
+    "3": "./images/puzzle/016/3.png",
+    "4": "./images/puzzle/016/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "日照香炉生紫烟",
+        "遥看瀑布挂前川",
+        "飞流直下三千尺",
+        "疑是银河落九天"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《望庐山瀑布》的作者是（）",
+          "options": [
+            "A. 杜甫",
+            "B. 李白"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“遥看”的意思是（）",
+          "options": [
+            "A. 仔细观看",
+            "B. 远远望去"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“疑是”的意思是（）",
+          "options": [
+            "A. 确定是",
+            "B. 怀疑是、好像是"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "日照香炉生紫烟",
+          "options": [
+            "A. 太阳照在寺庙里，生出紫色烟雾",
+            "B. 太阳照在香炉峰上，生出紫色烟雾"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "遥看瀑布挂前川",
+          "options": [
+            "A. 远远看见河流像帘子挂在山前",
+            "B. 远远看见瀑布像帘子挂在山前"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "飞流直下三千尺",
+          "options": [
+            "A. 雨水从高处飞速落下",
+            "B. 瀑布从高处飞速落下"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "疑是银河落九天",
+          "options": [
+            "A. 好像彩虹从天上落下来",
+            "B. 好像银河从天上落下来"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：日照香炉生（）烟，遥看瀑布挂（）川。飞流直下三（）尺，疑是银（）落九天。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 怀念家乡的山水",
+            "B. 赞美庐山瀑布的雄伟壮观"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现瀑布壮观的诗句是（）",
+          "options": [
+            "A. 春风又绿江南岸",
+            "B. 飞流直下三千尺"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

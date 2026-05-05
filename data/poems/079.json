@@ -1,0 +1,167 @@
+{
+  "id": "079",
+  "title": "游子吟",
+  "dynasty": "",
+  "author": "",
+  "fullText": "慈母手中线，游子身上衣。临行密密缝，意恐迟迟归。谁言寸草心，报得三春晖。",
+  "sentences": [
+    "慈母手中线，",
+    "游子身上衣。",
+    "临行密密缝，",
+    "意恐迟迟归。",
+    "谁言寸草心，",
+    "报得三春晖。"
+  ],
+  "audioUrl": "./audio/reading/079.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/079/1.png",
+    "2": "./images/puzzle/079/2.png",
+    "3": "./images/puzzle/079/3.png",
+    "4": "./images/puzzle/079/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "慈母手中线",
+        "游子身上衣",
+        "临行密密缝",
+        "意恐迟迟归",
+        "谁言寸草心",
+        "报得三春晖"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《游子吟》作者是（）",
+          "options": [
+            "A. 孟郊",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“游子”指的是（）",
+          "options": [
+            "A. 远行的孩子",
+            "B. 游客"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“三春晖”指（）",
+          "options": [
+            "A. 春天温暖的阳光，比喻母爱",
+            "B. 三个春天"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "慈母手中线，游子身上衣",
+          "options": [
+            "A. 慈爱的母亲用线为远行孩子缝衣",
+            "B. 老师为学生缝衣服"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "临行密密缝，意恐迟迟归",
+          "options": [
+            "A. 临行前细密缝制，怕孩子晚归",
+            "B. 随便缝一缝，不怕晚归"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "谁言寸草心",
+          "options": [
+            "A. 谁能说小草般的孝心",
+            "B. 谁能说小草长得好"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "报得三春晖",
+          "options": [
+            "A. 能报答春日暖阳般的母爱",
+            "B. 能报答太阳的光芒"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：慈母手中（），游子身上（）。临行密密（），意恐迟迟（）。谁言寸草（），报得三春（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗歌颂（）",
+          "options": [
+            "A. 伟大无私的母爱",
+            "B. 师生情谊"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现母爱的诗句是（）",
+          "options": [
+            "A. 临行密密缝，意恐迟迟归",
+            "B. 春风吹又生"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

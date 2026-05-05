@@ -1,0 +1,163 @@
+{
+  "id": "021",
+  "title": "村居",
+  "dynasty": "",
+  "author": "",
+  "fullText": "草长莺飞二月天，拂堤杨柳醉春烟。儿童散学归来早，忙趁东风放纸鸢。",
+  "sentences": [
+    "草长莺飞二月天，",
+    "拂堤杨柳醉春烟。",
+    "儿童散学归来早，",
+    "忙趁东风放纸鸢。"
+  ],
+  "audioUrl": "./audio/reading/021.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/021/1.png",
+    "2": "./images/puzzle/021/2.png",
+    "3": "./images/puzzle/021/3.png",
+    "4": "./images/puzzle/021/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "草长莺飞二月天",
+        "拂堤杨柳醉春烟",
+        "儿童散学归来早",
+        "忙趁东风放纸鸢"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《村居》的作者是（）",
+          "options": [
+            "A. 袁枚",
+            "B. 高鼎"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 清"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“拂堤”的意思是（）",
+          "options": [
+            "A. 河水拍打堤岸",
+            "B. 柳条轻拂堤岸"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“纸鸢”指的是（）",
+          "options": [
+            "A. 纸船",
+            "B. 风筝"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "草长莺飞二月天",
+          "options": [
+            "A. 二月里，草木枯萎，黄莺飞走",
+            "B. 二月里，草木生长，黄莺飞舞"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "拂堤杨柳醉春烟",
+          "options": [
+            "A. 杨柳远离堤岸，害怕春日烟雾",
+            "B. 杨柳轻拂堤岸，陶醉在春日烟雾中"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "儿童散学归来早",
+          "options": [
+            "A. 孩子们上学早早出发",
+            "B. 孩子们放学早早回家"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "忙趁东风放纸鸢",
+          "options": [
+            "A. 急忙趁着东风放纸船",
+            "B. 急忙趁着东风放风筝"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：草长莺飞二（）天，拂堤杨柳（）春烟。儿童散（）归来早，忙趁（）风放纸鸢。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 怀念冬天的雪景",
+            "B. 喜爱春天的生机和儿童的童趣"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现春日生机的诗句是（）",
+          "options": [
+            "A. 千山鸟飞绝",
+            "B. 草长莺飞二月天，拂堤杨柳醉春烟"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

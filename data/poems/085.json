@@ -1,0 +1,163 @@
+{
+  "id": "085",
+  "title": "黄鹤楼送孟浩然之广陵",
+  "dynasty": "",
+  "author": "",
+  "fullText": "故人西辞黄鹤楼，烟花三月下扬州。孤帆远影碧空尽，唯见长江天际流。",
+  "sentences": [
+    "故人西辞黄鹤楼，",
+    "烟花三月下扬州。",
+    "孤帆远影碧空尽，",
+    "唯见长江天际流。"
+  ],
+  "audioUrl": "./audio/reading/085.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/085/1.png",
+    "2": "./images/puzzle/085/2.png",
+    "3": "./images/puzzle/085/3.png",
+    "4": "./images/puzzle/085/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "故人西辞黄鹤楼",
+        "烟花三月下扬州",
+        "孤帆远影碧空尽",
+        "唯见长江天际流"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗作者是（）",
+          "options": [
+            "A. 李白",
+            "B. 杜甫"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“之”的意思是（）",
+          "options": [
+            "A. 往、到",
+            "B. 的"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“唯见”意思是（）",
+          "options": [
+            "A. 只看见",
+            "B. 唯一"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "故人西辞黄鹤楼",
+          "options": [
+            "A. 老朋友向西辞别黄鹤楼",
+            "B. 老朋友向东来到黄鹤楼"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "烟花三月下扬州",
+          "options": [
+            "A. 柳絮如烟的三月前往扬州",
+            "B. 大雪纷飞的三月前往扬州"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "孤帆远影碧空尽",
+          "options": [
+            "A. 孤船影子渐渐消失在蓝天尽头",
+            "B. 很多船只一起出发"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "唯见长江天际流",
+          "options": [
+            "A. 只看见长江向天边奔流",
+            "B. 只看见河水在身边流"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：故人西辞黄鹤（），烟花三月下扬（）。孤帆远影碧空（），唯见长江天际（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 送别友人的不舍与深情",
+            "B. 开心友人离开"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现不舍之情的诗句是（）",
+          "options": [
+            "A. 孤帆远影碧空尽",
+            "B. 粒粒皆辛苦"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

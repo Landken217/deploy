@@ -1,0 +1,171 @@
+{
+  "id": "070",
+  "title": "山居秋暝",
+  "dynasty": "",
+  "author": "",
+  "fullText": "空山新雨后，天气晚来秋。明月松间照，清泉石上流。竹喧归浣女，莲动下渔舟。随意春芳歇，王孙自可留。",
+  "sentences": [
+    "空山新雨后，",
+    "天气晚来秋。",
+    "明月松间照，",
+    "清泉石上流。",
+    "竹喧归浣女，",
+    "莲动下渔舟。",
+    "随意春芳歇，",
+    "王孙自可留。"
+  ],
+  "audioUrl": "./audio/reading/070.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/070/1.png",
+    "2": "./images/puzzle/070/2.png",
+    "3": "./images/puzzle/070/3.png",
+    "4": "./images/puzzle/070/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "空山新雨后",
+        "天气晚来秋",
+        "明月松间照",
+        "清泉石上流",
+        "竹喧归浣女",
+        "莲动下渔舟",
+        "随意春芳歇",
+        "王孙自可留"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《山居秋暝》作者是（）",
+          "options": [
+            "A. 王维",
+            "B. 孟浩然"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 元"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“暝”的意思是（）",
+          "options": [
+            "A. 傍晚",
+            "B. 黑暗"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“歇”的意思是（）",
+          "options": [
+            "A. 消散、尽",
+            "B. 休息"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "空山新雨后，天气晚来秋",
+          "options": [
+            "A. 空旷山中刚下过雨，傍晚透出秋意",
+            "B. 山里热闹，天气炎热"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "明月松间照，清泉石上流",
+          "options": [
+            "A. 明月照松林，清泉流石上",
+            "B. 太阳照树林，大雨流地上"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "竹喧归浣女，莲动下渔舟",
+          "options": [
+            "A. 竹林喧闹是洗衣女归来，荷叶摇动是渔船经过",
+            "B. 竹林安静，渔船停着"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "随意春芳歇，王孙自可留",
+          "options": [
+            "A. 春日美景消散，山中仍值得留下",
+            "B. 春天很美，不想留下"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：空山新雨（），天气晚来（）。明月松间（），清泉石上（）。竹喧归浣（），莲动下渔（）。随意春芳（），王孙自可（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 喜爱山间秋日的宁静美好",
+            "B. 喜欢城市热闹"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现宁静美景的诗句是（）",
+          "options": [
+            "A. 明月松间照，清泉石上流",
+            "B. 床前明月光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

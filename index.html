@@ -1,0 +1,2309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>古诗词学习乐园 - 113首古诗词</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #4CAF50;
+            --primary-dark: #388E3C;
+            --secondary: #FF9800;
+            --accent: #E91E63;
+            --bg-light: #FFF8E1;
+            --bg-card: #FFFFFF;
+            --text-dark: #333333;
+            --text-light: #666666;
+            --success: #4CAF50;
+            --error: #F44336;
+            --star: #FFD700;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+            background: linear-gradient(135deg, #E8F5E9 0%, #FFF8E1 50%, #E3F2FD 100%);
+            min-height: 100vh;
+            padding: 20px;
+            padding-bottom: 100px;
+        }
+
+        /* ========== 首页样式 ========== */
+        .home-page {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 20px;
+        }
+
+        .home-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .home-header h1 {
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+        }
+
+        .home-header p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+
+        .poem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .poem-card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border: 3px solid transparent;
+        }
+
+        .poem-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border-color: var(--primary);
+        }
+
+        .poem-card h3 {
+            color: var(--primary-dark);
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+        }
+
+        .poem-card .author {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 10px;
+        }
+
+        .poem-card .preview {
+            color: var(--text-dark);
+            font-size: 0.9rem;
+            line-height: 1.6;
+            background: #f5f5f5;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .poem-card .number {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            width: 35px;
+            height: 35px;
+            line-height: 35px;
+            border-radius: 50%;
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* ========== 学习页面样式 ========== */
+        .learning-page {
+            display: none;
+        }
+
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(135deg, #4CAF50 0%, #81C784 100%);
+            padding: 15px 20px;
+            z-index: 100;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .title-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .title-bar h1 {
+            color: white;
+            font-size: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .score-display {
+            background: rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 20px;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .score-display .star {
+            color: var(--star);
+            font-size: 1.2rem;
+        }
+
+        .progress-container {
+            background: rgba(255,255,255,0.3);
+            border-radius: 15px;
+            padding: 10px 15px;
+        }
+
+        .progress-text {
+            color: white;
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+
+        .progress-bar {
+            height: 12px;
+            background: rgba(255,255,255,0.4);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #FFD700, #FFA500);
+            border-radius: 10px;
+            transition: width 0.5s ease;
+        }
+
+        .steps-indicator {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+            gap: 5px;
+        }
+
+        .step-dot {
+            flex: 1;
+            text-align: center;
+            padding: 5px 2px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 8px;
+            color: white;
+            font-size: 0.7rem;
+            transition: all 0.3s;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .step-dot.active {
+            background: white;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .step-dot.completed {
+            background: rgba(255,255,255,0.5);
+        }
+
+        .main-container {
+            max-width: 900px;
+            margin: 140px auto 20px;
+        }
+
+        .module-card {
+            background: var(--bg-card);
+            border-radius: 25px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .module-card.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .module-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px dashed #E0E0E0;
+        }
+
+        .module-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: white;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+        }
+
+        .module-title {
+            font-size: 1.6rem;
+            color: var(--text-dark);
+            font-weight: bold;
+        }
+
+        .module-desc {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .poem-display {
+            background: linear-gradient(135deg, #FFF8E1 0%, #FFECB3 100%);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 25px;
+            border: 3px solid #FFD54F;
+            position: relative;
+        }
+
+        .poem-title {
+            font-size: 2rem;
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .poem-author {
+            font-size: 1rem;
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+
+        .poem-lines {
+            font-size: 1.6rem;
+            line-height: 2.2;
+            color: var(--text-dark);
+        }
+
+        .poem-line {
+            margin: 8px 0;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin: 5px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(76, 175, 80, 0.5);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #FF9800 0%, #F57C00 100%);
+            color: white;
+            box-shadow: 0 6px 20px rgba(255, 152, 0, 0.4);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn-small {
+            padding: 10px 20px;
+            font-size: 0.95rem;
+        }
+
+        .btn-large {
+            padding: 20px 45px;
+            font-size: 1.3rem;
+        }
+
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+
+        .audio-controls {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .audio-player {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: #F5F5F5;
+            padding: 15px 25px;
+            border-radius: 50px;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .play-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+            transition: all 0.3s;
+        }
+
+        .play-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .audio-progress {
+            flex: 1;
+            height: 8px;
+            background: #E0E0E0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .audio-progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary), #81C784);
+            width: 0%;
+            transition: width 0.1s;
+        }
+
+        .audio-time {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            min-width: 70px;
+        }
+
+        .recording-area {
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);
+            border-radius: 20px;
+            margin: 20px 0;
+        }
+
+        .record-btn {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #F44336 0%, #D32F2F 100%);
+            border: none;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            box-shadow: 0 6px 25px rgba(244, 67, 54, 0.4);
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .record-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .record-btn.recording {
+            animation: pulse 1s infinite;
+            background: linear-gradient(135deg, #FF5722 0%, #E64A19 100%);
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(244, 67, 54, 0.5); }
+            50% { box-shadow: 0 0 0 20px rgba(244, 67, 54, 0); }
+        }
+
+        .record-status {
+            margin-top: 15px;
+            font-size: 1.1rem;
+            color: var(--text-dark);
+        }
+
+        .recording-time {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #F44336;
+            margin-top: 10px;
+        }
+
+        .feedback-area {
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .feedback-success {
+            background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);
+            border: 3px solid var(--success);
+        }
+
+        .feedback-error {
+            background: linear-gradient(135deg, #FFEBEE 0%, #FFCDD2 100%);
+            border: 3px solid var(--error);
+        }
+
+        .feedback-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .feedback-success .feedback-title {
+            color: var(--success);
+        }
+
+        .feedback-error .feedback-title {
+            color: var(--error);
+        }
+
+        .feedback-text {
+            color: var(--text-dark);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .sort-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .sort-item {
+            background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+            padding: 15px 25px;
+            border-radius: 15px;
+            font-size: 1.3rem;
+            cursor: grab;
+            user-select: none;
+            transition: all 0.3s;
+            border: 3px solid #2196F3;
+            min-width: 150px;
+            text-align: center;
+        }
+
+        .sort-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(33, 150, 243, 0.3);
+        }
+
+        .sort-item.dragging {
+            opacity: 0.5;
+            cursor: grabbing;
+        }
+
+        .sort-item.correct {
+            background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);
+            border-color: var(--success);
+        }
+
+        .sort-item.wrong {
+            background: linear-gradient(135deg, #FFEBEE 0%, #FFCDD2 100%);
+            border-color: var(--error);
+        }
+
+        .drop-zone {
+            min-height: 60px;
+            border: 3px dashed #BDBDBD;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            transition: all 0.3s;
+            margin: 10px 0;
+        }
+
+        .drop-zone.active {
+            border-color: var(--primary);
+            background: #E8F5E9;
+        }
+
+        .drop-zone .sort-item {
+            margin: 0;
+        }
+
+        .sort-number {
+            background: var(--primary);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            font-size: 1rem;
+        }
+
+        .quiz-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .quiz-item {
+            background: #F5F5F5;
+            border-radius: 20px;
+            padding: 20px;
+            border: 3px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .quiz-item.correct {
+            background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);
+            border-color: var(--success);
+        }
+
+        .quiz-item.wrong {
+            background: linear-gradient(135deg, #FFEBEE 0%, #FFCDD2 100%);
+            border-color: var(--error);
+        }
+
+        .quiz-question {
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .quiz-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .quiz-option {
+            flex: 1;
+            min-width: 120px;
+            padding: 15px 20px;
+            background: white;
+            border: 3px solid #E0E0E0;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 1.1rem;
+            text-align: center;
+        }
+
+        .quiz-option:hover {
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .quiz-option.selected {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .quiz-option.correct {
+            background: var(--success);
+            color: white;
+            border-color: var(--success);
+        }
+
+        .quiz-option.wrong {
+            background: var(--error);
+            color: white;
+            border-color: var(--error);
+        }
+
+        .fill-blank {
+            font-size: 1.4rem;
+            line-height: 2;
+            color: var(--text-dark);
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+        }
+
+        .blank-input {
+            display: inline-block;
+            min-width: 80px;
+            padding: 5px 10px;
+            border: 3px solid #BDBDBD;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            text-align: center;
+            margin: 0 5px;
+            transition: all 0.3s;
+        }
+
+        .blank-input:focus {
+            border-color: var(--primary);
+            outline: none;
+        }
+
+        .blank-input.correct {
+            border-color: var(--success);
+            background: #E8F5E9;
+        }
+
+        .blank-input.wrong {
+            border-color: var(--error);
+            background: #FFEBEE;
+        }
+
+        /* 2×2拼图样式 */
+        .puzzle-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .puzzle-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 5px;
+            background: #E0E0E0;
+            padding: 10px;
+            border-radius: 15px;
+            width: 100%;
+            max-width: 360px;
+        }
+
+        .puzzle-slot {
+            aspect-ratio: 1;
+            background: #F5F5F5;
+            border: 3px dashed #BDBDBD;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .puzzle-slot.active {
+            border-color: var(--primary);
+            background: #E8F5E9;
+        }
+
+        .puzzle-slot.filled {
+            border-style: solid;
+            border-color: var(--success);
+        }
+
+        .puzzle-slot.correct {
+            background: #E8F5E9;
+        }
+
+        .puzzle-piece {
+            width: 100%;
+            height: 100%;
+            background-size: 200% 200%;
+            cursor: grab;
+            border-radius: 8px;
+            transition: all 0.3s;
+            object-fit: cover;
+        }
+
+        .puzzle-piece:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .puzzle-piece.dragging {
+            opacity: 0.5;
+        }
+
+        .puzzle-pieces-tray {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            padding: 20px;
+            background: #F5F5F5;
+            border-radius: 15px;
+            min-height: 100px;
+            width: 100%;
+            max-width: 360px;
+        }
+
+        .puzzle-piece-small {
+            width: 80px;
+            height: 80px;
+            background-size: cover;
+            background-position: center;
+            cursor: grab;
+            border-radius: 8px;
+            transition: all 0.3s;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+
+        .puzzle-piece-small:hover {
+            transform: scale(1.1);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .puzzle-piece-small.dragging {
+            opacity: 0.5;
+        }
+
+        .completion-page {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .completion-icon {
+            font-size: 5rem;
+            margin-bottom: 20px;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .completion-title {
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+        }
+
+        .completion-message {
+            font-size: 1.3rem;
+            color: var(--text-light);
+            margin-bottom: 30px;
+        }
+
+        .stars-display {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .star-item {
+            font-size: 3rem;
+            transition: all 0.3s;
+        }
+
+        .star-item.earned {
+            animation: starPop 0.5s ease;
+        }
+
+        .star-item.empty {
+            filter: grayscale(100%);
+            opacity: 0.3;
+        }
+
+        @keyframes starPop {
+            0% { transform: scale(0); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+
+        .score-summary {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            max-width: 600px;
+            margin: 30px auto;
+        }
+
+        .score-item {
+            background: #F5F5F5;
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .score-item-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .score-item-value {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+            z-index: 100;
+        }
+
+        .nav-btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .nav-btn.prev {
+            background: #F5F5F5;
+            color: var(--text-light);
+        }
+
+        .nav-btn.next {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+        }
+
+        .nav-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .nav-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .toast {
+            position: fixed;
+            top: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #333;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1rem;
+            z-index: 200;
+            opacity: 0;
+            transition: all 0.3s;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            opacity: 1;
+        }
+
+        .browser-tip {
+            background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 100%);
+            border: 3px solid var(--secondary);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .browser-tip-title {
+            font-size: 1.2rem;
+            color: var(--secondary);
+            margin-bottom: 10px;
+        }
+
+        .bgm-controls {
+            position: fixed;
+            top: 80px;
+            right: 20px;
+            z-index: 90;
+        }
+
+        .bgm-toggle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: white;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+
+        .bgm-toggle:hover {
+            transform: scale(1.1);
+        }
+
+        .bgm-toggle.playing {
+            background: var(--primary);
+            color: white;
+        }
+
+        .goose-deco {
+            position: fixed;
+            font-size: 3rem;
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .goose-1 { top: 20%; left: 5%; animation: float 6s ease-in-out infinite; }
+        .goose-2 { top: 40%; right: 5%; animation: float 8s ease-in-out infinite 1s; }
+        .goose-3 { bottom: 20%; left: 10%; animation: float 7s ease-in-out infinite 2s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        .back-home-btn {
+            position: fixed;
+            top: 15px;
+            left: 20px;
+            background: white;
+            color: var(--primary);
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            z-index: 101;
+        }
+
+        .back-home-btn:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 15px;
+                padding-bottom: 90px;
+            }
+
+            .header {
+                padding: 10px 15px;
+            }
+
+            .title-bar h1 {
+                font-size: 1.2rem;
+            }
+
+            .main-container {
+                margin-top: 130px;
+            }
+
+            .module-card {
+                padding: 20px;
+                border-radius: 20px;
+            }
+
+            .module-title {
+                font-size: 1.3rem;
+            }
+
+            .poem-title {
+                font-size: 1.6rem;
+            }
+
+            .poem-lines {
+                font-size: 1.3rem;
+            }
+
+            .btn {
+                padding: 12px 25px;
+                font-size: 1rem;
+            }
+
+            .btn-large {
+                padding: 15px 30px;
+                font-size: 1.1rem;
+            }
+
+            .step-dot {
+                font-size: 0.6rem;
+                padding: 5px 3px;
+            }
+
+            .quiz-option {
+                padding: 12px 15px;
+                font-size: 1rem;
+            }
+
+            .sort-item {
+                padding: 12px 18px;
+                font-size: 1.1rem;
+                min-width: 120px;
+            }
+
+            .home-header h1 {
+                font-size: 1.8rem;
+            }
+
+            .poem-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255,255,255,0.9);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+        }
+
+        .loading-spinner {
+            font-size: 3rem;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .loading-text {
+            margin-top: 20px;
+            font-size: 1.2rem;
+            color: var(--text-light);
+        }
+    </style>
+</head>
+<body>
+    <!-- 加载遮罩 -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner">📚</div>
+        <div class="loading-text">正在加载古诗词...</div>
+    </div>
+
+    <!-- 装饰元素 -->
+    <div class="goose-deco goose-1">🦢</div>
+    <div class="goose-deco goose-2">🐤</div>
+    <div class="goose-deco goose-3">🌊</div>
+
+    <!-- ========== 首页 ========== -->
+    <div class="home-page" id="homePage">
+        <div class="home-header">
+            <h1>📚 古诗词学习乐园</h1>
+            <p>点击你喜欢的古诗，开始学习之旅吧！</p>
+        </div>
+        <div class="poem-grid" id="poemGrid">
+            <!-- 诗歌卡片将通过JavaScript动态生成 -->
+        </div>
+    </div>
+
+    <!-- ========== 学习页面 ========== -->
+    <div class="learning-page" id="learningPage">
+        <button class="back-home-btn" onclick="goHome()">🏠 返回首页</button>
+
+        <!-- 顶部进度条 -->
+        <header class="header">
+            <div class="header-content">
+                <div class="title-bar">
+                    <h1 id="pageTitle">📚 咏鹅 - 古诗词学习</h1>
+                    <div class="score-display">
+                        <span class="star">⭐</span>
+                        <span id="totalScore">0</span> 分
+                    </div>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-text">学习进度：<span id="progressText">1/8</span></div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill" style="width: 12.5%"></div>
+                    </div>
+                    <div class="steps-indicator">
+                        <div class="step-dot active" data-step="1">诗韵朗读</div>
+                        <div class="step-dot" data-step="2">诗句排序</div>
+                        <div class="step-dot" data-step="3">诗典辨析</div>
+                        <div class="step-dot" data-step="4">诗意速判</div>
+                        <div class="step-dot" data-step="5">诗趣背诵</div>
+                        <div class="step-dot" data-step="6">诗画拼图</div>
+                        <div class="step-dot" data-step="7">诗情感悟</div>
+                        <div class="step-dot" data-step="8">诗乐吟诵</div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 配乐控制 -->
+        <div class="bgm-controls">
+            <button class="bgm-toggle" id="bgmToggle" title="背景音乐">🎵</button>
+        </div>
+
+        <!-- 主容器 -->
+        <main class="main-container">
+            <!-- 模块1: 诗韵朗读 -->
+            <section class="module-card active" id="module1">
+                <div class="module-header">
+                    <div class="module-icon">🎤</div>
+                    <div>
+                        <h2 class="module-title">模块一：诗韵朗读</h2>
+                        <p class="module-desc">听范读，跟读练习</p>
+                    </div>
+                </div>
+
+                <div class="poem-display">
+                    <h3 class="poem-title" id="m1Title">咏鹅</h3>
+                    <p class="poem-author" id="m1Author">唐 · 骆宾王</p>
+                    <div class="poem-lines" id="m1Lines"></div>
+                </div>
+
+                <div class="audio-controls">
+                    <button class="btn btn-primary btn-large" id="playModelBtn">
+                        <span>🔊</span> AI朗读
+                    </button>
+                    <button class="btn btn-secondary btn-large" id="replayBtn" style="display: none;">
+                        <span>🔄</span> 重新朗读
+                    </button>
+                </div>
+
+                <div class="recording-area">
+                    <button class="record-btn" id="recordBtn1">🎙️</button>
+                    <p class="record-status" id="recordStatus1">点击按钮，录制你的朗读</p>
+                    <div class="recording-time" id="recordingTime1"></div>
+                </div>
+
+                <div id="feedback1" class="feedback-area" style="display: none;"></div>
+            </section>
+
+            <!-- 模块2: 诗句排序 -->
+            <section class="module-card" id="module2">
+                <div class="module-header">
+                    <div class="module-icon">🧩</div>
+                    <div>
+                        <h2 class="module-title">模块二：诗句排序</h2>
+                        <p class="module-desc">将打乱的诗句拖拽到正确的位置</p>
+                    </div>
+                </div>
+
+                <div class="puzzle-container">
+                    <p style="font-size: 1.2rem; margin-bottom: 20px; text-align: center;">请将诗句按正确顺序排列：</p>
+                    
+                    <div id="sortableItems" class="sort-container"></div>
+
+                    <div id="dropZones" style="margin-top: 30px;"></div>
+
+                    <div class="audio-controls" style="margin-top: 20px;">
+                        <button class="btn btn-secondary btn-small" onclick="resetSort()">🔄 重新排序</button>
+                    </div>
+
+                    <div id="feedback2" class="feedback-area" style="display: none;"></div>
+                </div>
+            </section>
+
+            <!-- 模块3: 诗典辨析 -->
+            <section class="module-card" id="module3">
+                <div class="module-header">
+                    <div class="module-icon">📖</div>
+                    <div>
+                        <h2 class="module-title">模块三：诗典辨析</h2>
+                        <p class="module-desc">选择题，考验你对诗人和诗句的理解</p>
+                    </div>
+                </div>
+
+                <div class="quiz-container" id="quiz3"></div>
+
+                <div id="feedback3" class="feedback-area" style="display: none;"></div>
+            </section>
+
+            <!-- 模块4: 诗意速判 -->
+            <section class="module-card" id="module4">
+                <div class="module-header">
+                    <div class="module-icon">💭</div>
+                    <div>
+                        <h2 class="module-title">模块四：诗意速判</h2>
+                        <p class="module-desc">判断每句诗的正确解释</p>
+                    </div>
+                </div>
+
+                <div class="quiz-container" id="quiz4"></div>
+
+                <div id="feedback4" class="feedback-area" style="display: none;"></div>
+            </section>
+
+            <!-- 模块5: 诗趣背诵 -->
+            <section class="module-card" id="module5">
+                <div class="module-header">
+                    <div class="module-icon">🎯</div>
+                    <div>
+                        <h2 class="module-title">模块五：诗趣背诵</h2>
+                        <p class="module-desc">看提示，背诵全诗</p>
+                    </div>
+                </div>
+
+                <div class="fill-blank" id="fillBlankArea" style="margin: 20px 0;"></div>
+                
+                <p style="text-align: center; font-size: 1.1rem; color: var(--text-light); margin: 15px 0;">看着提示，尝试背诵全诗吧！</p>
+                
+                <div class="recording-area">
+                    <button class="record-btn" id="recordBtn5">🎙️</button>
+                    <p class="record-status" id="recordStatus5">点击按钮，开始背诵</p>
+                    <div class="recording-time" id="recordingTime5"></div>
+                </div>
+                
+                <div id="feedback5" class="feedback-area" style="display: none;"></div>
+            </section>
+
+            <!-- 模块6: 诗画拼图 (2×2) -->
+            <section class="module-card" id="module6">
+                <div class="module-header">
+                    <div class="module-icon">🖼️</div>
+                    <div>
+                        <h2 class="module-title">模块六：诗画拼图</h2>
+                        <p class="module-desc">拖动拼图块，还原诗中美景</p>
+                    </div>
+                </div>
+
+                <div class="puzzle-container">
+                    <p style="font-size: 1.2rem; margin-bottom: 20px; text-align: center;">将图片块拖到正确位置，拼出完整的诗意图</p>
+                    
+                    <div class="puzzle-grid" id="puzzleGrid"></div>
+                    
+                    <p style="font-size: 1rem; color: var(--text-light); margin: 15px 0;">拖动下方图片块到上方空格中：</p>
+                    
+                    <div class="puzzle-pieces-tray" id="puzzlePieces"></div>
+
+                    <div class="audio-controls" style="margin-top: 15px;">
+                        <button class="btn btn-secondary btn-small" onclick="initPuzzle()">🔄 重新打乱</button>
+                    </div>
+
+                    <div id="feedback6" class="feedback-area" style="display: none;"></div>
+                </div>
+            </section>
+
+            <!-- 模块7: 诗情感悟 -->
+            <section class="module-card" id="module7">
+                <div class="module-header">
+                    <div class="module-icon">❤️</div>
+                    <div>
+                        <h2 class="module-title">模块七：诗情感悟</h2>
+                        <p class="module-desc">感受诗人对大白鹅的喜爱之情</p>
+                    </div>
+                </div>
+
+                <div class="quiz-container" id="quiz7"></div>
+
+                <div id="feedback7" class="feedback-area" style="display: none;"></div>
+            </section>
+
+            <!-- 模块8: 诗乐吟诵 -->
+            <section class="module-card" id="module8">
+                <div class="module-header">
+                    <div class="module-icon">🎶</div>
+                    <div>
+                        <h2 class="module-title">模块八：诗乐吟诵</h2>
+                        <p class="module-desc">跟着古风音乐，有感情地朗诵全诗</p>
+                    </div>
+                </div>
+
+                <div class="poem-display" id="m8PoemDisplay">
+                    <h3 class="poem-title" id="m8Title">咏鹅</h3>
+                    <p class="poem-author" id="m8Author">唐 · 骆宾王</p>
+                    <div class="poem-lines" id="m8Lines"></div>
+                </div>
+
+                <div class="audio-controls">
+                    <button class="btn btn-primary" id="playBGMBtn">
+                        <span>🎵</span> 播放配乐
+                    </button>
+                    <button class="btn btn-secondary" id="stopBGMBtn" disabled>
+                        <span>⏹️</span> 停止配乐
+                    </button>
+                </div>
+
+                <div class="recording-area">
+                    <p style="font-size: 1.1rem; margin-bottom: 15px;">🎤 配乐响起时，开始你的朗诵表演吧！</p>
+                    <button class="record-btn" id="recordBtn8">🎙️</button>
+                    <p class="record-status" id="recordStatus8">点击按钮，录制你的配乐朗诵</p>
+                    <div class="recording-time" id="recordingTime8"></div>
+                </div>
+
+                <div id="feedback8" class="feedback-area" style="display: none;"></div>
+            </section>
+
+            <!-- 完成页面 -->
+            <section class="module-card" id="completionPage">
+                <div class="completion-page">
+                    <div class="completion-icon">🏆</div>
+                    <h2 class="completion-title">太棒了！学习完成！</h2>
+                    <p class="completion-message" id="completionMessage">你已经完成了《咏鹅》的全部学习！</p>
+                    
+                    <div class="stars-display" id="starsDisplay">
+                        <span class="star-item empty">⭐</span>
+                        <span class="star-item empty">⭐</span>
+                        <span class="star-item empty">⭐</span>
+                    </div>
+
+                    <div class="score-summary" id="scoreSummary"></div>
+
+                    <div style="margin-top: 30px;">
+                        <button class="btn btn-primary btn-large" onclick="restartLearning()">
+                            <span>🔄</span> 重新学习
+                        </button>
+                        <button class="btn btn-secondary btn-large" onclick="goHome()">
+                            <span>🏠</span> 返回首页
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- 底部导航 -->
+        <nav class="bottom-nav">
+            <button class="nav-btn prev" id="prevBtn" disabled>
+                ← 上一关
+            </button>
+            <button class="nav-btn next" id="nextBtn">
+                下一关 →
+            </button>
+        </nav>
+    </div>
+
+    <!-- Toast提示 -->
+    <div class="toast" id="toast"></div>
+
+    <!-- 隐藏的音频元素 -->
+    <audio id="modelAudio" preload="auto"></audio>
+    <audio id="bgmAudio" src="./audio/bgm.mp3" loop preload="auto"></audio>
+
+    <script>
+        // ========== 全局变量 ==========
+        let currentModule = 1;
+        let totalScore = 0;
+        const moduleScores = {};
+        let mediaRecorder = null;
+        let audioChunks = [];
+        let recordingTimer = null;
+        let recordingSeconds = 0;
+        let speechRecognition = null;
+        let isRecording = false;
+        let currentRecordModule = null;
+        let currentPoemId = null;
+        let currentPoemData = null;
+        let poemList = [];
+        let evaluations = [];
+
+        // 检查语音识别支持
+        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (!SpeechRecognition) {
+            console.log('Web Speech API 不支持此浏览器');
+        }
+
+        // ========== 初始化 ==========
+        document.addEventListener('DOMContentLoaded', async function() {
+            await loadData();
+            initNavButtons();
+            initBGM();
+            checkSpeechSupport();
+            document.getElementById('loadingOverlay').style.display = 'none';
+        });
+
+        async function loadData() {
+            try {
+                // 加载诗歌列表
+                const indexResponse = await fetch('./data/index.json');
+                poemList = await indexResponse.json();
+                renderPoemGrid();
+
+                // 加载评价库
+                const evalResponse = await fetch('./data/evaluations.json');
+                evaluations = await evalResponse.json();
+            } catch (error) {
+                console.error('加载数据失败:', error);
+                showToast('加载数据失败，请刷新页面重试');
+            }
+        }
+
+        function renderPoemGrid() {
+            const grid = document.getElementById('poemGrid');
+            grid.innerHTML = poemList.map(poem => `
+                <div class="poem-card" onclick="startLearning('${poem.id}')">
+                    <span class="number">${parseInt(poem.id)}</span>
+                    <h3>${poem.title}</h3>
+                    <p class="author">${poem.author}</p>
+                    <div class="preview">点击开始学习</div>
+                </div>
+            `).join('');
+        }
+
+        async function startLearning(poemId) {
+            currentPoemId = poemId;
+            document.getElementById('homePage').style.display = 'none';
+            document.getElementById('learningPage').style.display = 'block';
+            
+            try {
+                const response = await fetch(`./data/poems/${poemId}.json`);
+                if (!response.ok) {
+                    throw new Error('诗歌数据加载失败');
+                }
+                currentPoemData = await response.json();
+                initLearningPage();
+            } catch (error) {
+                console.error('加载诗歌数据失败:', error);
+                showToast('加载诗歌数据失败，请检查文件是否存在');
+                goHome();
+            }
+        }
+
+        function initLearningPage() {
+            const poem = currentPoemData;
+            
+            // 重置状态
+            currentModule = 1;
+            totalScore = 0;
+            Object.keys(moduleScores).forEach(key => delete moduleScores[key]);
+
+            // 设置页面标题
+            document.getElementById('pageTitle').textContent = `📚 ${poem.title} - 古诗词学习`;
+            document.getElementById('totalScore').textContent = '0';
+
+            // 模块1: 诗韵朗读
+            document.getElementById('m1Title').textContent = poem.title;
+            document.getElementById('m1Author').textContent = `${poem.dynasty} · ${poem.author}`;
+            document.getElementById('m1Lines').innerHTML = poem.sentences.map(s => `<p class="poem-line">${s}</p>`).join('');
+            document.getElementById('modelAudio').src = poem.audioUrl;
+
+            // 模块2: 诗句排序
+            initSortModule(poem);
+
+            // 模块3: 诗典辨析
+            initQuizModule('quiz3', poem.modules.m3.questions);
+
+            // 模块4: 诗意速判
+            initQuizModule('quiz4', poem.modules.m4.questions);
+
+            // 模块5: 诗趣背诵
+            initFillBlankModule(poem);
+
+            // 模块6: 诗画拼图
+            initPuzzleModule(poem);
+
+            // 模块7: 诗情感悟
+            initQuizModule('quiz7', poem.modules.m7.questions);
+
+            // 模块8: 诗乐吟诵
+            document.getElementById('m8Title').textContent = poem.title;
+            document.getElementById('m8Author').textContent = `${poem.dynasty} · ${poem.author}`;
+            document.getElementById('m8Lines').innerHTML = poem.sentences.map(s => `<p class="poem-line">${s}</p>`).join('');
+
+            // 初始化所有交互
+            initDragAndDrop();
+            initRecording();
+            initNavButtons();
+            updateProgress();
+            switchModule(1);
+        }
+
+        function initSortModule(poem) {
+            const container = document.getElementById('sortableItems');
+            const dropZones = document.getElementById('dropZones');
+            
+            // 创建可拖拽的诗句块
+            const shuffled = [...poem.modules.m2.correctOrder].sort(() => Math.random() - 0.5);
+            container.innerHTML = shuffled.map((text, i) => 
+                `<div class="sort-item" draggable="true" data-text="${text}">${text}</div>`
+            ).join('');
+
+            // 创建放置区域
+            dropZones.innerHTML = poem.modules.m2.correctOrder.map((_, i) => 
+                `<div class="drop-zone" data-position="${i + 1}"><span style="color: #BDBDBD;">第${i + 1}句</span></div>`
+            ).join('');
+        }
+
+        function initQuizModule(containerId, questions) {
+            const container = document.getElementById(containerId);
+            container.innerHTML = questions.map((q, i) => `
+                <div class="quiz-item" data-quiz="${i + 1}" data-correct="${q.answer}">
+                    <p class="quiz-question">${i + 1}. ${q.question}</p>
+                    <div class="quiz-options">
+                        ${q.options.map(opt => `<div class="quiz-option" data-answer="${opt.charAt(0)}">${opt}</div>`).join('')}
+                    </div>
+                </div>
+            `).join('');
+
+            // 绑定点击事件
+            container.querySelectorAll('.quiz-item').forEach(item => {
+                item.querySelectorAll('.quiz-option').forEach(option => {
+                    option.addEventListener('click', function() {
+                        handleQuizAnswer(item, this);
+                    });
+                });
+            });
+        }
+
+        function handleQuizAnswer(item, option) {
+            if (item.classList.contains('correct') || item.classList.contains('wrong')) return;
+
+            const correct = item.dataset.correct;
+            const selected = option.dataset.answer;
+            const quizNum = parseInt(item.dataset.quiz);
+            const moduleNum = item.closest('.module-card').id.replace('module', '');
+
+            if (selected === correct) {
+                item.classList.add('correct');
+                option.classList.add('correct');
+                showFeedback(moduleNum, true, getQuizFeedback(true, quizNum));
+                addScore(moduleNum, getQuizScore(moduleNum));
+            } else {
+                item.classList.add('wrong');
+                option.classList.add('wrong');
+                // 显示正确答案
+                item.querySelectorAll('.quiz-option').forEach(opt => {
+                    if (opt.dataset.answer === correct) {
+                        opt.classList.add('correct');
+                    }
+                });
+                showFeedback(moduleNum, false, getQuizFeedback(false, quizNum));
+            }
+        }
+
+        function getQuizScore(moduleNum) {
+            const scoreMap = { '3': 2.5, '4': 2.5, '7': 5 };
+            return scoreMap[moduleNum] || 0;
+        }
+
+        function getQuizFeedback(isCorrect, quizNum) {
+            if (isCorrect) {
+                const good = ['太棒了！答对了！🎉', '正确！你真厉害！✨', '完全正确，继续加油！💪'];
+                return good[Math.floor(Math.random() * good.length)];
+            } else {
+                const bad = ['没关系，再想想看！🤔', '别灰心，继续努力！💖', '加油，你可以的！🌟'];
+                return bad[Math.floor(Math.random() * bad.length)];
+            }
+        }
+
+        function initFillBlankModule(poem) {
+            const area = document.getElementById('fillBlankArea');
+            const template = poem.modules.m5.template;
+            const blanks = poem.modules.m5.blanks;
+
+            let html = '<p style="font-size: 1.5rem; line-height: 2.5; text-align: center;">';
+            let lastIndex = 0;
+
+            blanks.forEach((blank, i) => {
+                html += template.substring(lastIndex, blank.position);
+                html += `<input type="text" class="blank-input" data-correct="${blank.answer}" maxlength="${blank.answer.length}" style="width: ${blank.answer.length * 30 + 20}px;">`;
+                lastIndex = blank.position;
+            });
+            html += template.substring(lastIndex);
+            html += '</p>';
+
+            area.innerHTML = html;
+
+            // 绑定输入事件
+            area.querySelectorAll('.blank-input').forEach(input => {
+                input.addEventListener('input', function() {
+                    if (this.value === this.dataset.correct) {
+                        this.classList.add('correct');
+                        this.classList.remove('wrong');
+                    } else {
+                        this.classList.remove('correct');
+                    }
+                    checkFillBlankComplete();
+                });
+            });
+        }
+
+        function checkFillBlankComplete() {
+            const inputs = document.querySelectorAll('#fillBlankArea .blank-input');
+            const allCorrect = Array.from(inputs).every(input => input.value === input.dataset.correct);
+            const allFilled = Array.from(inputs).every(input => input.value.length > 0);
+
+            if (allCorrect && allFilled) {
+                showFeedback(5, true, '太棒了！背诵完成！🎉');
+                addScore(5, 15);
+            }
+        }
+
+        function initPuzzleModule(poem) {
+            const grid = document.getElementById('puzzleGrid');
+            const pieces = document.getElementById('puzzlePieces');
+
+            // 创建4个拼图槽位 (2×2)
+            grid.innerHTML = [1, 2, 3, 4].map(i => 
+                `<div class="puzzle-slot" data-slot="${i}"></div>`
+            ).join('');
+
+            // 创建拼图碎片
+            const shuffledPieces = [1, 2, 3, 4].sort(() => Math.random() - 0.5);
+            pieces.innerHTML = shuffledPieces.map(i => 
+                `<div class="puzzle-piece-small" data-piece="${i}" style="background-image: url('${poem.puzzleImages[i]}');"></div>`
+            ).join('');
+
+            initPuzzle();
+        }
+
+        function initPuzzle() {
+            const slots = document.querySelectorAll('.puzzle-slot');
+            const pieces = document.querySelectorAll('.puzzle-piece-small');
+
+            // 清除之前的绑定
+            pieces.forEach(piece => {
+                piece.onmousedown = null;
+                piece.ontouchstart = null;
+            });
+
+            pieces.forEach(piece => {
+                // 鼠标拖拽
+                piece.onmousedown = function(e) {
+                    startDrag(piece, e);
+                };
+
+                // 触摸拖拽
+                piece.ontouchstart = function(e) {
+                    e.preventDefault();
+                    startDrag(piece, e.touches[0]);
+                };
+            });
+
+            slots.forEach(slot => {
+                slot.onmouseenter = function() {
+                    if (!this.classList.contains('filled')) {
+                        this.classList.add('active');
+                    }
+                };
+                slot.onmouseleave = function() {
+                    this.classList.remove('active');
+                };
+                slot.onclick = function() {
+                    placePiece(this);
+                };
+            });
+        }
+
+        let draggedPiece = null;
+        let dragOffsetX = 0;
+        let dragOffsetY = 0;
+
+        function startDrag(piece, e) {
+            draggedPiece = piece;
+            piece.classList.add('dragging');
+            
+            const rect = piece.getBoundingClientRect();
+            dragOffsetX = e.clientX - rect.left;
+            dragOffsetY = e.clientY - rect.top;
+        }
+
+        document.addEventListener('mousemove', function(e) {
+            if (draggedPiece) {
+                draggedPiece.style.position = 'fixed';
+                draggedPiece.style.left = (e.clientX - dragOffsetX) + 'px';
+                draggedPiece.style.top = (e.clientY - dragOffsetY) + 'px';
+                draggedPiece.style.zIndex = '1000';
+            }
+        });
+
+        document.addEventListener('mouseup', function(e) {
+            if (draggedPiece) {
+                draggedPiece.classList.remove('dragging');
+                draggedPiece.style.position = '';
+                draggedPiece.style.left = '';
+                draggedPiece.style.top = '';
+                draggedPiece.style.zIndex = '';
+
+                // 检查是否落在某个槽位上
+                const slots = document.querySelectorAll('.puzzle-slot');
+                slots.forEach(slot => {
+                    const rect = slot.getBoundingClientRect();
+                    if (e.clientX >= rect.left && e.clientX <= rect.right &&
+                        e.clientY >= rect.top && e.clientY <= rect.bottom) {
+                        placePiece(slot);
+                    }
+                });
+
+                draggedPiece = null;
+            }
+        });
+
+        // 触摸事件
+        document.addEventListener('touchmove', function(e) {
+            if (draggedPiece) {
+                const touch = e.touches[0];
+                draggedPiece.style.position = 'fixed';
+                draggedPiece.style.left = (touch.clientX - dragOffsetX) + 'px';
+                draggedPiece.style.top = (touch.clientY - dragOffsetY) + 'px';
+                draggedPiece.style.zIndex = '1000';
+            }
+        }, { passive: false });
+
+        document.addEventListener('touchend', function(e) {
+            if (draggedPiece) {
+                draggedPiece.classList.remove('dragging');
+                draggedPiece.style.position = '';
+                draggedPiece.style.left = '';
+                draggedPiece.style.top = '';
+                draggedPiece.style.zIndex = '';
+
+                const touch = e.changedTouches[0];
+                const slots = document.querySelectorAll('.puzzle-slot');
+                slots.forEach(slot => {
+                    const rect = slot.getBoundingClientRect();
+                    if (touch.clientX >= rect.left && touch.clientX <= rect.right &&
+                        touch.clientY >= rect.top && touch.clientY <= rect.bottom) {
+                        placePiece(slot);
+                    }
+                });
+
+                draggedPiece = null;
+            }
+        });
+
+        function placePiece(slot) {
+            if (!draggedPiece || slot.classList.contains('filled')) return;
+
+            const piece = draggedPiece.cloneNode(true);
+            piece.classList.remove('dragging');
+            piece.style.position = '';
+            piece.onmousedown = null;
+            piece.ontouchstart = null;
+
+            slot.appendChild(piece);
+            slot.classList.add('filled');
+
+            // 从碎片盘移除原碎片
+            draggedPiece.remove();
+            draggedPiece = null;
+
+            checkPuzzleComplete();
+        }
+
+        function checkPuzzleComplete() {
+            const slots = document.querySelectorAll('.puzzle-slot');
+            const allFilled = slots.length === 4 && Array.from(slots).every(s => s.classList.contains('filled'));
+            
+            if (allFilled) {
+                let allCorrect = true;
+                slots.forEach(slot => {
+                    const slotNum = parseInt(slot.dataset.slot);
+                    const piece = slot.querySelector('.puzzle-piece-small');
+                    const pieceNum = parseInt(piece.dataset.piece);
+                    if (slotNum !== pieceNum) {
+                        allCorrect = false;
+                        slot.classList.add('wrong');
+                    } else {
+                        slot.classList.add('correct');
+                    }
+                });
+
+                if (allCorrect) {
+                    showFeedback(6, true, '拼图完成！太美了！🖼️');
+                    addScore(6, 15);
+                } else {
+                    showFeedback(6, false, '位置不太对，再试试！💪');
+                }
+            }
+        }
+
+        // 显示Toast提示
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3000);
+        }
+
+        // 更新进度
+        function updateProgress() {
+            const progressText = document.getElementById('progressText');
+            const progressFill = document.getElementById('progressFill');
+            const stepDots = document.querySelectorAll('.step-dot');
+
+            progressText.textContent = `${currentModule}/8`;
+            progressFill.style.width = `${currentModule * 12.5}%`;
+
+            stepDots.forEach((dot, index) => {
+                const step = index + 1;
+                dot.classList.remove('active', 'completed');
+                if (step === currentModule) {
+                    dot.classList.add('active');
+                } else if (step < currentModule) {
+                    dot.classList.add('completed');
+                }
+            });
+
+            document.getElementById('prevBtn').disabled = currentModule === 1;
+            document.getElementById('nextBtn').disabled = currentModule === 8;
+            
+            if (currentModule === 8) {
+                document.getElementById('nextBtn').textContent = '完成 ✨';
+            } else {
+                document.getElementById('nextBtn').textContent = '下一关 →';
+            }
+        }
+
+        // 初始化导航按钮
+        function initNavButtons() {
+            document.getElementById('prevBtn').onclick = function() {
+                if (currentModule > 1) {
+                    switchModule(currentModule - 1);
+                }
+            };
+
+            document.getElementById('nextBtn').onclick = function() {
+                if (currentModule < 8) {
+                    switchModule(currentModule + 1);
+                } else {
+                    showCompletionPage();
+                }
+            };
+        }
+
+        // 切换模块
+        function switchModule(moduleNum) {
+            const modules = document.querySelectorAll('.module-card');
+            modules.forEach(m => m.classList.remove('active'));
+            document.getElementById('module' + moduleNum).classList.add('active');
+            currentModule = moduleNum;
+            updateProgress();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // 初始化拖拽排序
+        function initDragAndDrop() {
+            const items = document.querySelectorAll('.sort-item');
+            const dropZones = document.querySelectorAll('.drop-zone');
+
+            items.forEach(item => {
+                item.ondragstart = handleDragStart;
+                item.ondragend = handleDragEnd;
+            });
+
+            dropZones.forEach(zone => {
+                zone.ondragover = handleDragOver;
+                zone.ondragleave = handleDragLeave;
+                zone.ondrop = handleDrop;
+            });
+        }
+
+        let draggedItem = null;
+
+        function handleDragStart(e) {
+            draggedItem = this;
+            this.classList.add('dragging');
+            e.dataTransfer.effectAllowed = 'move';
+        }
+
+        function handleDragEnd(e) {
+            this.classList.remove('dragging');
+            document.querySelectorAll('.drop-zone').forEach(zone => {
+                zone.classList.remove('active');
+            });
+        }
+
+        function handleDragOver(e) {
+            e.preventDefault();
+            this.classList.add('active');
+        }
+
+        function handleDragLeave(e) {
+            this.classList.remove('active');
+        }
+
+        function handleDrop(e) {
+            e.preventDefault();
+            this.classList.remove('active');
+            
+            if (draggedItem && !this.querySelector('.sort-item')) {
+                this.appendChild(draggedItem);
+                checkSortResult();
+            }
+        }
+
+        function resetSort() {
+            const container = document.getElementById('sortableItems');
+            const dropZones = document.querySelectorAll('.drop-zone');
+
+            dropZones.forEach(zone => {
+                const item = zone.querySelector('.sort-item');
+                if (item) {
+                    container.appendChild(item);
+                }
+                zone.classList.remove('correct', 'wrong');
+                zone.innerHTML = `<span style="color: #BDBDBD;">第${zone.dataset.position}句</span>`;
+            });
+
+            // 重新打乱
+            const items = Array.from(container.querySelectorAll('.sort-item'));
+            items.sort(() => Math.random() - 0.5).forEach(item => container.appendChild(item));
+            
+            document.getElementById('feedback2').style.display = 'none';
+        }
+
+        function checkSortResult() {
+            const dropZones = document.querySelectorAll('.drop-zone');
+            const correctOrder = currentPoemData.modules.m2.correctOrder;
+            let allFilled = true;
+            let allCorrect = true;
+
+            dropZones.forEach((zone, index) => {
+                const item = zone.querySelector('.sort-item');
+                if (!item) {
+                    allFilled = false;
+                    allCorrect = false;
+                } else {
+                    const text = item.dataset.text;
+                    if (text === correctOrder[index]) {
+                        zone.classList.add('correct');
+                        zone.classList.remove('wrong');
+                    } else {
+                        zone.classList.add('wrong');
+                        zone.classList.remove('correct');
+                        allCorrect = false;
+                    }
+                }
+            });
+
+            if (allFilled && allCorrect) {
+                showFeedback(2, true, '太棒了！诗句顺序完全正确！🎉');
+                addScore(2, 15);
+            } else if (allFilled) {
+                showFeedback(2, false, '顺序不太对哦，再想想~ 💪');
+            }
+        }
+
+        // 初始化录音功能
+        function initRecording() {
+            ['1', '5', '8'].forEach(module => {
+                const recordBtn = document.getElementById('recordBtn' + module);
+                if (recordBtn) {
+                    recordBtn.onclick = function() {
+                        toggleRecording(module);
+                    };
+                }
+            });
+        }
+
+        function toggleRecording(module) {
+            if (isRecording) {
+                stopRecording();
+            } else {
+                startRecording(module);
+            }
+        }
+
+        async function startRecording(module) {
+            try {
+                const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                mediaRecorder = new MediaRecorder(stream);
+                audioChunks = [];
+                recordingSeconds = 0;
+                isRecording = true;
+                currentRecordModule = module;
+
+                mediaRecorder.ondataavailable = e => audioChunks.push(e.data);
+                mediaRecorder.onstop = processRecording;
+
+                mediaRecorder.start();
+                
+                const recordBtn = document.getElementById('recordBtn' + module);
+                recordBtn.classList.add('recording');
+                document.getElementById('recordStatus' + module).textContent = '正在录音...';
+
+                recordingTimer = setInterval(() => {
+                    recordingSeconds++;
+                    document.getElementById('recordingTime' + module).textContent = formatTime(recordingSeconds);
+                }, 1000);
+
+                // 同时启动语音识别
+                if (SpeechRecognition) {
+                    startSpeechRecognition();
+                }
+            } catch (error) {
+                console.error('无法访问麦克风:', error);
+                showToast('无法访问麦克风，请检查权限设置');
+            }
+        }
+
+        function stopRecording() {
+            if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+                mediaRecorder.stop();
+                mediaRecorder.stream.getTracks().forEach(track => track.stop());
+            }
+            
+            if (speechRecognition) {
+                speechRecognition.stop();
+            }
+
+            clearInterval(recordingTimer);
+            
+            const recordBtn = document.getElementById('recordBtn' + currentRecordModule);
+            if (recordBtn) recordBtn.classList.remove('recording');
+            
+            isRecording = false;
+        }
+
+        function processRecording() {
+            const audioBlob = new Blob(audioChunks, { type: 'audio/webm' });
+            const reader = new FileReader();
+            reader.onloadend = function() {
+                // 录音完成，给出积极反馈
+                const module = currentRecordModule;
+                const feedback = getRecordingFeedback();
+                showFeedback(module, true, feedback);
+                addScore(module, getRecordingScore(module));
+            };
+            reader.readAsDataURL(audioBlob);
+        }
+
+        function getRecordingFeedback() {
+            const feedbacks = [
+                '朗读得真好听！🎤',
+                '太棒了！继续加油！✨',
+                '声音很清晰，有进步！💪',
+                '完成得很出色！🌟',
+                '你真是个小朗诵家！🏆'
+            ];
+            return feedbacks[Math.floor(Math.random() * feedbacks.length)];
+        }
+
+        function getRecordingScore(module) {
+            const scoreMap = { '1': 15, '5': 0, '8': 10 };
+            return scoreMap[module] || 0;
+        }
+
+        function formatTime(seconds) {
+            const mins = Math.floor(seconds / 60);
+            const secs = seconds % 60;
+            return `${mins}:${secs.toString().padStart(2, '0')}`;
+        }
+
+        // 语音识别
+        function startSpeechRecognition() {
+            if (!SpeechRecognition) return;
+
+            speechRecognition = new SpeechRecognition();
+            speechRecognition.lang = 'zh-CN';
+            speechRecognition.continuous = true;
+            speechRecognition.interimResults = false;
+
+            speechRecognition.onresult = function(event) {
+                const transcript = Array.from(event.results)
+                    .map(result => result[0].transcript)
+                    .join('');
+                console.log('识别结果:', transcript);
+            };
+
+            speechRecognition.onerror = function(event) {
+                console.log('语音识别错误:', event.error);
+            };
+
+            speechRecognition.start();
+        }
+
+        // 显示反馈
+        function showFeedback(module, success, message) {
+            const feedback = document.getElementById('feedback' + module);
+            feedback.className = 'feedback-area ' + (success ? 'feedback-success' : 'feedback-error');
+            feedback.innerHTML = `
+                <div class="feedback-title">${success ? '✅ 正确！' : '💪 继续加油！'}</div>
+                <div class="feedback-text">${message}</div>
+            `;
+            feedback.style.display = 'block';
+        }
+
+        // 添加分数
+        function addScore(module, score) {
+            if (moduleScores[module]) return; // 防止重复加分
+            moduleScores[module] = score;
+            totalScore += score;
+            document.getElementById('totalScore').textContent = totalScore;
+        }
+
+        // 初始化BGM
+        function initBGM() {
+            const bgmToggle = document.getElementById('bgmToggle');
+            const bgmAudio = document.getElementById('bgmAudio');
+            const playBGMBtn = document.getElementById('playBGMBtn');
+            const stopBGMBtn = document.getElementById('stopBGMBtn');
+
+            bgmToggle.onclick = function() {
+                toggleBGM();
+            };
+
+            playBGMBtn.onclick = function() {
+                toggleBGM();
+            };
+
+            stopBGMBtn.onclick = function() {
+                stopBGM();
+            };
+
+            bgmAudio.onended = function() {
+                bgmToggle.classList.remove('playing');
+                playBGMBtn.disabled = false;
+                stopBGMBtn.disabled = true;
+            };
+        }
+
+        function toggleBGM() {
+            const bgmAudio = document.getElementById('bgmAudio');
+            const bgmToggle = document.getElementById('bgmToggle');
+            const playBGMBtn = document.getElementById('playBGMBtn');
+            const stopBGMBtn = document.getElementById('stopBGMBtn');
+
+            if (bgmAudio.paused) {
+                bgmAudio.play();
+                bgmToggle.classList.add('playing');
+                playBGMBtn.disabled = true;
+                stopBGMBtn.disabled = false;
+            } else {
+                bgmAudio.pause();
+                bgmToggle.classList.remove('playing');
+                playBGMBtn.disabled = false;
+                stopBGMBtn.disabled = true;
+            }
+        }
+
+        function stopBGM() {
+            const bgmAudio = document.getElementById('bgmAudio');
+            const bgmToggle = document.getElementById('bgmToggle');
+            const playBGMBtn = document.getElementById('playBGMBtn');
+            const stopBGMBtn = document.getElementById('stopBGMBtn');
+
+            bgmAudio.pause();
+            bgmAudio.currentTime = 0;
+            bgmToggle.classList.remove('playing');
+            playBGMBtn.disabled = false;
+            stopBGMBtn.disabled = true;
+        }
+
+        // 检查语音支持
+        function checkSpeechSupport() {
+            if (!SpeechRecognition) {
+                ['1', '5', '8'].forEach(num => {
+                    const manualInput = document.getElementById('manualInput' + num);
+                    if (manualInput) {
+                        manualInput.style.display = 'block';
+                    }
+                });
+                showToast('建议使用 Chrome 浏览器以获得语音识别功能');
+            }
+        }
+
+        // AI朗读按钮
+        document.getElementById('playModelBtn').onclick = function() {
+            const audio = document.getElementById('modelAudio');
+            const replayBtn = document.getElementById('replayBtn');
+            
+            audio.play();
+            this.style.display = 'none';
+            replayBtn.style.display = 'inline-flex';
+        };
+
+        document.getElementById('replayBtn').onclick = function() {
+            const audio = document.getElementById('modelAudio');
+            audio.currentTime = 0;
+            audio.play();
+        };
+
+        // 显示完成页面
+        function showCompletionPage() {
+            const modules = document.querySelectorAll('.module-card');
+            modules.forEach(m => m.classList.remove('active'));
+            document.getElementById('completionPage').classList.add('active');
+
+            // 随机获取总评评价
+            const randomEval = evaluations[Math.floor(Math.random() * evaluations.length)];
+            const randomComment = randomEval.comments[Math.floor(Math.random() * randomEval.comments.length)];
+            
+            document.getElementById('completionMessage').textContent = 
+                `你已经完成了《${currentPoemData.title}》的全部学习！${randomComment}`;
+
+            // 显示星星
+            const starsDisplay = document.getElementById('starsDisplay');
+            const starCount = totalScore >= 80 ? 3 : totalScore >= 50 ? 2 : 1;
+            let starsHtml = '';
+            for (let i = 0; i < 3; i++) {
+                if (i < starCount) {
+                    starsHtml += `<span class="star-item earned">⭐</span>`;
+                } else {
+                    starsHtml += `<span class="star-item empty">⭐</span>`;
+                }
+            }
+            starsDisplay.innerHTML = starsHtml;
+
+            // 显示分数详情
+            const summary = document.getElementById('scoreSummary');
+            const moduleNames = ['诗韵朗读', '诗句排序', '诗典辨析', '诗意速判', '诗趣背诵', '诗画拼图', '诗情感悟', '诗乐吟诵'];
+            const moduleScores_list = [15, 15, 10, 10, 15, 15, 10, 10];
+            
+            let summaryHtml = '';
+            for (let i = 1; i <= 8; i++) {
+                const score = moduleScores[i] || 0;
+                const maxScore = moduleScores_list[i - 1];
+                summaryHtml += `
+                    <div class="score-item">
+                        <div class="score-item-label">${moduleNames[i - 1]}</div>
+                        <div class="score-item-value">${score}/${maxScore}</div>
+                    </div>
+                `;
+            }
+            summary.innerHTML = summaryHtml;
+
+            document.getElementById('totalScore').textContent = totalScore;
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // 重新学习
+        function restartLearning() {
+            initLearningPage();
+        }
+
+        // 返回首页
+        function goHome() {
+            document.getElementById('learningPage').style.display = 'none';
+            document.getElementById('homePage').style.display = 'block';
+            stopBGM();
+        }
+    </script>
+</body>
+</html>

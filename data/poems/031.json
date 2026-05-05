@@ -1,0 +1,163 @@
+{
+  "id": "031",
+  "title": "舟夜书所见",
+  "dynasty": "",
+  "author": "",
+  "fullText": "月黑见渔灯，孤光一点萤。微微风簇浪，散作满河星。",
+  "sentences": [
+    "月黑见渔灯，",
+    "孤光一点萤。",
+    "微微风簇浪，",
+    "散作满河星。"
+  ],
+  "audioUrl": "./audio/reading/031.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/031/1.png",
+    "2": "./images/puzzle/031/2.png",
+    "3": "./images/puzzle/031/3.png",
+    "4": "./images/puzzle/031/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "月黑见渔灯",
+        "孤光一点萤",
+        "微微风簇浪",
+        "散作满河星"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《舟夜书所见》的作者是（）",
+          "options": [
+            "A. 查慎行",
+            "B. 高鼎"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 清",
+            "B. 宋"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“孤光”指的是（）",
+          "options": [
+            "A. 孤单的灯光",
+            "B. 明亮的月光"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“风簇浪”中“簇”的意思是（）",
+          "options": [
+            "A. 涌起",
+            "B. 吹散"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "月黑见渔灯",
+          "options": [
+            "A. 漆黑夜晚看见渔灯",
+            "B. 明亮夜晚看见渔灯"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "孤光一点萤",
+          "options": [
+            "A. 灯光像一只萤火虫",
+            "B. 灯光像一轮明月"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "微微风簇浪",
+          "options": [
+            "A. 微风吹起细细波浪",
+            "B. 狂风卷起巨大波浪"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "散作满河星",
+          "options": [
+            "A. 灯光散成满河星星",
+            "B. 天上星星落满河面"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：月黑（）渔灯，孤光一（）萤。微微风（）浪，散作满河（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描绘的是（）",
+          "options": [
+            "A. 夜晚河面渔灯的美景",
+            "B. 白天河边的热闹景象"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现夜景优美的诗句是（）",
+          "options": [
+            "A. 散作满河星",
+            "B. 春风吹又生"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

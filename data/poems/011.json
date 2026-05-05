@@ -1,0 +1,147 @@
+{
+  "id": "011",
+  "title": "小池",
+  "dynasty": "",
+  "author": "",
+  "fullText": "泉眼无声惜细流，树阴照水爱晴柔。小荷才露尖尖角，早有蜻蜓立上头。",
+  "sentences": [
+    "泉眼无声惜细流，",
+    "树阴照水爱晴柔。",
+    "小荷才露尖尖角，",
+    "早有蜻蜓立上头。"
+  ],
+  "audioUrl": "./audio/reading/011.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/011/1.png",
+    "2": "./images/puzzle/011/2.png",
+    "3": "./images/puzzle/011/3.png",
+    "4": "./images/puzzle/011/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "泉眼无声惜细流",
+        "树阴照水爱晴柔",
+        "小荷才露尖尖角",
+        "早有蜻蜓立上头"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《小池》作者是（）",
+          "options": [
+            "A. 唐寅",
+            "B. 杨万里"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“泉眼无声惜细流”中“惜”的意思是（）",
+          "options": [
+            "A. 可惜",
+            "B. 爱惜"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "泉眼无声惜细流",
+          "options": [
+            "A. 泉眼大声喷出泉水",
+            "B. 泉眼爱惜泉水悄悄流淌"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "树阴照水爱晴柔",
+          "options": [
+            "A. 树叶落在水面随风飘动",
+            "B. 树影倒映水中喜爱晴天柔景"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "小荷才露尖尖角",
+          "options": [
+            "A. 大荷叶铺满整个池塘",
+            "B. 嫩荷叶刚露出尖尖的角"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：泉眼无（）惜细流，树阴照水爱晴（）。小荷才露尖尖（），早有（）蜓立上头。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 思念亲人",
+            "B. 喜爱夏日小池美景"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现小池美景的诗句是（）",
+          "options": [
+            "A. 低头思故乡",
+            "B. 小荷才露尖尖角"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

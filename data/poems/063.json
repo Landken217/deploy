@@ -1,0 +1,163 @@
+{
+  "id": "063",
+  "title": "塞下曲",
+  "dynasty": "",
+  "author": "",
+  "fullText": "月黑雁飞高，单于夜遁逃。欲将轻骑逐，大雪满弓刀。",
+  "sentences": [
+    "月黑雁飞高，",
+    "单于夜遁逃。",
+    "欲将轻骑逐，",
+    "大雪满弓刀。"
+  ],
+  "audioUrl": "./audio/reading/063.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/063/1.png",
+    "2": "./images/puzzle/063/2.png",
+    "3": "./images/puzzle/063/3.png",
+    "4": "./images/puzzle/063/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "月黑雁飞高",
+        "单于夜遁逃",
+        "欲将轻骑逐",
+        "大雪满弓刀"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《塞下曲》的作者是（）",
+          "options": [
+            "A. 卢纶",
+            "B. 卢钺"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“遁逃”的意思是（）",
+          "options": [
+            "A. 逃跑",
+            "B. 进攻"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“逐”的意思是（）",
+          "options": [
+            "A. 追赶",
+            "B. 驱逐"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "月黑雁飞高",
+          "options": [
+            "A. 黑夜大雁高飞",
+            "B. 白天大雁高飞"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "单于夜遁逃",
+          "options": [
+            "A. 敌军首领夜晚逃跑",
+            "B. 敌军首领夜晚进攻"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "欲将轻骑逐",
+          "options": [
+            "A. 想要率领骑兵追赶",
+            "B. 想要放弃追赶"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "大雪满弓刀",
+          "options": [
+            "A. 大雪落满弓和刀",
+            "B. 大雪落满身上"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：月黑雁飞（），单于夜遁（）。欲将轻骑（），大雪满弓（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表现的是（）",
+          "options": [
+            "A. 将士的威武与英勇",
+            "B. 战争的残酷"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现英勇的诗句是（）",
+          "options": [
+            "A. 欲将轻骑逐",
+            "B. 春眠不觉晓"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

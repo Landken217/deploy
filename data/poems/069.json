@@ -1,0 +1,163 @@
+{
+  "id": "069",
+  "title": "己亥杂诗",
+  "dynasty": "",
+  "author": "",
+  "fullText": "九州生气恃风雷，万马齐喑究可哀。我劝天公重抖擞，不拘一格降人材。",
+  "sentences": [
+    "九州生气恃风雷，",
+    "万马齐喑究可哀。",
+    "我劝天公重抖擞，",
+    "不拘一格降人材。"
+  ],
+  "audioUrl": "./audio/reading/069.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/069/1.png",
+    "2": "./images/puzzle/069/2.png",
+    "3": "./images/puzzle/069/3.png",
+    "4": "./images/puzzle/069/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "九州生气恃风雷",
+        "万马齐喑究可哀",
+        "我劝天公重抖擞",
+        "不拘一格降人材"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《己亥杂诗》作者是（）",
+          "options": [
+            "A. 龚自珍",
+            "B. 白居易"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 清",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“恃”的意思是（）",
+          "options": [
+            "A. 依靠",
+            "B. 欺负"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“抖擞”的意思是（）",
+          "options": [
+            "A. 振作精神",
+            "B. 发抖"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "九州生气恃风雷",
+          "options": [
+            "A. 国家生机依靠疾风迅雷",
+            "B. 国家生气是因为打雷"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "万马齐喑究可哀",
+          "options": [
+            "A. 朝野沉默令人悲哀",
+            "B. 万马奔跑十分热闹"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "我劝天公重抖擞",
+          "options": [
+            "A. 我劝上天振作精神",
+            "B. 我劝人们不要害怕"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "不拘一格降人材",
+          "options": [
+            "A. 不拘泥一格降下人才",
+            "B. 只给一种格式的人才"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：九州生气恃风（），万马齐喑究可（）。我劝天公重抖（），不拘一格降人（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 渴望变革、渴求人才",
+            "B. 喜爱自然风光"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现渴求人才的诗句是（）",
+          "options": [
+            "A. 不拘一格降人材",
+            "B. 小荷才露尖尖角"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

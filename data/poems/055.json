@@ -1,0 +1,163 @@
+{
+  "id": "055",
+  "title": "四时田园杂兴（其二十五）",
+  "dynasty": "",
+  "author": "",
+  "fullText": "梅子金黄杏子肥，麦花雪白菜花稀。日长篱落无人过，惟有蜻蜓蛱蝶飞。",
+  "sentences": [
+    "梅子金黄杏子肥，",
+    "麦花雪白菜花稀。",
+    "日长篱落无人过，",
+    "惟有蜻蜓蛱蝶飞。"
+  ],
+  "audioUrl": "./audio/reading/055.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/055/1.png",
+    "2": "./images/puzzle/055/2.png",
+    "3": "./images/puzzle/055/3.png",
+    "4": "./images/puzzle/055/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "梅子金黄杏子肥",
+        "麦花雪白菜花稀",
+        "日长篱落无人过",
+        "惟有蜻蜓蛱蝶飞"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗的作者是（）",
+          "options": [
+            "A. 范成大",
+            "B. 曾几"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“惟有”的意思是（）",
+          "options": [
+            "A. 只有",
+            "B. 没有"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“蛱蝶”指的是（）",
+          "options": [
+            "A. 蝴蝶",
+            "B. 蜻蜓"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "梅子金黄杏子肥",
+          "options": [
+            "A. 梅子金黄，杏子饱满",
+            "B. 梅子青绿，杏子瘦小"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "麦花雪白菜花稀",
+          "options": [
+            "A. 麦花雪白，菜花稀疏",
+            "B. 麦花金黄，菜花茂盛"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "日长篱落无人过",
+          "options": [
+            "A. 白天漫长，路上没人经过",
+            "B. 白天热闹，路上人来人往"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "惟有蜻蜓蛱蝶飞",
+          "options": [
+            "A. 只有蜻蜓蝴蝶飞舞",
+            "B. 有很多人在田间劳作"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：梅子金黄杏子（），麦花雪白菜花（）。日长篱落无人（），惟有蜻蜓蛱蝶（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描绘的是（）",
+          "options": [
+            "A. 夏日田园的宁静美景",
+            "B. 冬日田园的萧条"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现田园美景的诗句是（）",
+          "options": [
+            "A. 梅子金黄杏子肥",
+            "B. 独钓寒江雪"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

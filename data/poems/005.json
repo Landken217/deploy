@@ -1,0 +1,147 @@
+{
+  "id": "005",
+  "title": "风",
+  "dynasty": "",
+  "author": "",
+  "fullText": "解落三秋叶，能开二月花。过江千尺浪，入竹万竿斜。",
+  "sentences": [
+    "解落三秋叶，",
+    "能开二月花。",
+    "过江千尺浪，",
+    "入竹万竿斜。"
+  ],
+  "audioUrl": "./audio/reading/005.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/005/1.png",
+    "2": "./images/puzzle/005/2.png",
+    "3": "./images/puzzle/005/3.png",
+    "4": "./images/puzzle/005/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "解落三秋叶",
+        "能开二月花",
+        "过江千尺浪",
+        "入竹万竿斜"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《风》的作者是（）",
+          "options": [
+            "A. 贺知章",
+            "B. 李峤"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 清",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“解落三秋叶”中“解落”的意思是（）",
+          "options": [
+            "A. 接住",
+            "B. 吹落"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "解落三秋叶",
+          "options": [
+            "A. 风能吹开春天的花朵",
+            "B. 风能吹落秋天的树叶"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "能开二月花",
+          "options": [
+            "A. 风能吹落夏天的荷花",
+            "B. 风能吹开二月的鲜花"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "过江千尺浪",
+          "options": [
+            "A. 风吹过田野吹动禾苗",
+            "B. 风吹过江面掀起大浪"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：解落三秋（），能开二月（）。过江千尺（），入竹万竿（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描写的是（）",
+          "options": [
+            "A. 雨的温柔",
+            "B. 风的神奇与力量"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现风的力量的诗句是（）",
+          "options": [
+            "A. 汗滴禾下土",
+            "B. 过江千尺浪"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

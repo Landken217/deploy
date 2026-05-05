@@ -1,0 +1,163 @@
+{
+  "id": "054",
+  "title": "别董大",
+  "dynasty": "",
+  "author": "",
+  "fullText": "千里黄云白日曛，北风吹雁雪纷纷。莫愁前路无知己，天下谁人不识君。",
+  "sentences": [
+    "千里黄云白日曛，",
+    "北风吹雁雪纷纷。",
+    "莫愁前路无知己，",
+    "天下谁人不识君。"
+  ],
+  "audioUrl": "./audio/reading/054.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/054/1.png",
+    "2": "./images/puzzle/054/2.png",
+    "3": "./images/puzzle/054/3.png",
+    "4": "./images/puzzle/054/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "千里黄云白日曛",
+        "北风吹雁雪纷纷",
+        "莫愁前路无知己",
+        "天下谁人不识君"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《别董大》的作者是（）",
+          "options": [
+            "A. 高适",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“曛”的意思是（）",
+          "options": [
+            "A. 昏暗",
+            "B. 明亮"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“君”指的是（）",
+          "options": [
+            "A. 董大",
+            "B. 君王"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "千里黄云白日曛",
+          "options": [
+            "A. 漫天黄云，太阳昏暗",
+            "B. 晴空万里，太阳明亮"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "北风吹雁雪纷纷",
+          "options": [
+            "A. 北风刮着，大雪纷飞",
+            "B. 春风吹着，小雨纷纷"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "莫愁前路无知己",
+          "options": [
+            "A. 不要担心前路没有知己",
+            "B. 担心前路没有知己"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "天下谁人不识君",
+          "options": [
+            "A. 天下没人认识你",
+            "B. 天下人都认识你"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：千里黄云白日（），北风吹雁雪（）（）。莫愁前路无（）己，天下谁人不（）君。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 对友人的鼓励与祝福",
+            "B. 离别后的悲伤"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现鼓励的诗句是（）",
+          "options": [
+            "A. 莫愁前路无知己",
+            "B. 低头思故乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

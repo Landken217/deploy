@@ -1,0 +1,163 @@
+{
+  "id": "074",
+  "title": "观书有感（其一）",
+  "dynasty": "",
+  "author": "",
+  "fullText": "半亩方塘一鉴开，天光云影共徘徊。问渠那得清如许？为有源头活水来。",
+  "sentences": [
+    "半亩方塘一鉴开，",
+    "天光云影共徘徊。",
+    "问渠那得清如许？",
+    "为有源头活水来。"
+  ],
+  "audioUrl": "./audio/reading/074.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/074/1.png",
+    "2": "./images/puzzle/074/2.png",
+    "3": "./images/puzzle/074/3.png",
+    "4": "./images/puzzle/074/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "半亩方塘一鉴开",
+        "天光云影共徘徊",
+        "问渠那得清如许",
+        "为有源头活水来"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗作者是（）",
+          "options": [
+            "A. 朱熹",
+            "B. 苏轼"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“鉴”的意思是（）",
+          "options": [
+            "A. 镜子",
+            "B. 书签"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“渠”在这里指（）",
+          "options": [
+            "A. 方塘",
+            "B. 水渠"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "半亩方塘一鉴开",
+          "options": [
+            "A. 半亩方塘像一面镜子打开",
+            "B. 半亩池塘像一块田地"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "天光云影共徘徊",
+          "options": [
+            "A. 天光云影在水面来回移动",
+            "B. 天光云影消失不见"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "问渠那得清如许",
+          "options": [
+            "A. 问池塘为何如此清澈",
+            "B. 问水渠为何如此浑浊"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "为有源头活水来",
+          "options": [
+            "A. 因为有源源不断的活水流入",
+            "B. 因为是一潭死水"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：半亩方塘一鉴（），天光云影共徘（）。问渠那得清如（），为有源头活水（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗告诉我们（）",
+          "options": [
+            "A. 要不断学习新知识，才能心灵澄明",
+            "B. 要多照镜子"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现道理的诗句是（）",
+          "options": [
+            "A. 为有源头活水来",
+            "B. 春眠不觉晓"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

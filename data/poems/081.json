@@ -1,0 +1,163 @@
+{
+  "id": "081",
+  "title": "从军行",
+  "dynasty": "",
+  "author": "",
+  "fullText": "青海长云暗雪山，孤城遥望玉门关。黄沙百战穿金甲，不破楼兰终不还。",
+  "sentences": [
+    "青海长云暗雪山，",
+    "孤城遥望玉门关。",
+    "黄沙百战穿金甲，",
+    "不破楼兰终不还。"
+  ],
+  "audioUrl": "./audio/reading/081.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/081/1.png",
+    "2": "./images/puzzle/081/2.png",
+    "3": "./images/puzzle/081/3.png",
+    "4": "./images/puzzle/081/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "青海长云暗雪山",
+        "孤城遥望玉门关",
+        "黄沙百战穿金甲",
+        "不破楼兰终不还"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《从军行》作者是（）",
+          "options": [
+            "A. 王昌龄",
+            "B. 卢纶"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 元"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“穿”的意思是（）",
+          "options": [
+            "A. 磨破",
+            "B. 穿上"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“终不还”意思是（）",
+          "options": [
+            "A. 绝不归还",
+            "B. 终于回家"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "青海长云暗雪山",
+          "options": [
+            "A. 青海湖上浓云遮蔽雪山",
+            "B. 晴天阳光照亮雪山"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "孤城遥望玉门关",
+          "options": [
+            "A. 一座孤城遥望着玉门关",
+            "B. 很多城池守卫玉门关"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "黄沙百战穿金甲",
+          "options": [
+            "A. 沙漠中百战磨破金属铠甲",
+            "B. 沙漠中百战铠甲完好"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "不破楼兰终不还",
+          "options": [
+            "A. 不打败敌人绝不回家",
+            "B. 打败敌人马上回家"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：青海长云暗雪（），孤城遥望玉门（）。黄沙百战穿金（），不破楼兰终不（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表现将士（）",
+          "options": [
+            "A. 保家卫国、誓死杀敌的壮志",
+            "B. 害怕战争"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现壮志的诗句是（）",
+          "options": [
+            "A. 不破楼兰终不还",
+            "B. 粒粒皆辛苦"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

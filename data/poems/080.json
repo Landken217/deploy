@@ -1,0 +1,163 @@
+{
+  "id": "080",
+  "title": "鸟鸣涧",
+  "dynasty": "",
+  "author": "",
+  "fullText": "人闲桂花落，夜静春山空。月出惊山鸟，时鸣春涧中。",
+  "sentences": [
+    "人闲桂花落，",
+    "夜静春山空。",
+    "月出惊山鸟，",
+    "时鸣春涧中。"
+  ],
+  "audioUrl": "./audio/reading/080.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/080/1.png",
+    "2": "./images/puzzle/080/2.png",
+    "3": "./images/puzzle/080/3.png",
+    "4": "./images/puzzle/080/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "人闲桂花落",
+        "夜静春山空",
+        "月出惊山鸟",
+        "时鸣春涧中"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《鸟鸣涧》作者是（）",
+          "options": [
+            "A. 王维",
+            "B. 孟浩然"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“闲”的意思是（）",
+          "options": [
+            "A. 安静、悠闲",
+            "B. 空闲"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“时鸣”意思是（）",
+          "options": [
+            "A. 不时鸣叫",
+            "B. 一直鸣叫"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "人闲桂花落",
+          "options": [
+            "A. 人心安静，桂花轻轻飘落",
+            "B. 人很忙碌，桂花飘落"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "夜静春山空",
+          "options": [
+            "A. 春夜寂静山林空寂",
+            "B. 夜晚热闹山林拥挤"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "月出惊山鸟",
+          "options": [
+            "A. 月亮升起惊动山中鸟儿",
+            "B. 太阳升起惊动鸟儿"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "时鸣春涧中",
+          "options": [
+            "A. 鸟儿不时在山涧中鸣叫",
+            "B. 鸟儿一直大声鸣叫"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：人闲桂花（），夜静春山（）。月出惊山（），时鸣春涧（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描绘的是（）",
+          "options": [
+            "A. 春夜山间的幽静空灵之美",
+            "B. 夏夜山间的热闹"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现幽静的诗句是（）",
+          "options": [
+            "A. 夜静春山空",
+            "B. 床前明月光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

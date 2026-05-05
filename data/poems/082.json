@@ -1,0 +1,163 @@
+{
+  "id": "082",
+  "title": "秋夜将晓出篱门迎凉有感",
+  "dynasty": "",
+  "author": "",
+  "fullText": "三万里河东入海，五千仞岳上摩天。遗民泪尽胡尘里，南望王师又一年。",
+  "sentences": [
+    "三万里河东入海，",
+    "五千仞岳上摩天。",
+    "遗民泪尽胡尘里，",
+    "南望王师又一年。"
+  ],
+  "audioUrl": "./audio/reading/082.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/082/1.png",
+    "2": "./images/puzzle/082/2.png",
+    "3": "./images/puzzle/082/3.png",
+    "4": "./images/puzzle/082/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "三万里河东入海",
+        "五千仞岳上摩天",
+        "遗民泪尽胡尘里",
+        "南望王师又一年"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗作者是（）",
+          "options": [
+            "A. 陆游",
+            "B. 林升"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“摩天”意思是（）",
+          "options": [
+            "A. 碰到天",
+            "B. 摩托车"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“遗民”指（）",
+          "options": [
+            "A. 被金人占领区的宋朝百姓",
+            "B. 死去的人"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "三万里河东入海",
+          "options": [
+            "A. 三万里长的黄河向东奔流入海",
+            "B. 长江向东流入大海"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "五千仞岳上摩天",
+          "options": [
+            "A. 五千仞高的山岳高耸接天",
+            "B. 低矮的山丘连绵起伏"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "遗民泪尽胡尘里",
+          "options": [
+            "A. 沦陷区百姓在胡尘中哭干眼泪",
+            "B. 百姓开心地笑"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "南望王师又一年",
+          "options": [
+            "A. 盼望朝廷军队一年又一年",
+            "B. 不想盼望军队"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：三万里河东入（），五千仞岳上摩（）。遗民泪尽胡尘（），南望王师又一（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 对失地百姓的同情与对国家统一的渴望",
+            "B. 喜爱山河壮丽"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现忧国忧民的诗句是（）",
+          "options": [
+            "A. 遗民泪尽胡尘里",
+            "B. 低头思故乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

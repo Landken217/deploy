@@ -1,0 +1,163 @@
+{
+  "id": "071",
+  "title": "枫桥夜泊",
+  "dynasty": "",
+  "author": "",
+  "fullText": "月落乌啼霜满天，江枫渔火对愁眠。姑苏城外寒山寺，夜半钟声到客船。",
+  "sentences": [
+    "月落乌啼霜满天，",
+    "江枫渔火对愁眠。",
+    "姑苏城外寒山寺，",
+    "夜半钟声到客船。"
+  ],
+  "audioUrl": "./audio/reading/071.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/071/1.png",
+    "2": "./images/puzzle/071/2.png",
+    "3": "./images/puzzle/071/3.png",
+    "4": "./images/puzzle/071/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "月落乌啼霜满天",
+        "江枫渔火对愁眠",
+        "姑苏城外寒山寺",
+        "夜半钟声到客船"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《枫桥夜泊》作者是（）",
+          "options": [
+            "A. 张继",
+            "B. 杜甫"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“愁眠”的意思是（）",
+          "options": [
+            "A. 忧愁难眠",
+            "B. 睡得香"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“姑苏”指的是（）",
+          "options": [
+            "A. 苏州",
+            "B. 杭州"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "月落乌啼霜满天",
+          "options": [
+            "A. 月亮落下乌鸦啼叫寒气满天",
+            "B. 太阳升起天气温暖"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "江枫渔火对愁眠",
+          "options": [
+            "A. 江边枫树渔火相伴，诗人忧愁难眠",
+            "B. 江边热闹，睡得很香"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "姑苏城外寒山寺",
+          "options": [
+            "A. 苏州城外有座寒山寺",
+            "B. 杭州城外有座寺庙"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "夜半钟声到客船",
+          "options": [
+            "A. 半夜钟声传到客船",
+            "B. 早晨钟声传到村庄"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：月落乌啼霜满（），江枫渔火对愁（）。姑苏城外寒山（），夜半钟声到客（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 旅途孤寂与思乡之情",
+            "B. 旅途开心快乐"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现思乡孤寂的诗句是（）",
+          "options": [
+            "A. 江枫渔火对愁眠",
+            "B. 春风吹又生"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

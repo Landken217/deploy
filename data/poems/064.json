@@ -1,0 +1,163 @@
+{
+  "id": "064",
+  "title": "墨梅",
+  "dynasty": "",
+  "author": "",
+  "fullText": "我家洗砚池头树，朵朵花开淡墨痕。不要人夸好颜色，只留清气满乾坤。",
+  "sentences": [
+    "我家洗砚池头树，",
+    "朵朵花开淡墨痕。",
+    "不要人夸好颜色，",
+    "只留清气满乾坤。"
+  ],
+  "audioUrl": "./audio/reading/064.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/064/1.png",
+    "2": "./images/puzzle/064/2.png",
+    "3": "./images/puzzle/064/3.png",
+    "4": "./images/puzzle/064/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "我家洗砚池头树",
+        "朵朵花开淡墨痕",
+        "不要人夸好颜色",
+        "只留清气满乾坤"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《墨梅》的作者是（）",
+          "options": [
+            "A. 王冕",
+            "B. 白居易"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 元",
+            "B. 宋"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“清气”的意思是（）",
+          "options": [
+            "A. 清香的气节",
+            "B. 干净的空气"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“乾坤”指的是（）",
+          "options": [
+            "A. 天地",
+            "B. 乾坤圈"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "我家洗砚池头树",
+          "options": [
+            "A. 我家洗砚池边有梅树",
+            "B. 我家花园里有桃树"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "朵朵花开淡墨痕",
+          "options": [
+            "A. 朵朵梅花像淡墨画成",
+            "B. 朵朵梅花颜色鲜艳"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "不要人夸好颜色",
+          "options": [
+            "A. 不需要别人夸颜色美",
+            "B. 想要别人夸颜色美"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "只留清气满乾坤",
+          "options": [
+            "A. 只留清香充满天地间",
+            "B. 只留颜色充满天地间"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：我家洗砚池头（），朵朵花开淡墨（）。不要人夸好颜（），只留清气满乾（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗赞美梅花（）",
+          "options": [
+            "A. 淡泊名利、高洁正直",
+            "B. 追求名利"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现品格的诗句是（）",
+          "options": [
+            "A. 只留清气满乾坤",
+            "B. 小荷才露尖尖角"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

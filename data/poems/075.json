@@ -1,0 +1,163 @@
+{
+  "id": "075",
+  "title": "观书有感（其二）",
+  "dynasty": "",
+  "author": "",
+  "fullText": "昨夜江边春水生，蒙冲巨舰一毛轻。向来枉费推移力，此日中流自在行。",
+  "sentences": [
+    "昨夜江边春水生，",
+    "蒙冲巨舰一毛轻。",
+    "向来枉费推移力，",
+    "此日中流自在行。"
+  ],
+  "audioUrl": "./audio/reading/075.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/075/1.png",
+    "2": "./images/puzzle/075/2.png",
+    "3": "./images/puzzle/075/3.png",
+    "4": "./images/puzzle/075/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "昨夜江边春水生",
+        "蒙冲巨舰一毛轻",
+        "向来枉费推移力",
+        "此日中流自在行"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗作者是（）",
+          "options": [
+            "A. 朱熹",
+            "B. 陆游"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“蒙冲巨舰”指（）",
+          "options": [
+            "A. 大战船",
+            "B. 小渔船"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“自在行”意思是（）",
+          "options": [
+            "A. 自由自在航行",
+            "B. 费力推行"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "昨夜江边春水生",
+          "options": [
+            "A. 昨夜江边春水涨起来",
+            "B. 昨夜江边春水干涸"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "蒙冲巨舰一毛轻",
+          "options": [
+            "A. 大战船轻如一根羽毛",
+            "B. 大战船重得推不动"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "向来枉费推移力",
+          "options": [
+            "A. 从前白费力气去推船",
+            "B. 从前轻松推动船"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "此日中流自在行",
+          "options": [
+            "A. 今天在江心自在航行",
+            "B. 今天在岸边费力推行"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：昨夜江边春水（），蒙冲巨舰一毛（）。向来枉费推移（），此日中流自在（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗告诉我们（）",
+          "options": [
+            "A. 厚积薄发、事半功倍",
+            "B. 要多用力气干活"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现道理的诗句是（）",
+          "options": [
+            "A. 此日中流自在行",
+            "B. 小荷才露尖尖角"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

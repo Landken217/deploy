@@ -1,0 +1,163 @@
+{
+  "id": "050",
+  "title": "嫦娥",
+  "dynasty": "",
+  "author": "",
+  "fullText": "云母屏风烛影深，长河渐落晓星沉。嫦娥应悔偷灵药，碧海青天夜夜心。",
+  "sentences": [
+    "云母屏风烛影深，",
+    "长河渐落晓星沉。",
+    "嫦娥应悔偷灵药，",
+    "碧海青天夜夜心。"
+  ],
+  "audioUrl": "./audio/reading/050.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/050/1.png",
+    "2": "./images/puzzle/050/2.png",
+    "3": "./images/puzzle/050/3.png",
+    "4": "./images/puzzle/050/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "云母屏风烛影深",
+        "长河渐落晓星沉",
+        "嫦娥应悔偷灵药",
+        "碧海青天夜夜心"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《嫦娥》的作者是（）",
+          "options": [
+            "A. 李商隐",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“长河”指的是（）",
+          "options": [
+            "A. 银河",
+            "B. 长长的河流"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“灵药”指的是（）",
+          "options": [
+            "A. 长生不老药",
+            "B. 普通的药"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "云母屏风烛影深",
+          "options": [
+            "A. 屏风上烛影昏暗",
+            "B. 屏风上烛影明亮"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "长河渐落晓星沉",
+          "options": [
+            "A. 银河西斜，晨星下沉",
+            "B. 银河升起，晨星明亮"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "嫦娥应悔偷灵药",
+          "options": [
+            "A. 嫦娥后悔偷灵药",
+            "B. 嫦娥开心偷灵药"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "碧海青天夜夜心",
+          "options": [
+            "A. 嫦娥夜夜孤独寂寞",
+            "B. 嫦娥夜夜开心快乐"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：云母屏风烛影（），长河渐落晓星（）。嫦娥应悔偷（）药，碧海青天夜夜（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 嫦娥的孤独与悔恨",
+            "B. 对月亮的喜爱"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现情感的诗句是（）",
+          "options": [
+            "A. 碧海青天夜夜心",
+            "B. 粒粒皆辛苦"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

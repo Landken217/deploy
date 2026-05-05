@@ -1,0 +1,163 @@
+{
+  "id": "013",
+  "title": "梅花",
+  "dynasty": "",
+  "author": "",
+  "fullText": "墙角数枝梅，凌寒独自开。遥知不是雪，为有暗香来。",
+  "sentences": [
+    "墙角数枝梅，",
+    "凌寒独自开。",
+    "遥知不是雪，",
+    "为有暗香来。"
+  ],
+  "audioUrl": "./audio/reading/013.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/013/1.png",
+    "2": "./images/puzzle/013/2.png",
+    "3": "./images/puzzle/013/3.png",
+    "4": "./images/puzzle/013/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "墙角数枝梅",
+        "凌寒独自开",
+        "遥知不是雪",
+        "为有暗香来"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《梅花》的作者是（）",
+          "options": [
+            "A. 王安石",
+            "B. 苏轼"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“凌寒独自开”中“凌寒”的意思是（）",
+          "options": [
+            "A. 躲避寒冷",
+            "B. 冒着寒冷"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“为有暗香来”中“暗香”的意思是（）",
+          "options": [
+            "A. 浓浓的香气",
+            "B. 淡淡的香气"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "墙角数枝梅",
+          "options": [
+            "A. 墙角有几枝桃花",
+            "B. 墙角有几枝梅花"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "凌寒独自开",
+          "options": [
+            "A. 梅花冒着寒冷独自开放",
+            "B. 梅花在春天温暖开放"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "遥知不是雪",
+          "options": [
+            "A. 远远望去以为是雪花",
+            "B. 远远望去知道不是雪"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "为有暗香来",
+          "options": [
+            "A. 因为有淡淡的香气飘来",
+            "B. 因为有浓浓的花香飘来"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：墙角数枝（），凌寒（）自开。遥知不是（），为有暗（）来。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 讨厌冬天的寒冷",
+            "B. 赞美梅花坚强耐寒的品格"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "能体现梅花品格的诗句是（）",
+          "options": [
+            "A. 凌寒独自开",
+            "B. 春风吹又生"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

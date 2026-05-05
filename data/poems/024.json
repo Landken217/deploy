@@ -1,0 +1,163 @@
+{
+  "id": "024",
+  "title": "晓出净慈寺送林子方",
+  "dynasty": "",
+  "author": "",
+  "fullText": "毕竟西湖六月中，风光不与四时同。接天莲叶无穷碧，映日荷花别样红。",
+  "sentences": [
+    "毕竟西湖六月中，",
+    "风光不与四时同。",
+    "接天莲叶无穷碧，",
+    "映日荷花别样红。"
+  ],
+  "audioUrl": "./audio/reading/024.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/024/1.png",
+    "2": "./images/puzzle/024/2.png",
+    "3": "./images/puzzle/024/3.png",
+    "4": "./images/puzzle/024/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "毕竟西湖六月中",
+        "风光不与四时同",
+        "接天莲叶无穷碧",
+        "映日荷花别样红"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗的作者是（）",
+          "options": [
+            "A. 苏轼",
+            "B. 杨万里"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“四时”的意思是（）",
+          "options": [
+            "A. 四个时辰",
+            "B. 四季"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“别样红”的意思是（）",
+          "options": [
+            "A. 普通的红",
+            "B. 特别红、格外红"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "毕竟西湖六月中",
+          "options": [
+            "A. 到底是西湖的三月啊",
+            "B. 到底是西湖的六月啊"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "风光不与四时同",
+          "options": [
+            "A. 景色和四季其他时候都相同",
+            "B. 景色和四季其他时候都不同"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "接天莲叶无穷碧",
+          "options": [
+            "A. 荷叶很少，颜色发黄",
+            "B. 莲叶无边无际，好像连接着天空，一片碧绿"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "映日荷花别样红",
+          "options": [
+            "A. 荷花在月光照耀下，格外洁白",
+            "B. 荷花在阳光照耀下，格外红艳"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：毕竟西（）六月中，风光不与（）时同。接天莲（）无穷碧，映日荷（）别样红。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 惋惜荷花的凋谢",
+            "B. 赞美西湖六月荷花的艳丽多姿"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现荷花艳丽的诗句是（）",
+          "options": [
+            "A. 小荷才露尖尖角",
+            "B. 接天莲叶无穷碧，映日荷花别样红"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

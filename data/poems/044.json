@@ -1,0 +1,163 @@
+{
+  "id": "044",
+  "title": "九月九日忆山东兄弟",
+  "dynasty": "",
+  "author": "",
+  "fullText": "独在异乡为异客，每逢佳节倍思亲。遥知兄弟登高处，遍插茱萸少一人。",
+  "sentences": [
+    "独在异乡为异客，",
+    "每逢佳节倍思亲。",
+    "遥知兄弟登高处，",
+    "遍插茱萸少一人。"
+  ],
+  "audioUrl": "./audio/reading/044.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/044/1.png",
+    "2": "./images/puzzle/044/2.png",
+    "3": "./images/puzzle/044/3.png",
+    "4": "./images/puzzle/044/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "独在异乡为异客",
+        "每逢佳节倍思亲",
+        "遥知兄弟登高处",
+        "遍插茱萸少一人"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗的作者是（）",
+          "options": [
+            "A. 王维",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 清"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“九月九日”指的是（）",
+          "options": [
+            "A. 重阳节",
+            "B. 中秋节"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“异乡”指的是（）",
+          "options": [
+            "A. 外地、他乡",
+            "B. 家乡"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "独在异乡为异客",
+          "options": [
+            "A. 独自在外地做客",
+            "B. 和家人在家乡生活"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "每逢佳节倍思亲",
+          "options": [
+            "A. 每逢节日更加思念亲人",
+            "B. 每逢节日不想念亲人"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "遥知兄弟登高处",
+          "options": [
+            "A. 远方兄弟登高望远",
+            "B. 远方兄弟在家休息"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "遍插茱萸少一人",
+          "options": [
+            "A. 大家插茱萸少了我一人",
+            "B. 大家插茱萸人都到齐了"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：独在异乡为（）客，每逢佳节（）思亲。遥知兄弟登高（），遍插茱萸少一（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 重阳节思念亲人的情感",
+            "B. 赞美秋天的景色"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现思念亲人的诗句是（）",
+          "options": [
+            "A. 每逢佳节倍思亲",
+            "B. 春风吹又生"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

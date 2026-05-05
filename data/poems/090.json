@@ -1,0 +1,171 @@
+{
+  "id": "090",
+  "title": "过故人庄",
+  "dynasty": "",
+  "author": "",
+  "fullText": "故人具鸡黍，邀我至田家。绿树村边合，青山郭外斜。开轩面场圃，把酒话桑麻。待到重阳日，还来就菊花。",
+  "sentences": [
+    "故人具鸡黍，",
+    "邀我至田家。",
+    "绿树村边合，",
+    "青山郭外斜。",
+    "开轩面场圃，",
+    "把酒话桑麻。",
+    "待到重阳日，",
+    "还来就菊花。"
+  ],
+  "audioUrl": "./audio/reading/090.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/090/1.png",
+    "2": "./images/puzzle/090/2.png",
+    "3": "./images/puzzle/090/3.png",
+    "4": "./images/puzzle/090/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "故人具鸡黍",
+        "邀我至田家",
+        "绿树村边合",
+        "青山郭外斜",
+        "开轩面场圃",
+        "把酒话桑麻",
+        "待到重阳日",
+        "还来就菊花"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《过故人庄》作者是（）",
+          "options": [
+            "A. 孟浩然",
+            "B. 王维"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 元"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“具”的意思是（）",
+          "options": [
+            "A. 准备",
+            "B. 工具"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“桑麻”指（）",
+          "options": [
+            "A. 农事",
+            "B. 桑树和麻"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "故人具鸡黍，邀我至田家",
+          "options": [
+            "A. 老朋友准备饭菜，邀请我到农家",
+            "B. 陌生人邀请我去城里做客"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "绿树村边合，青山郭外斜",
+          "options": [
+            "A. 绿树环绕村庄，青山在城郭外倾斜",
+            "B. 村庄没有绿树，周围没有青山"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "开轩面场圃，把酒话桑麻",
+          "options": [
+            "A. 打开窗户面对场院，举杯谈论农事",
+            "B. 关着窗户，喝酒聊天"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "待到重阳日，还来就菊花",
+          "options": [
+            "A. 等到重阳节，再来赏菊相聚",
+            "B. 再也不来拜访朋友"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：故人具鸡（），邀我至田（）。绿树村边（），青山郭外（）。开轩面场（），把酒话桑（）。待到重阳（），还来就菊（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 喜爱田园、珍视友情的情感",
+            "B. 喜欢城市繁华生活"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现友情的诗句是（）",
+          "options": [
+            "A. 故人具鸡黍，邀我至田家",
+            "B. 低头思故乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "092",
+  "title": "春日",
+  "dynasty": "",
+  "author": "",
+  "fullText": "胜日寻芳泗水滨，无边光景一时新。等闲识得东风面，万紫千红总是春。",
+  "sentences": [
+    "胜日寻芳泗水滨，",
+    "无边光景一时新。",
+    "等闲识得东风面，",
+    "万紫千红总是春。"
+  ],
+  "audioUrl": "./audio/reading/092.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/092/1.png",
+    "2": "./images/puzzle/092/2.png",
+    "3": "./images/puzzle/092/3.png",
+    "4": "./images/puzzle/092/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "胜日寻芳泗水滨",
+        "无边光景一时新",
+        "等闲识得东风面",
+        "万紫千红总是春"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《春日》作者是（）",
+          "options": [
+            "A. 朱熹",
+            "B. 陆游"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“胜日”的意思是（）",
+          "options": [
+            "A. 好日子",
+            "B. 胜利的日子"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“等闲”的意思是（）",
+          "options": [
+            "A. 轻易、随便",
+            "B. 等待"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "胜日寻芳泗水滨",
+          "options": [
+            "A. 好日子在泗水河边寻春赏花",
+            "B. 下雨天在屋里休息"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "无边光景一时新",
+          "options": [
+            "A. 无边的风景一下子变得崭新",
+            "B. 风景依旧，没有变化"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "等闲识得东风面",
+          "options": [
+            "A. 轻易就能感受到春风的面貌",
+            "B. 很难感受到春风"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "万紫千红总是春",
+          "options": [
+            "A. 百花盛开、五彩缤纷都是春天",
+            "B. 只有一种颜色的花开放"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：胜日寻芳泗水（），无边光景一时（）。等闲识得东风（），万紫千红总是（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 喜爱春天、赞美春日美景",
+            "B. 厌恶春天的多雨"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现春景的诗句是（）",
+          "options": [
+            "A. 万紫千红总是春",
+            "B. 独钓寒江雪"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

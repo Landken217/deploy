@@ -1,0 +1,163 @@
+{
+  "id": "062",
+  "title": "芙蓉楼送辛渐",
+  "dynasty": "",
+  "author": "",
+  "fullText": "寒雨连江夜入吴，平明送客楚山孤。洛阳亲友如相问，一片冰心在玉壶。",
+  "sentences": [
+    "寒雨连江夜入吴，",
+    "平明送客楚山孤。",
+    "洛阳亲友如相问，",
+    "一片冰心在玉壶。"
+  ],
+  "audioUrl": "./audio/reading/062.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/062/1.png",
+    "2": "./images/puzzle/062/2.png",
+    "3": "./images/puzzle/062/3.png",
+    "4": "./images/puzzle/062/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "寒雨连江夜入吴",
+        "平明送客楚山孤",
+        "洛阳亲友如相问",
+        "一片冰心在玉壶"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗的作者是（）",
+          "options": [
+            "A. 王昌龄",
+            "B. 王翰"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 元"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“平明”的意思是（）",
+          "options": [
+            "A. 清晨",
+            "B. 晚上"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“冰心”比喻（）",
+          "options": [
+            "A. 纯洁的心",
+            "B. 冰冷的心"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "寒雨连江夜入吴",
+          "options": [
+            "A. 寒雨连夜洒遍吴地",
+            "B. 暖雨白天洒遍吴地"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "平明送客楚山孤",
+          "options": [
+            "A. 清晨送客，楚山孤独",
+            "B. 晚上送客，楚山热闹"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "洛阳亲友如相问",
+          "options": [
+            "A. 洛阳亲友如果问起我",
+            "B. 洛阳亲友不想问我"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "一片冰心在玉壶",
+          "options": [
+            "A. 我心纯洁如冰在玉壶",
+            "B. 我心冰冷如冰在玉壶"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：寒雨连江夜入（），平明送客楚山（）。洛阳亲友如相（），一片冰心在玉（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 坚守纯洁、光明磊落",
+            "B. 离别后的悲伤"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现品格的诗句是（）",
+          "options": [
+            "A. 一片冰心在玉壶",
+            "B. 低头思故乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

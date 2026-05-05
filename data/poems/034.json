@@ -1,0 +1,163 @@
+{
+  "id": "034",
+  "title": "望天门山",
+  "dynasty": "",
+  "author": "",
+  "fullText": "天门中断楚江开，碧水东流至此回。两岸青山相对出，孤帆一片日边来。",
+  "sentences": [
+    "天门中断楚江开，",
+    "碧水东流至此回。",
+    "两岸青山相对出，",
+    "孤帆一片日边来。"
+  ],
+  "audioUrl": "./audio/reading/034.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/034/1.png",
+    "2": "./images/puzzle/034/2.png",
+    "3": "./images/puzzle/034/3.png",
+    "4": "./images/puzzle/034/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "天门中断楚江开",
+        "碧水东流至此回",
+        "两岸青山相对出",
+        "孤帆一片日边来"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《望天门山》的作者是（）",
+          "options": [
+            "A. 杜甫",
+            "B. 李白"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“楚江”指的是（）",
+          "options": [
+            "A. 长江",
+            "B. 黄河"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“孤帆”指的是（）",
+          "options": [
+            "A. 一只小船",
+            "B. 一片树叶"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "天门中断楚江开",
+          "options": [
+            "A. 天门山被长江从中断开",
+            "B. 天门山被黄河从中断开"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "碧水东流至此回",
+          "options": [
+            "A. 碧绿江水向东回旋流淌",
+            "B. 江水向西流淌"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "两岸青山相对出",
+          "options": [
+            "A. 两岸青山相对耸立",
+            "B. 两岸青山向后退去"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "孤帆一片日边来",
+          "options": [
+            "A. 一只小船从太阳边驶来",
+            "B. 一群大雁从天边飞来"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：天门中断楚（）开，碧水东流至（）回。两岸青山相（）出，孤帆一片（）边来。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 赞美天门山的雄伟壮阔",
+            "B. 思念家乡的山水"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现山河壮美的诗句是（）",
+          "options": [
+            "A. 天门中断楚江开",
+            "B. 低头思故乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

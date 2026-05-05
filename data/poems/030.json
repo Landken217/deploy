@@ -1,0 +1,163 @@
+{
+  "id": "030",
+  "title": "夜书所见",
+  "dynasty": "",
+  "author": "",
+  "fullText": "萧萧梧叶送寒声，江上秋风动客情。知有儿童挑促织，夜深篱落一灯明。",
+  "sentences": [
+    "萧萧梧叶送寒声，",
+    "江上秋风动客情。",
+    "知有儿童挑促织，",
+    "夜深篱落一灯明。"
+  ],
+  "audioUrl": "./audio/reading/030.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/030/1.png",
+    "2": "./images/puzzle/030/2.png",
+    "3": "./images/puzzle/030/3.png",
+    "4": "./images/puzzle/030/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "萧萧梧叶送寒声",
+        "江上秋风动客情",
+        "知有儿童挑促织",
+        "夜深篱落一灯明"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《夜书所见》的作者是（）",
+          "options": [
+            "A. 叶绍翁",
+            "B. 曾几"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“促织”指的是（）",
+          "options": [
+            "A. 蟋蟀",
+            "B. 蝴蝶"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“客情”指的是（）",
+          "options": [
+            "A. 思乡之情",
+            "B. 客人的感情"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "萧萧梧叶送寒声",
+          "options": [
+            "A. 梧桐叶飘落送来寒意",
+            "B. 树叶飘落送来暖意"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "江上秋风动客情",
+          "options": [
+            "A. 秋风勾起诗人思乡情",
+            "B. 秋风让诗人感到开心"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "知有儿童挑促织",
+          "options": [
+            "A. 知道儿童在捉蟋蟀",
+            "B. 知道儿童在放风筝"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "夜深篱落一灯明",
+          "options": [
+            "A. 深夜篱笆边一盏灯亮",
+            "B. 深夜屋子里灯火通明"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：萧萧梧叶（）寒声，江上秋风（）客情。知有儿童（）促织，夜深篱落一（）明。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 思乡之情与童真之趣",
+            "B. 赞美春天的花草"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现思乡的诗句是（）",
+          "options": [
+            "A. 江上秋风动客情",
+            "B. 小荷才露尖尖角"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

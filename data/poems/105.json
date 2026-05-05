@@ -1,0 +1,163 @@
+{
+  "id": "105",
+  "title": "送元二使安西",
+  "dynasty": "",
+  "author": "",
+  "fullText": "渭城朝雨浥轻尘，客舍青青柳色新。劝君更尽一杯酒，西出阳关无故人。",
+  "sentences": [
+    "渭城朝雨浥轻尘，",
+    "客舍青青柳色新。",
+    "劝君更尽一杯酒，",
+    "西出阳关无故人。"
+  ],
+  "audioUrl": "./audio/reading/105.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/105/1.png",
+    "2": "./images/puzzle/105/2.png",
+    "3": "./images/puzzle/105/3.png",
+    "4": "./images/puzzle/105/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "渭城朝雨浥轻尘",
+        "客舍青青柳色新",
+        "劝君更尽一杯酒",
+        "西出阳关无故人"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗作者是（）",
+          "options": [
+            "A. 王维",
+            "B. 孟浩然"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 元"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“浥”的意思是（）",
+          "options": [
+            "A. 湿润",
+            "B. 淹没"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“阳关”指（）",
+          "options": [
+            "A. 古代边关",
+            "B. 阳光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "渭城朝雨浥轻尘",
+          "options": [
+            "A. 渭城早晨的雨，湿润了轻轻的尘土",
+            "B. 傍晚大雨，尘土飞扬"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "客舍青青柳色新",
+          "options": [
+            "A. 旅店青青，柳树颜色格外清新",
+            "B. 旅店破旧，柳树枯萎"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "劝君更尽一杯酒",
+          "options": [
+            "A. 劝你再喝完这一杯酒",
+            "B. 劝你不要喝酒"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "西出阳关无故人",
+          "options": [
+            "A. 向西出了阳关，就没有老朋友了",
+            "B. 向西出阳关，有很多老朋友"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：渭城朝雨浥轻（），客舍青青柳色（）。劝君更尽一杯（），西出阳关无故（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 送别友人的不舍与关切",
+            "B. 开心友人离开"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现不舍的诗句是（）",
+          "options": [
+            "A. 劝君更尽一杯酒",
+            "B. 床前明月光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

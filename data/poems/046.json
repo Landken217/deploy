@@ -1,0 +1,163 @@
+{
+  "id": "046",
+  "title": "鹿柴",
+  "dynasty": "",
+  "author": "",
+  "fullText": "空山不见人，但闻人语响。返景入深林，复照青苔上。",
+  "sentences": [
+    "空山不见人，",
+    "但闻人语响。",
+    "返景入深林，",
+    "复照青苔上。"
+  ],
+  "audioUrl": "./audio/reading/046.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/046/1.png",
+    "2": "./images/puzzle/046/2.png",
+    "3": "./images/puzzle/046/3.png",
+    "4": "./images/puzzle/046/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "空山不见人",
+        "但闻人语响",
+        "返景入深林",
+        "复照青苔上"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《鹿柴》的作者是（）",
+          "options": [
+            "A. 王维",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“但闻人语响”中“但”的意思是（）",
+          "options": [
+            "A. 只",
+            "B. 但是"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“返景”指的是（）",
+          "options": [
+            "A. 夕阳返照的光",
+            "B. 返回的景色"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "空山不见人",
+          "options": [
+            "A. 空旷山里看不见人",
+            "B. 山里挤满了人"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "但闻人语响",
+          "options": [
+            "A. 听见鸟儿的叫声",
+            "B. 只听见人说话的声音"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "返景入深林",
+          "options": [
+            "A. 月光照进树林",
+            "B. 阳光照进茂密的树林"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "复照青苔上",
+          "options": [
+            "A. 又照在青苔上面",
+            "B. 照在花朵上面"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：空山不（）人，但（）人语响。返景（）深林，复照（）苔上。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描绘的是（）",
+          "options": [
+            "A. 山林的幽静空灵",
+            "B. 城市的热闹喧嚣"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现山林幽静的诗句是（）",
+          "options": [
+            "A. 忙趁东风放纸鸢",
+            "B. 空山不见人"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

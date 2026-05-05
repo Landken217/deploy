@@ -1,0 +1,163 @@
+{
+  "id": "042",
+  "title": "元日",
+  "dynasty": "",
+  "author": "",
+  "fullText": "爆竹声中一岁除，春风送暖入屠苏。千门万户曈曈日，总把新桃换旧符。",
+  "sentences": [
+    "爆竹声中一岁除，",
+    "春风送暖入屠苏。",
+    "千门万户曈曈日，",
+    "总把新桃换旧符。"
+  ],
+  "audioUrl": "./audio/reading/042.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/042/1.png",
+    "2": "./images/puzzle/042/2.png",
+    "3": "./images/puzzle/042/3.png",
+    "4": "./images/puzzle/042/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "爆竹声中一岁除",
+        "春风送暖入屠苏",
+        "千门万户曈曈日",
+        "总把新桃换旧符"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《元日》的作者是（）",
+          "options": [
+            "A. 王安石",
+            "B. 苏轼"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“元日”指的是（）",
+          "options": [
+            "A. 春节",
+            "B. 元宵节"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“曈曈日”指的是（）",
+          "options": [
+            "A. 朝阳灿烂的样子",
+            "B. 阴天的样子"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "爆竹声中一岁除",
+          "options": [
+            "A. 爆竹声中旧年已过去",
+            "B. 爆竹声中新年来临"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "春风送暖入屠苏",
+          "options": [
+            "A. 春风送暖喝着屠苏酒",
+            "B. 春风送暖吹进屋子里"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "千门万户曈曈日",
+          "options": [
+            "A. 朝阳照耀千家万户",
+            "B. 夕阳照耀千家万户"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "总把新桃换旧符",
+          "options": [
+            "A. 用新桃符换下旧桃符",
+            "B. 用旧桃符换下新桃符"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：爆竹声中一（）除，春风送暖入（）苏。千门万户曈曈（），总把新桃换旧（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描写的是（）",
+          "options": [
+            "A. 春节欢乐喜庆的景象",
+            "B. 中秋节团圆的景象"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现春节喜庆的诗句是（）",
+          "options": [
+            "A. 爆竹声中一岁除",
+            "B. 霜叶红于二月花"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

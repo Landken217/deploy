@@ -1,0 +1,163 @@
+{
+  "id": "015",
+  "title": "登鹳雀楼",
+  "dynasty": "",
+  "author": "",
+  "fullText": "白日依山尽，黄河入海流。欲穷千里目，更上一层楼。",
+  "sentences": [
+    "白日依山尽，",
+    "黄河入海流。",
+    "欲穷千里目，",
+    "更上一层楼。"
+  ],
+  "audioUrl": "./audio/reading/015.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/015/1.png",
+    "2": "./images/puzzle/015/2.png",
+    "3": "./images/puzzle/015/3.png",
+    "4": "./images/puzzle/015/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "白日依山尽",
+        "黄河入海流",
+        "欲穷千里目",
+        "更上一层楼"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《登鹳雀楼》的作者是（）",
+          "options": [
+            "A. 李白",
+            "B. 王之涣"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 明",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“欲穷千里目”中“穷”的意思是（）",
+          "options": [
+            "A. 贫穷",
+            "B. 穷尽、看到尽头"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“更上一层楼”中“更”的意思是（）",
+          "options": [
+            "A. 更加",
+            "B. 再、又"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "白日依山尽",
+          "options": [
+            "A. 月亮靠着山升起",
+            "B. 太阳靠着山落下"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "黄河入海流",
+          "options": [
+            "A. 长江奔流入海",
+            "B. 黄河奔流入海"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "欲穷千里目",
+          "options": [
+            "A. 想要看到眼前的景色",
+            "B. 想要看到更远的景色"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "更上一层楼",
+          "options": [
+            "A. 走下一层楼",
+            "B. 再登上一层楼"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：白日依（）尽，黄河入（）流。欲穷（）里目，更上一（）楼。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗告诉我们的道理是（）",
+          "options": [
+            "A. 不要轻易登高",
+            "B. 站得更高，看得更远"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现这个道理的诗句是（）",
+          "options": [
+            "A. 不识庐山真面目",
+            "B. 欲穷千里目，更上一层楼"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

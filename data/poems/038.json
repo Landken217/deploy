@@ -1,0 +1,163 @@
+{
+  "id": "038",
+  "title": "惠崇春江晚景",
+  "dynasty": "",
+  "author": "",
+  "fullText": "竹外桃花三两枝，春江水暖鸭先知。蒌蒿满地芦芽短，正是河豚欲上时。",
+  "sentences": [
+    "竹外桃花三两枝，",
+    "春江水暖鸭先知。",
+    "蒌蒿满地芦芽短，",
+    "正是河豚欲上时。"
+  ],
+  "audioUrl": "./audio/reading/038.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/038/1.png",
+    "2": "./images/puzzle/038/2.png",
+    "3": "./images/puzzle/038/3.png",
+    "4": "./images/puzzle/038/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "竹外桃花三两枝",
+        "春江水暖鸭先知",
+        "蒌蒿满地芦芽短",
+        "正是河豚欲上时"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗的作者是（）",
+          "options": [
+            "A. 苏轼",
+            "B. 曾几"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“芦芽”指的是（）",
+          "options": [
+            "A. 芦苇的嫩芽",
+            "B. 竹子的嫩芽"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“欲上”的意思是（）",
+          "options": [
+            "A. 将要上来",
+            "B. 已经上来"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "竹外桃花三两枝",
+          "options": [
+            "A. 竹林外桃花开了几枝",
+            "B. 竹林外梨花开了几枝"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "春江水暖鸭先知",
+          "options": [
+            "A. 鸭子最先知道江水变暖",
+            "B. 鱼儿最先知道江水变暖"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "蒌蒿满地芦芽短",
+          "options": [
+            "A. 蒌蒿遍地芦芽刚长出",
+            "B. 蒌蒿稀少芦芽长得长"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "正是河豚欲上时",
+          "options": [
+            "A. 正是河豚要逆流而上时",
+            "B. 正是桃花盛开的时候"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：竹外桃花三（）枝，春江水暖鸭（）知。蒌蒿满地芦（）短，正是河豚欲（）时。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 喜爱早春的美好景色",
+            "B. 讨厌春天的细雨"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现早春美景的诗句是（）",
+          "options": [
+            "A. 春江水暖鸭先知",
+            "B. 床前明月光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

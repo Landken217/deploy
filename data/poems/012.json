@@ -1,0 +1,147 @@
+{
+  "id": "012",
+  "title": "画鸡",
+  "dynasty": "",
+  "author": "",
+  "fullText": "头上红冠不用裁，满身雪白走将来。平生不敢轻言语，一叫千门万户开。",
+  "sentences": [
+    "头上红冠不用裁，",
+    "满身雪白走将来。",
+    "平生不敢轻言语，",
+    "一叫千门万户开。"
+  ],
+  "audioUrl": "./audio/reading/012.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/012/1.png",
+    "2": "./images/puzzle/012/2.png",
+    "3": "./images/puzzle/012/3.png",
+    "4": "./images/puzzle/012/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "头上红冠不用裁",
+        "满身雪白走将来",
+        "平生不敢轻言语",
+        "一叫千门万户开"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《画鸡》作者是（）",
+          "options": [
+            "A. 骆宾王",
+            "B. 唐寅"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 明"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“平生不敢轻言语”中“轻言语”的意思是（）",
+          "options": [
+            "A. 轻易说话",
+            "B. 轻易鸣叫"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "头上红冠不用裁",
+          "options": [
+            "A. 头上帽子不用缝制很合适",
+            "B. 头上红冠不用裁剪天生就有"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "满身雪白走将来",
+          "options": [
+            "A. 满身彩色慢慢跑过来",
+            "B. 浑身雪白威风走过来"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "一叫千门万户开",
+          "options": [
+            "A. 一叫所有鸟儿都飞起",
+            "B. 一叫千家万户都开门"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：头上红（）不用裁，满身雪（）走将来。平生不敢轻（）语，一叫千门万（）开。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 赞美小鱼的可爱",
+            "B. 赞美公鸡的威武"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现公鸡威武的诗句是（）",
+          "options": [
+            "A. 泉眼无声惜细流",
+            "B. 满身雪白走将来"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

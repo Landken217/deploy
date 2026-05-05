@@ -1,0 +1,165 @@
+{
+  "id": "040",
+  "title": "忆江南",
+  "dynasty": "",
+  "author": "",
+  "fullText": "江南好，风景旧曾谙。日出江花红胜火，春来江水绿如蓝。能不忆江南？",
+  "sentences": [
+    "江南好，",
+    "风景旧曾谙。",
+    "日出江花红胜火，",
+    "春来江水绿如蓝。",
+    "能不忆江南？"
+  ],
+  "audioUrl": "./audio/reading/040.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/040/1.png",
+    "2": "./images/puzzle/040/2.png",
+    "3": "./images/puzzle/040/3.png",
+    "4": "./images/puzzle/040/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "江南好",
+        "风景旧曾谙",
+        "日出江花红胜火",
+        "春来江水绿如蓝",
+        "能不忆江南"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《忆江南》的作者是（）",
+          "options": [
+            "A. 白居易",
+            "B. 孟浩然"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“旧曾谙”中“谙”的意思是（）",
+          "options": [
+            "A. 熟悉",
+            "B. 陌生"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“蓝”指的是（）",
+          "options": [
+            "A. 蓝草，可做染料",
+            "B. 蓝色"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "江南好",
+          "options": [
+            "A. 江南风景很美好",
+            "B. 江南风景很普通"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "风景旧曾谙",
+          "options": [
+            "A. 江南风景我曾经很熟悉",
+            "B. 江南风景我从来没见过"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "日出江花红胜火",
+          "options": [
+            "A. 江边鲜花比火还红",
+            "B. 江边鲜花没有火红"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "春来江水绿如蓝",
+          "options": [
+            "A. 春天江水绿得像蓝草",
+            "B. 春天江水清澈透明"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：江南（），风景旧曾（）。日出江花红（）火，春来江水绿（）蓝。能不（）江南？"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 对江南美景的赞美与怀念",
+            "B. 对北方雪景的喜爱"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现怀念江南的诗句是（）",
+          "options": [
+            "A. 能不忆江南",
+            "B. 粒粒皆辛苦"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

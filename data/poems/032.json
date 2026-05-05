@@ -1,0 +1,163 @@
+{
+  "id": "032",
+  "title": "早发白帝城",
+  "dynasty": "",
+  "author": "",
+  "fullText": "朝辞白帝彩云间，千里江陵一日还。两岸猿声啼不住，轻舟已过万重山。",
+  "sentences": [
+    "朝辞白帝彩云间，",
+    "千里江陵一日还。",
+    "两岸猿声啼不住，",
+    "轻舟已过万重山。"
+  ],
+  "audioUrl": "./audio/reading/032.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/032/1.png",
+    "2": "./images/puzzle/032/2.png",
+    "3": "./images/puzzle/032/3.png",
+    "4": "./images/puzzle/032/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "朝辞白帝彩云间",
+        "千里江陵一日还",
+        "两岸猿声啼不住",
+        "轻舟已过万重山"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《早发白帝城》的作者是（）",
+          "options": [
+            "A. 李白",
+            "B. 刘禹锡"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“朝辞”中“朝”的意思是（）",
+          "options": [
+            "A. 早晨",
+            "B. 晚上"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“万重山”指的是（）",
+          "options": [
+            "A. 层层叠叠的山",
+            "B. 一座山"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "朝辞白帝彩云间",
+          "options": [
+            "A. 早晨告别彩云环绕的白帝城",
+            "B. 晚上告别白帝城"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "千里江陵一日还",
+          "options": [
+            "A. 千里江陵一天就到达",
+            "B. 千里江陵一月才到达"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "两岸猿声啼不住",
+          "options": [
+            "A. 两岸猿猴叫声不停",
+            "B. 两岸鸟儿叫声不停"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "轻舟已过万重山",
+          "options": [
+            "B. 小船飞快穿过层层高山",
+            "A. 大船慢慢驶过平原"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：朝辞白帝彩（）间，千里江陵一（）还。两岸猿声（）不住，轻舟已过（）重山。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 遇赦后轻松愉悦的心情",
+            "B. 离别后的悲伤"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现心情愉悦的诗句是（）",
+          "options": [
+            "A. 轻舟已过万重山",
+            "B. 独钓寒江雪"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

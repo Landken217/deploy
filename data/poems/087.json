@@ -1,0 +1,163 @@
+{
+  "id": "087",
+  "title": "宿建德江",
+  "dynasty": "",
+  "author": "",
+  "fullText": "移舟泊烟渚，日暮客愁新。野旷天低树，江清月近人。",
+  "sentences": [
+    "移舟泊烟渚，",
+    "日暮客愁新。",
+    "野旷天低树，",
+    "江清月近人。"
+  ],
+  "audioUrl": "./audio/reading/087.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/087/1.png",
+    "2": "./images/puzzle/087/2.png",
+    "3": "./images/puzzle/087/3.png",
+    "4": "./images/puzzle/087/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "移舟泊烟渚",
+        "日暮客愁新",
+        "野旷天低树",
+        "江清月近人"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《宿建德江》作者是（）",
+          "options": [
+            "A. 孟浩然",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“泊”的意思是（）",
+          "options": [
+            "A. 停泊",
+            "B. 漂泊"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“客愁”指的是（）",
+          "options": [
+            "A. 游子的愁思",
+            "B. 客人的烦恼"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "移舟泊烟渚",
+          "options": [
+            "A. 把船停靠在烟雾笼罩的小洲边",
+            "B. 划船驶向远方的小岛"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "日暮客愁新",
+          "options": [
+            "A. 傍晚时分游子又添新愁",
+            "B. 早晨出门心情十分愉悦"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "野旷天低树",
+          "options": [
+            "A. 旷野无边，天空比树木还低",
+            "B. 树林茂密，天空显得很高"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "江清月近人",
+          "options": [
+            "A. 江水清澈，明月好像来亲近人",
+            "B. 江水浑浊，月亮离人很远"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：移舟泊（），日暮客愁（）。野旷天（）树，江清月（）人。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 旅途的孤寂与思乡之愁",
+            "B. 游玩的开心与快乐"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现愁绪的诗句是（）",
+          "options": [
+            "A. 日暮客愁新",
+            "B. 春风吹又生"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

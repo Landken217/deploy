@@ -1,0 +1,163 @@
+{
+  "id": "017",
+  "title": "江雪",
+  "dynasty": "",
+  "author": "",
+  "fullText": "千山鸟飞绝，万径人踪灭。孤舟蓑笠翁，独钓寒江雪。",
+  "sentences": [
+    "千山鸟飞绝，",
+    "万径人踪灭。",
+    "孤舟蓑笠翁，",
+    "独钓寒江雪。"
+  ],
+  "audioUrl": "./audio/reading/017.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/017/1.png",
+    "2": "./images/puzzle/017/2.png",
+    "3": "./images/puzzle/017/3.png",
+    "4": "./images/puzzle/017/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "千山鸟飞绝",
+        "万径人踪灭",
+        "孤舟蓑笠翁",
+        "独钓寒江雪"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《江雪》的作者是（）",
+          "options": [
+            "A. 王维",
+            "B. 柳宗元"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 清"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“鸟飞绝”的意思是（）",
+          "options": [
+            "A. 鸟儿飞得很高",
+            "B. 没有鸟儿飞翔"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“蓑笠翁”指的是（）",
+          "options": [
+            "A. 穿雨衣、戴帽子的小孩",
+            "B. 穿蓑衣、戴斗笠的老人"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "千山鸟飞绝",
+          "options": [
+            "A. 千万座山都有鸟儿飞翔",
+            "B. 千万座山都没有鸟儿飞翔"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "万径人踪灭",
+          "options": [
+            "A. 千万条小路上都没有人的踪迹",
+            "B. 千万条小路上都有人的踪迹"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "孤舟蓑笠翁",
+          "options": [
+            "A. 江面上有许多小船，船上有很多老人",
+            "B. 江面上有一叶小舟，船上有位穿蓑戴笠的老人"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "独钓寒江雪",
+          "options": [
+            "A. 老人和孩子在温暖的江面上钓鱼",
+            "B. 老人独自在寒冷的江面上钓鱼"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：千山鸟（）绝，万径人（）灭。孤舟蓑（）翁，独钓寒（）雪。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描绘的画面是（）",
+          "options": [
+            "A. 春日江边的热闹景象",
+            "B. 冬日江雪的幽静清冷"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现画面幽静的诗句是（）",
+          "options": [
+            "A. 春眠不觉晓，处处闻啼鸟",
+            "B. 千山鸟飞绝，万径人踪灭"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

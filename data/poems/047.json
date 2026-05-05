@@ -1,0 +1,163 @@
+{
+  "id": "047",
+  "title": "暮江吟",
+  "dynasty": "",
+  "author": "",
+  "fullText": "一道残阳铺水中，半江瑟瑟半江红。可怜九月初三夜，露似真珠月似弓。",
+  "sentences": [
+    "一道残阳铺水中，",
+    "半江瑟瑟半江红。",
+    "可怜九月初三夜，",
+    "露似真珠月似弓。"
+  ],
+  "audioUrl": "./audio/reading/047.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/047/1.png",
+    "2": "./images/puzzle/047/2.png",
+    "3": "./images/puzzle/047/3.png",
+    "4": "./images/puzzle/047/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "一道残阳铺水中",
+        "半江瑟瑟半江红",
+        "可怜九月初三夜",
+        "露似真珠月似弓"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《暮江吟》的作者是（）",
+          "options": [
+            "A. 白居易",
+            "B. 刘禹锡"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“可怜”的意思是（）",
+          "options": [
+            "A. 可爱",
+            "B. 可惜"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“真珠”指的是（）",
+          "options": [
+            "A. 珍珠",
+            "B. 真的珠子"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "一道残阳铺水中",
+          "options": [
+            "A. 夕阳照在江面上",
+            "B. 朝阳照在江面上"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "半江瑟瑟半江红",
+          "options": [
+            "A. 江水一半青绿一半红",
+            "B. 江水全是红色"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "可怜九月初三夜",
+          "options": [
+            "A. 可爱的九月初三夜晚",
+            "B. 可怜的九月初三夜晚"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "露似真珠月似弓",
+          "options": [
+            "A. 露珠像月亮，月亮像弓",
+            "B. 露珠像珍珠，月亮像弯弓"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：一道残阳（）水中，半江（）瑟半江红。可怜九月初三（），露似真珠月似（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 喜爱傍晚江边的美景",
+            "B. 讨厌夜晚的寒冷"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现江边美景的诗句是（）",
+          "options": [
+            "A. 露似真珠月似弓",
+            "B. 低头思故乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

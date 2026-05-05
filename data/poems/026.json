@@ -1,0 +1,163 @@
+{
+  "id": "026",
+  "title": "江上渔者",
+  "dynasty": "",
+  "author": "",
+  "fullText": "江上往来人，但爱鲈鱼美。君看一叶舟，出没风波里。",
+  "sentences": [
+    "江上往来人，",
+    "但爱鲈鱼美。",
+    "君看一叶舟，",
+    "出没风波里。"
+  ],
+  "audioUrl": "./audio/reading/026.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/026/1.png",
+    "2": "./images/puzzle/026/2.png",
+    "3": "./images/puzzle/026/3.png",
+    "4": "./images/puzzle/026/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "江上往来人",
+        "但爱鲈鱼美",
+        "君看一叶舟",
+        "出没风波里"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《江上渔者》的作者是（）",
+          "options": [
+            "A. 欧阳修",
+            "B. 范仲淹"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“但爱”的意思是（）",
+          "options": [
+            "A. 不爱",
+            "B. 只喜爱"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“一叶舟”指的是（）",
+          "options": [
+            "A. 很大的渔船",
+            "B. 像叶子一样的小船"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "江上往来人",
+          "options": [
+            "A. 陆地上来来往往的人",
+            "B. 江面上来来往往的人"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "但爱鲈鱼美",
+          "options": [
+            "A. 人们不喜爱鲈鱼的美味",
+            "B. 人们只喜爱鲈鱼的美味"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "君看一叶舟",
+          "options": [
+            "A. 你看那像大船一样的叶子",
+            "B. 你看那像叶子一样的小船"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "出没风波里",
+          "options": [
+            "A. 小船在平静的江面上行驶",
+            "B. 小船在风浪中时隐时现"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：江上往（）人，但爱鲈（）美。君看一（）舟，出没风（）里。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 喜爱鲈鱼的美味",
+            "B. 同情渔民的艰辛与危险"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现渔民艰辛的诗句是（）",
+          "options": [
+            "A. 江上往来人，但爱鲈鱼美",
+            "B. 君看一叶舟，出没风波里"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

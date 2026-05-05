@@ -1,0 +1,163 @@
+{
+  "id": "076",
+  "title": "四时田园杂兴（其三十一）",
+  "dynasty": "",
+  "author": "",
+  "fullText": "昼出耘田夜绩麻，村庄儿女各当家。童孙未解供耕织，也傍桑阴学种瓜。",
+  "sentences": [
+    "昼出耘田夜绩麻，",
+    "村庄儿女各当家。",
+    "童孙未解供耕织，",
+    "也傍桑阴学种瓜。"
+  ],
+  "audioUrl": "./audio/reading/076.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/076/1.png",
+    "2": "./images/puzzle/076/2.png",
+    "3": "./images/puzzle/076/3.png",
+    "4": "./images/puzzle/076/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "昼出耘田夜绩麻",
+        "村庄儿女各当家",
+        "童孙未解供耕织",
+        "也傍桑阴学种瓜"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗作者是（）",
+          "options": [
+            "A. 范成大",
+            "B. 翁卷"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 清"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“耘田”意思是（）",
+          "options": [
+            "A. 除草",
+            "B. 播种"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“傍”的意思是（）",
+          "options": [
+            "A. 靠近",
+            "B. 傍晚"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "昼出耘田夜绩麻",
+          "options": [
+            "A. 白天耕田夜晚搓麻线",
+            "B. 白天休息夜晚干活"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "村庄儿女各当家",
+          "options": [
+            "A. 村里男女都各司其职",
+            "B. 村里儿女都不管事"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "童孙未解供耕织",
+          "options": [
+            "A. 小孩子还不懂耕田织布",
+            "B. 小孩子已经会耕织"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "也傍桑阴学种瓜",
+          "options": [
+            "A. 也在桑树下学着种瓜",
+            "B. 也在屋里学习写字"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：昼出耘田夜绩（），村庄儿女各当（）。童孙未解供耕（），也傍桑阴学种（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描写的是（）",
+          "options": [
+            "A. 乡村男女勤劳、孩童天真可爱",
+            "B. 乡村生活很辛苦"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现孩童天真的诗句是（）",
+          "options": [
+            "A. 也傍桑阴学种瓜",
+            "B. 床前明月光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "051",
+  "title": "出塞",
+  "dynasty": "",
+  "author": "",
+  "fullText": "秦时明月汉时关，万里长征人未还。但使龙城飞将在，不教胡马度阴山。",
+  "sentences": [
+    "秦时明月汉时关，",
+    "万里长征人未还。",
+    "但使龙城飞将在，",
+    "不教胡马度阴山。"
+  ],
+  "audioUrl": "./audio/reading/051.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/051/1.png",
+    "2": "./images/puzzle/051/2.png",
+    "3": "./images/puzzle/051/3.png",
+    "4": "./images/puzzle/051/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "秦时明月汉时关",
+        "万里长征人未还",
+        "但使龙城飞将在",
+        "不教胡马度阴山"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《出塞》的作者是（）",
+          "options": [
+            "A. 王昌龄",
+            "B. 王翰"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 元"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“但使”的意思是（）",
+          "options": [
+            "A. 只要",
+            "B. 但是"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“不教”的意思是（）",
+          "options": [
+            "A. 不让",
+            "B. 教书"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "秦时明月汉时关",
+          "options": [
+            "A. 依旧是秦汉的明月边关",
+            "B. 唐朝的明月边关"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "万里长征人未还",
+          "options": [
+            "A. 出征战士还未归来",
+            "B. 出征战士已经归来"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "但使龙城飞将在",
+          "options": [
+            "A. 只要有良将镇守",
+            "B. 没有良将镇守"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "不教胡马度阴山",
+          "options": [
+            "A. 不让敌人越过阴山",
+            "B. 让敌人越过阴山"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：秦时明月汉时（），万里长征人未（）。但使龙城飞将（），不教胡马度（）山。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 渴望国泰民安、巩固边防",
+            "B. 喜欢战争"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现爱国的诗句是（）",
+          "options": [
+            "A. 不教胡马度阴山",
+            "B. 小荷才露尖尖角"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

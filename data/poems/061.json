@@ -1,0 +1,163 @@
+{
+  "id": "061",
+  "title": "独坐敬亭山",
+  "dynasty": "",
+  "author": "",
+  "fullText": "众鸟高飞尽，孤云独去闲。相看两不厌，只有敬亭山。",
+  "sentences": [
+    "众鸟高飞尽，",
+    "孤云独去闲。",
+    "相看两不厌，",
+    "只有敬亭山。"
+  ],
+  "audioUrl": "./audio/reading/061.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/061/1.png",
+    "2": "./images/puzzle/061/2.png",
+    "3": "./images/puzzle/061/3.png",
+    "4": "./images/puzzle/061/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "众鸟高飞尽",
+        "孤云独去闲",
+        "相看两不厌",
+        "只有敬亭山"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗的作者是（）",
+          "options": [
+            "A. 李白",
+            "B. 王维"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“厌”的意思是（）",
+          "options": [
+            "A. 满足",
+            "B. 讨厌"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“闲”的意思是（）",
+          "options": [
+            "A. 悠闲",
+            "B. 空闲"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "众鸟高飞尽",
+          "options": [
+            "A. 群鸟都飞得无影无踪",
+            "B. 群鸟都停在树上"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "孤云独去闲",
+          "options": [
+            "A. 一片白云悠闲飘走",
+            "B. 很多白云快速飘走"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "相看两不厌",
+          "options": [
+            "A. 我和山对视不满足",
+            "B. 我和山对视很讨厌"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "只有敬亭山",
+          "options": [
+            "A. 只有敬亭山陪伴我",
+            "B. 有很多人陪伴我"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：众鸟高飞（），孤云独去（）。相看两不（），只有敬亭（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 与山相伴的宁静与闲适",
+            "B. 热闹开心"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现闲适的诗句是（）",
+          "options": [
+            "A. 相看两不厌",
+            "B. 汗滴禾下土"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

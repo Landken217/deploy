@@ -1,0 +1,171 @@
+{
+  "id": "106",
+  "title": "春夜喜雨",
+  "dynasty": "",
+  "author": "",
+  "fullText": "好雨知时节，当春乃发生。随风潜入夜，润物细无声。野径云俱黑，江船火独明。晓看红湿处，花重锦官城。",
+  "sentences": [
+    "好雨知时节，",
+    "当春乃发生。",
+    "随风潜入夜，",
+    "润物细无声。",
+    "野径云俱黑，",
+    "江船火独明。",
+    "晓看红湿处，",
+    "花重锦官城。"
+  ],
+  "audioUrl": "./audio/reading/106.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/106/1.png",
+    "2": "./images/puzzle/106/2.png",
+    "3": "./images/puzzle/106/3.png",
+    "4": "./images/puzzle/106/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "好雨知时节",
+        "当春乃发生",
+        "随风潜入夜",
+        "润物细无声",
+        "野径云俱黑",
+        "江船火独明",
+        "晓看红湿处",
+        "花重锦官城"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗作者是（）",
+          "options": [
+            "A. 杜甫",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“潜”的意思是（）",
+          "options": [
+            "A. 悄悄地",
+            "B. 潜水"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“花重”指（）",
+          "options": [
+            "A. 花朵沾雨饱满沉重",
+            "B. 花朵很重"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "好雨知时节，当春乃发生",
+          "options": [
+            "A. 好雨知道时节，春天就适时降下",
+            "B. 雨下得不是时候，打扰生活"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "随风潜入夜，润物细无声",
+          "options": [
+            "A. 随着春风在夜晚悄悄落下，滋润万物",
+            "B. 白天大雨，声音很大"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "野径云俱黑，江船火独明",
+          "options": [
+            "A. 田野小路乌云漆黑，江上渔船灯火独明",
+            "B. 天空明亮，没有灯火"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "晓看红湿处，花重锦官城",
+          "options": [
+            "A. 清晨看湿润的花丛，成都满城繁花饱满",
+            "B. 花朵枯萎，满城萧条"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：好雨知时（），当春乃发（）。随风潜入（），润物细无（）。野径云俱（），江船火独（）。晓看红湿（），花重锦官（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 喜爱春雨、赞美春雨无私奉献",
+            "B. 讨厌春雨的潮湿"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现喜雨的诗句是（）",
+          "options": [
+            "A. 好雨知时节",
+            "B. 独钓寒江雪"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

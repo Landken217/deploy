@@ -1,0 +1,163 @@
+{
+  "id": "023",
+  "title": "绝句",
+  "dynasty": "",
+  "author": "",
+  "fullText": "两个黄鹂鸣翠柳，一行白鹭上青天。窗含西岭千秋雪，门泊东吴万里船。",
+  "sentences": [
+    "两个黄鹂鸣翠柳，",
+    "一行白鹭上青天。",
+    "窗含西岭千秋雪，",
+    "门泊东吴万里船。"
+  ],
+  "audioUrl": "./audio/reading/023.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/023/1.png",
+    "2": "./images/puzzle/023/2.png",
+    "3": "./images/puzzle/023/3.png",
+    "4": "./images/puzzle/023/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "两个黄鹂鸣翠柳",
+        "一行白鹭上青天",
+        "窗含西岭千秋雪",
+        "门泊东吴万里船"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《绝句》的作者是（）",
+          "options": [
+            "A. 王维",
+            "B. 杜甫"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 清",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“鸣翠柳”的意思是（）",
+          "options": [
+            "A. 在枯黄的柳树上鸣叫",
+            "B. 在翠绿的柳树上鸣叫"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“门泊”的意思是（）",
+          "options": [
+            "A. 门口没有",
+            "B. 门口停泊着"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "两个黄鹂鸣翠柳",
+          "options": [
+            "A. 两只麻雀在翠绿的柳树上鸣叫",
+            "B. 两只黄鹂在翠绿的柳树上鸣叫"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "一行白鹭上青天",
+          "options": [
+            "A. 一行燕子飞向蓝天",
+            "B. 一行白鹭飞向蓝天"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "窗含西岭千秋雪",
+          "options": [
+            "A. 窗户里能看到西岭上刚下的雪",
+            "B. 窗户里能看到西岭上千年不化的雪"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "门泊东吴万里船",
+          "options": [
+            "A. 门口停泊着来自本地的小船",
+            "B. 门口停泊着来自东吴的万里航船"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：两个黄（）鸣翠柳，一行白（）上青天。窗含西（）千秋雪，门泊东（）万里船。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 感叹秋天的萧瑟",
+            "B. 赞美春日景色的秀丽美好"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现景色秀丽的诗句是（）",
+          "options": [
+            "A. 霜叶红于二月花",
+            "B. 两个黄鹂鸣翠柳，一行白鹭上青天"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

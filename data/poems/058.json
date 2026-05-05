@@ -1,0 +1,172 @@
+{
+  "id": "058",
+  "title": "卜算子・咏梅",
+  "dynasty": "",
+  "author": "",
+  "fullText": "毛泽东风雨送春归，飞雪迎春到。已是悬崖百丈冰，犹有花枝俏。俏也不争春，只把春来报。待到山花烂漫时，她在丛中笑。",
+  "sentences": [
+    "毛泽东",
+    "风雨送春归，",
+    "飞雪迎春到。",
+    "已是悬崖百丈冰，",
+    "犹有花枝俏。",
+    "俏也不争春，",
+    "只把春来报。",
+    "待到山花烂漫时，",
+    "她在丛中笑。"
+  ],
+  "audioUrl": "./audio/reading/058.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/058/1.png",
+    "2": "./images/puzzle/058/2.png",
+    "3": "./images/puzzle/058/3.png",
+    "4": "./images/puzzle/058/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "风雨送春归",
+        "飞雪迎春到",
+        "已是悬崖百丈冰",
+        "犹有花枝俏",
+        "俏也不争春",
+        "只把春来报",
+        "待到山花烂漫时",
+        "她在丛中笑"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首词的作者是（）",
+          "options": [
+            "A. 毛泽东",
+            "B. 苏轼"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“犹”的意思是（）",
+          "options": [
+            "A. 还、仍然",
+            "B. 犹豫"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“烂漫”的意思是（）",
+          "options": [
+            "A. 盛开、灿烂",
+            "B. 枯萎"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“俏”的意思是（）",
+          "options": [
+            "A. 俊俏、美丽",
+            "B. 调皮"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "风雨送春归，飞雪迎春到",
+          "options": [
+            "A. 风雨送春，飞雪迎春",
+            "B. 风雨迎春，飞雪送春"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "已是悬崖百丈冰，犹有花枝俏",
+          "options": [
+            "A. 悬崖结冰，梅花依然美丽",
+            "B. 悬崖温暖，花儿盛开"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "俏也不争春，只把春来报",
+          "options": [
+            "A. 梅花不抢春光，只报春到",
+            "B. 梅花抢春光，炫耀自己"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "待到山花烂漫时，她在丛中笑",
+          "options": [
+            "A. 百花盛开，梅花含笑",
+            "B. 百花枯萎，梅花独自开"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：风雨送春（），飞雪迎春（）。已是悬崖百丈（），犹有花枝（）。俏也不争（），只把春来（）。待到山花烂漫（），她在丛中（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首词赞美梅花（）",
+          "options": [
+            "A. 坚强乐观、无私奉献",
+            "B. 骄傲自大"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现梅花品格的诗句是（）",
+          "options": [
+            "A. 已是悬崖百丈冰",
+            "B. 床前明月光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

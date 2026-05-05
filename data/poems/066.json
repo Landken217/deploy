@@ -1,0 +1,163 @@
+{
+  "id": "066",
+  "title": "乞巧",
+  "dynasty": "",
+  "author": "",
+  "fullText": "七夕今宵看碧霄，牵牛织女渡河桥。家家乞巧望秋月，穿尽红丝几万条。",
+  "sentences": [
+    "七夕今宵看碧霄，",
+    "牵牛织女渡河桥。",
+    "家家乞巧望秋月，",
+    "穿尽红丝几万条。"
+  ],
+  "audioUrl": "./audio/reading/066.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/066/1.png",
+    "2": "./images/puzzle/066/2.png",
+    "3": "./images/puzzle/066/3.png",
+    "4": "./images/puzzle/066/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "七夕今宵看碧霄",
+        "牵牛织女渡河桥",
+        "家家乞巧望秋月",
+        "穿尽红丝几万条"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《乞巧》的作者是（）",
+          "options": [
+            "A. 林杰",
+            "B. 贺知章"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 清"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“碧霄”指的是（）",
+          "options": [
+            "A. 蓝天",
+            "B. 碧绿的天空"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“乞巧”是为了祈求（）",
+          "options": [
+            "A. 心灵手巧",
+            "B. 吃饱穿暖"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "七夕今宵看碧霄",
+          "options": [
+            "A. 七夕夜晚仰望蓝天",
+            "B. 春节夜晚仰望天空"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "牵牛织女渡河桥",
+          "options": [
+            "A. 牛郎织女渡过鹊桥相会",
+            "B. 亲人乘船回家"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "家家乞巧望秋月",
+          "options": [
+            "A. 家家户户望月乞巧",
+            "B. 家家户户赏月吃饼"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "穿尽红丝几万条",
+          "options": [
+            "A. 穿完无数条红线",
+            "B. 画完无数幅画"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：七夕今宵看（）霄，牵牛织女渡（）桥。家家乞巧望（）月，穿尽红丝几万（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描写的是（）",
+          "options": [
+            "A. 七夕节的传统习俗",
+            "B. 中秋节的团圆"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现节日习俗的诗句是（）",
+          "options": [
+            "A. 穿尽红丝几万条",
+            "B. 粒粒皆辛苦"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

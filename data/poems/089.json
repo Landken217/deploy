@@ -1,0 +1,171 @@
+{
+  "id": "089",
+  "title": "西江月・夜行黄沙道中",
+  "dynasty": "",
+  "author": "",
+  "fullText": "明月别枝惊鹊，清风半夜鸣蝉。稻花香里说丰年，听取蛙声一片。七八个星天外，两三点雨山前。旧时茅店社林边，路转溪桥忽见。",
+  "sentences": [
+    "明月别枝惊鹊，",
+    "清风半夜鸣蝉。",
+    "稻花香里说丰年，",
+    "听取蛙声一片。",
+    "七八个星天外，",
+    "两三点雨山前。",
+    "旧时茅店社林边，",
+    "路转溪桥忽见。"
+  ],
+  "audioUrl": "./audio/reading/089.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/089/1.png",
+    "2": "./images/puzzle/089/2.png",
+    "3": "./images/puzzle/089/3.png",
+    "4": "./images/puzzle/089/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "明月别枝惊鹊",
+        "清风半夜鸣蝉",
+        "稻花香里说丰年",
+        "听取蛙声一片",
+        "七八个星天外",
+        "两三点雨山前",
+        "旧时茅店社林边",
+        "路转溪桥忽见"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首词作者是（）",
+          "options": [
+            "A. 辛弃疾",
+            "B. 黄庭坚"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 清"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“别枝”的意思是（）",
+          "options": [
+            "A. 横斜的树枝",
+            "B. 别的树枝"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“忽见”的意思是（）",
+          "options": [
+            "A. 忽然出现",
+            "B. 看见"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "明月别枝惊鹊",
+          "options": [
+            "A. 明月升上树枝，惊飞了喜鹊",
+            "B. 月亮落下，喜鹊安静休息"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "稻花香里说丰年",
+          "options": [
+            "A. 稻花香中，人们谈论丰收年景",
+            "B. 稻花香中，人们谈论天气"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "七八个星天外",
+          "options": [
+            "A. 天边有几颗星星",
+            "B. 天上布满繁星"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "路转溪桥忽见",
+          "options": [
+            "A. 拐过溪桥，茅店忽然出现",
+            "B. 走了很久，找不到茅店"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：明月别枝惊（），清风半夜鸣（）。稻花香里说（），听取蛙声一（）。七八个星（），两三点雨（）。旧时茅店社林（），路转溪桥忽（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首词表达词人（）",
+          "options": [
+            "A. 热爱田园、喜悦丰收的心情",
+            "B. 厌恶乡村生活"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现丰收喜悦的诗句是（）",
+          "options": [
+            "A. 稻花香里说丰年",
+            "B. 粒粒皆辛苦"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

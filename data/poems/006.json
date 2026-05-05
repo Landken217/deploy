@@ -1,0 +1,147 @@
+{
+  "id": "006",
+  "title": "春晓",
+  "dynasty": "",
+  "author": "",
+  "fullText": "春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少。",
+  "sentences": [
+    "春眠不觉晓，",
+    "处处闻啼鸟。",
+    "夜来风雨声，",
+    "花落知多少。"
+  ],
+  "audioUrl": "./audio/reading/006.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/006/1.png",
+    "2": "./images/puzzle/006/2.png",
+    "3": "./images/puzzle/006/3.png",
+    "4": "./images/puzzle/006/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "春眠不觉晓",
+        "处处闻啼鸟",
+        "夜来风雨声",
+        "花落知多少"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《春晓》作者是（）",
+          "options": [
+            "A. 李白",
+            "B. 孟浩然"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“春眠不觉晓”中“晓”的意思是（）",
+          "options": [
+            "A. 晚上",
+            "B. 早晨"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "春眠不觉晓",
+          "options": [
+            "A. 冬天睡觉很晚才起床",
+            "B. 春天睡觉不知不觉到早晨"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "处处闻啼鸟",
+          "options": [
+            "A. 到处都能听见虫儿叫",
+            "B. 到处都能听见鸟儿叫"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "夜来风雨声",
+          "options": [
+            "A. 白天传来打雷闪电的声音",
+            "B. 夜里传来刮风下雨的声音"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：春眠不（）晓，处处（）啼鸟。夜来风雨（），花（）知多少。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 喜爱冬天",
+            "B. 喜爱春天，珍惜春光"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现春日美景的诗句是（）",
+          "options": [
+            "A. 独钓寒江雪",
+            "B. 处处闻啼鸟"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

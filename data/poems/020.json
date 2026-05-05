@@ -1,0 +1,163 @@
+{
+  "id": "020",
+  "title": "咏柳",
+  "dynasty": "",
+  "author": "",
+  "fullText": "碧玉妆成一树高，万条垂下绿丝绦。不知细叶谁裁出，二月春风似剪刀。",
+  "sentences": [
+    "碧玉妆成一树高，",
+    "万条垂下绿丝绦。",
+    "不知细叶谁裁出，",
+    "二月春风似剪刀。"
+  ],
+  "audioUrl": "./audio/reading/020.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/020/1.png",
+    "2": "./images/puzzle/020/2.png",
+    "3": "./images/puzzle/020/3.png",
+    "4": "./images/puzzle/020/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "碧玉妆成一树高",
+        "万条垂下绿丝绦",
+        "不知细叶谁裁出",
+        "二月春风似剪刀"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《咏柳》的作者是（）",
+          "options": [
+            "A. 孟浩然",
+            "B. 贺知章"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 明",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“绿丝绦”的意思是（）",
+          "options": [
+            "A. 绿色的丝带",
+            "B. 绿色的柳条"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“裁出”的意思是（）",
+          "options": [
+            "A. 生长出来",
+            "B. 裁剪出来"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "碧玉妆成一树高",
+          "options": [
+            "A. 杨树像碧玉装饰的一样高大",
+            "B. 柳树像碧玉装饰的一样高大"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "万条垂下绿丝绦",
+          "options": [
+            "A. 无数树枝垂下来，像绿色的丝带",
+            "B. 无数柳条垂下来，像绿色的丝带"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "不知细叶谁裁出",
+          "options": [
+            "A. 不知道粗大的树叶是谁裁剪出来的",
+            "B. 不知道细嫩的柳叶是谁裁剪出来的"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "二月春风似剪刀",
+          "options": [
+            "A. 二月的春雨好像剪刀一样",
+            "B. 二月的春风好像剪刀一样"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：碧玉妆成一（）高，万条垂下绿（）绦。不知细叶谁（）出，二月春风（）剪刀。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 讨厌春天的柳絮",
+            "B. 赞美春天柳树的美丽和春风的灵巧"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现柳树美丽的诗句是（）",
+          "options": [
+            "A. 接天莲叶无穷碧",
+            "B. 碧玉妆成一树高，万条垂下绿丝绦"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "036",
+  "title": "采莲曲",
+  "dynasty": "",
+  "author": "",
+  "fullText": "荷叶罗裙一色裁，芙蓉向脸两边开。乱入池中看不见，闻歌始觉有人来。",
+  "sentences": [
+    "荷叶罗裙一色裁，",
+    "芙蓉向脸两边开。",
+    "乱入池中看不见，",
+    "闻歌始觉有人来。"
+  ],
+  "audioUrl": "./audio/reading/036.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/036/1.png",
+    "2": "./images/puzzle/036/2.png",
+    "3": "./images/puzzle/036/3.png",
+    "4": "./images/puzzle/036/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "荷叶罗裙一色裁",
+        "芙蓉向脸两边开",
+        "乱入池中看不见",
+        "闻歌始觉有人来"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《采莲曲》的作者是（）",
+          "options": [
+            "A. 王昌龄",
+            "B. 贺知章"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 清",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“芙蓉”指的是（）",
+          "options": [
+            "A. 荷花",
+            "B. 牡丹"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“闻歌”中“闻”的意思是（）",
+          "options": [
+            "A. 听见",
+            "B. 闻到"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "荷叶罗裙一色裁",
+          "options": [
+            "A. 采莲女裙子和荷叶同色",
+            "B. 裙子和花朵同色"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "芙蓉向脸两边开",
+          "options": [
+            "A. 荷花对着脸庞盛开",
+            "B. 树叶对着脸庞生长"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "乱入池中看不见",
+          "options": [
+            "A. 混入池中看不见身影",
+            "B. 站在池边很显眼"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "闻歌始觉有人来",
+          "options": [
+            "A. 听见歌声才知有人来",
+            "B. 看见身影才知有人来"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：荷叶罗裙一（）裁，芙蓉向脸两（）开。乱入池中看（）见，闻歌始觉有（）来。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗描写的是（）",
+          "options": [
+            "A. 采莲女的美丽与灵动",
+            "B. 荷花的美丽"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现采莲女灵动的诗句是（）",
+          "options": [
+            "A. 闻歌始觉有人来",
+            "B. 春风又绿江南岸"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

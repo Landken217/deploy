@@ -1,0 +1,163 @@
+{
+  "id": "048",
+  "title": "题西林壁",
+  "dynasty": "",
+  "author": "",
+  "fullText": "横看成岭侧成峰，远近高低各不同。不识庐山真面目，只缘身在此山中。",
+  "sentences": [
+    "横看成岭侧成峰，",
+    "远近高低各不同。",
+    "不识庐山真面目，",
+    "只缘身在此山中。"
+  ],
+  "audioUrl": "./audio/reading/048.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/048/1.png",
+    "2": "./images/puzzle/048/2.png",
+    "3": "./images/puzzle/048/3.png",
+    "4": "./images/puzzle/048/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "横看成岭侧成峰",
+        "远近高低各不同",
+        "不识庐山真面目",
+        "只缘身在此山中"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《题西林壁》的作者是（）",
+          "options": [
+            "A. 苏轼",
+            "B. 王安石"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“题”的意思是（）",
+          "options": [
+            "A. 书写、题写",
+            "B. 题目"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“缘”的意思是（）",
+          "options": [
+            "A. 因为",
+            "B. 缘分"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "横看成岭侧成峰",
+          "options": [
+            "A. 正面看是岭，侧面看是峰",
+            "B. 上面看是岭，下面看是峰"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "远近高低各不同",
+          "options": [
+            "A. 不同角度看景色都不同",
+            "B. 不同角度看景色都相同"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "不识庐山真面目",
+          "options": [
+            "A. 看不清庐山真实样子",
+            "B. 不认识庐山的名字"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "只缘身在此山中",
+          "options": [
+            "A. 只因为站在山外",
+            "B. 只因为身处庐山之中"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：横看（）岭侧成峰，远近高低各（）同。不识庐山真（）目，只（）身在此山中。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗告诉我们（）",
+          "options": [
+            "A. 看问题要全面，不能片面",
+            "B. 庐山的景色很普通"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现道理的诗句是（）",
+          "options": [
+            "A. 横看成岭侧成峰",
+            "B. 床前明月光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

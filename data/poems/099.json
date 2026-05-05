@@ -1,0 +1,163 @@
+{
+  "id": "099",
+  "title": "十五夜望月",
+  "dynasty": "",
+  "author": "",
+  "fullText": "中庭地白树栖鸦，冷露无声湿桂花。今夜月明人尽望，不知秋思落谁家。",
+  "sentences": [
+    "中庭地白树栖鸦，",
+    "冷露无声湿桂花。",
+    "今夜月明人尽望，",
+    "不知秋思落谁家。"
+  ],
+  "audioUrl": "./audio/reading/099.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/099/1.png",
+    "2": "./images/puzzle/099/2.png",
+    "3": "./images/puzzle/099/3.png",
+    "4": "./images/puzzle/099/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "中庭地白树栖鸦",
+        "冷露无声湿桂花",
+        "今夜月明人尽望",
+        "不知秋思落谁家"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《十五夜望月》作者是（）",
+          "options": [
+            "A. 王建",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“中庭”指（）",
+          "options": [
+            "A. 庭院中",
+            "B. 屋子中间"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“秋思”指（）",
+          "options": [
+            "A. 秋日的思念之情",
+            "B. 秋天的忧愁"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "中庭地白树栖鸦",
+          "options": [
+            "A. 庭院中月光如雪，树上栖息着乌鸦",
+            "B. 庭院黑暗，没有月光"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "冷露无声湿桂花",
+          "options": [
+            "A. 清冷的露水，悄悄打湿了桂花",
+            "B. 阳光灿烂，桂花干燥"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "今夜月明人尽望",
+          "options": [
+            "A. 今晚明月当空，人人都在仰望",
+            "B. 今晚没有月亮，无人观望"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "不知秋思落谁家",
+          "options": [
+            "A. 不知道这秋日思念，落在谁的心上",
+            "B. 不知道秋天什么时候过去"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：中庭地白树栖（），冷露无声湿桂（）。今夜月明人尽（），不知秋思落谁（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 中秋望月的思念之情",
+            "B. 讨厌秋天的寒冷"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现思念的诗句是（）",
+          "options": [
+            "A. 不知秋思落谁家",
+            "B. 床前明月光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

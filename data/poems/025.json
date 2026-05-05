@@ -1,0 +1,163 @@
+{
+  "id": "025",
+  "title": "悯农（其一）",
+  "dynasty": "",
+  "author": "",
+  "fullText": "春种一粒粟，秋收万颗子。四海无闲田，农夫犹饿死。",
+  "sentences": [
+    "春种一粒粟，",
+    "秋收万颗子。",
+    "四海无闲田，",
+    "农夫犹饿死。"
+  ],
+  "audioUrl": "./audio/reading/025.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/025/1.png",
+    "2": "./images/puzzle/025/2.png",
+    "3": "./images/puzzle/025/3.png",
+    "4": "./images/puzzle/025/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "春种一粒粟",
+        "秋收万颗子",
+        "四海无闲田",
+        "农夫犹饿死"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《悯农（其一）》的作者是（）",
+          "options": [
+            "A. 王维",
+            "B. 李绅"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“一粒粟”的意思是（）",
+          "options": [
+            "A. 一粒麦子",
+            "B. 一粒谷子"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“犹饿死”中“犹”的意思是（）",
+          "options": [
+            "A. 已经",
+            "B. 仍然、还是"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "春种一粒粟",
+          "options": [
+            "A. 春天种下一粒豆子",
+            "B. 春天种下一粒谷子"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "秋收万颗子",
+          "options": [
+            "A. 秋天收获无数的水果",
+            "B. 秋天收获无数的粮食"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "四海无闲田",
+          "options": [
+            "A. 天下有很多空闲的田地",
+            "B. 天下没有空闲的田地"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "农夫犹饿死",
+          "options": [
+            "A. 农民不会饿死",
+            "B. 农民仍然会饿死"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：春种一（）粟，秋收万（）子。四海无（）田，农夫（）饿死。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 赞美农民的勤劳",
+            "B. 同情农民的辛苦与悲惨"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现农民辛苦的诗句是（）",
+          "options": [
+            "A. 昼出耘田夜绩麻",
+            "B. 春种一粒粟，秋收万颗子"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

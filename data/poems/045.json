@@ -1,0 +1,163 @@
+{
+  "id": "045",
+  "title": "大林寺桃花",
+  "dynasty": "",
+  "author": "",
+  "fullText": "人间四月芳菲尽，山寺桃花始盛开。长恨春归无觅处，不知转入此中来。",
+  "sentences": [
+    "人间四月芳菲尽，",
+    "山寺桃花始盛开。",
+    "长恨春归无觅处，",
+    "不知转入此中来。"
+  ],
+  "audioUrl": "./audio/reading/045.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/045/1.png",
+    "2": "./images/puzzle/045/2.png",
+    "3": "./images/puzzle/045/3.png",
+    "4": "./images/puzzle/045/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "人间四月芳菲尽",
+        "山寺桃花始盛开",
+        "长恨春归无觅处",
+        "不知转入此中来"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗的作者是（）",
+          "options": [
+            "A. 白居易",
+            "B. 刘禹锡"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“芳菲尽”中“芳菲”指的是（）",
+          "options": [
+            "A. 花草",
+            "B. 树木"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“长恨”的意思是（）",
+          "options": [
+            "A. 常常惋惜",
+            "B. 非常怨恨"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "人间四月芳菲尽",
+          "options": [
+            "A. 四月山下百花已凋谢",
+            "B. 四月山下百花正盛开"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "山寺桃花始盛开",
+          "options": [
+            "A. 山上寺庙桃花刚开放",
+            "B. 山上寺庙桃花已凋谢"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "长恨春归无觅处",
+          "options": [
+            "A. 常常惋惜春天无处找",
+            "B. 开心春天一直都在"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "不知转入此中来",
+          "options": [
+            "A. 没想到春天转到这里",
+            "B. 知道春天回到了家乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：人间四月芳（）尽，山寺桃花（）盛开。长恨春归无（）处，不知转入此中（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 发现山寺桃花的惊喜与喜爱",
+            "B. 惋惜春天离去"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现惊喜之情的诗句是（）",
+          "options": [
+            "A. 山寺桃花始盛开",
+            "B. 床前明月光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "039",
+  "title": "三衢道中",
+  "dynasty": "",
+  "author": "",
+  "fullText": "梅子黄时日日晴，小溪泛尽却山行。绿阴不减来时路，添得黄鹂四五声。",
+  "sentences": [
+    "梅子黄时日日晴，",
+    "小溪泛尽却山行。",
+    "绿阴不减来时路，",
+    "添得黄鹂四五声。"
+  ],
+  "audioUrl": "./audio/reading/039.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/039/1.png",
+    "2": "./images/puzzle/039/2.png",
+    "3": "./images/puzzle/039/3.png",
+    "4": "./images/puzzle/039/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "梅子黄时日日晴",
+        "小溪泛尽却山行",
+        "绿阴不减来时路",
+        "添得黄鹂四五声"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《三衢道中》的作者是（）",
+          "options": [
+            "A. 曾几",
+            "B. 叶绍翁"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“小溪泛尽”中“泛”的意思是（）",
+          "options": [
+            "A. 乘船",
+            "B. 游泳"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“绿阴”指的是（）",
+          "options": [
+            "A. 绿树的树荫",
+            "B. 绿色的阴天"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "梅子黄时日日晴",
+          "options": [
+            "A. 梅子成熟时节天天晴朗",
+            "B. 梅子成熟时节天天阴雨"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "小溪泛尽却山行",
+          "options": [
+            "A. 乘船到溪尽头再走山路",
+            "B. 走山路到尽头再乘船"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "绿阴不减来时路",
+          "options": [
+            "A. 树荫和来时一样浓密",
+            "B. 树荫比来时少很多"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "添得黄鹂四五声",
+          "options": [
+            "A. 多了几声黄鹂的叫声",
+            "B. 少了几声鸟儿的叫声"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：梅子黄时日（）晴，小溪泛尽却（）行。绿阴不（）来时路，添得黄鹂四（）声。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 旅途轻松愉悦的心情",
+            "B. 旅途疲惫厌烦的心情"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现旅途愉悦的诗句是（）",
+          "options": [
+            "A. 添得黄鹂四五声",
+            "B. 怕得鱼惊不应人"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

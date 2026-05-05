@@ -1,0 +1,163 @@
+{
+  "id": "037",
+  "title": "绝句",
+  "dynasty": "",
+  "author": "",
+  "fullText": "迟日江山丽，春风花草香。泥融飞燕子，沙暖睡鸳鸯。",
+  "sentences": [
+    "迟日江山丽，",
+    "春风花草香。",
+    "泥融飞燕子，",
+    "沙暖睡鸳鸯。"
+  ],
+  "audioUrl": "./audio/reading/037.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/037/1.png",
+    "2": "./images/puzzle/037/2.png",
+    "3": "./images/puzzle/037/3.png",
+    "4": "./images/puzzle/037/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "迟日江山丽",
+        "春风花草香",
+        "泥融飞燕子",
+        "沙暖睡鸳鸯"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首《绝句》的作者是（）",
+          "options": [
+            "A. 杜甫",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“迟日”指的是（）",
+          "options": [
+            "A. 春日",
+            "B. 迟到的太阳"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“泥融”的意思是（）",
+          "options": [
+            "A. 泥土湿润",
+            "B. 泥土坚硬"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "迟日江山丽",
+          "options": [
+            "A. 春日江山格外秀丽",
+            "B. 冬日江山格外萧瑟"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "春风花草香",
+          "options": [
+            "A. 春风吹来花草的香气",
+            "B. 秋风吹来树叶的香气"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "泥融飞燕子",
+          "options": [
+            "A. 泥土湿润燕子飞舞筑巢",
+            "B. 泥土坚硬燕子无法停留"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "沙暖睡鸳鸯",
+          "options": [
+            "A. 沙滩温暖鸳鸯安静睡觉",
+            "B. 沙滩寒冷鸳鸯四处飞舞"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：迟日江山（），春风花草（）。泥融（）燕子，沙暖（）鸳鸯。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 喜爱春日生机勃勃的景色",
+            "B. 怀念冬天的雪景"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现春日生机的诗句是（）",
+          "options": [
+            "A. 泥融飞燕子",
+            "B. 独钓寒江雪"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

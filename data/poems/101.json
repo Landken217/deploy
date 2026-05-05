@@ -1,0 +1,163 @@
+{
+  "id": "101",
+  "title": "马诗",
+  "dynasty": "",
+  "author": "",
+  "fullText": "大漠沙如雪，燕山月似钩。何当金络脑，快走踏清秋。",
+  "sentences": [
+    "大漠沙如雪，",
+    "燕山月似钩。",
+    "何当金络脑，",
+    "快走踏清秋。"
+  ],
+  "audioUrl": "./audio/reading/101.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/101/1.png",
+    "2": "./images/puzzle/101/2.png",
+    "3": "./images/puzzle/101/3.png",
+    "4": "./images/puzzle/101/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "大漠沙如雪",
+        "燕山月似钩",
+        "何当金络脑",
+        "快走踏清秋"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《马诗》作者是（）",
+          "options": [
+            "A. 李贺",
+            "B. 虞世南"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 清"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“钩”指（）",
+          "options": [
+            "A. 弯刀",
+            "B. 钩子"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“金络脑”指（）",
+          "options": [
+            "A. 贵重的马具",
+            "B. 金色的脑袋"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "大漠沙如雪",
+          "options": [
+            "A. 大漠的沙子像雪一样洁白",
+            "B. 大漠的沙子是黄色的"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "燕山月似钩",
+          "options": [
+            "A. 燕山上的月亮像弯刀一样",
+            "B. 月亮像圆盘一样圆"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "何当金络脑",
+          "options": [
+            "A. 何时才能配上贵重的马具",
+            "B. 永远不配马具"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "快走踏清秋",
+          "options": [
+            "A. 在秋高气爽时驰骋疆场",
+            "B. 在春天慢慢散步"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：大漠沙如（），燕山月似（）。何当金络（），快走踏清（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 渴望建功立业、施展才华",
+            "B. 害怕战场、胆小懦弱"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现志向的诗句是（）",
+          "options": [
+            "A. 快走踏清秋",
+            "B. 低头思故乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

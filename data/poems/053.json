@@ -1,0 +1,163 @@
+{
+  "id": "053",
+  "title": "夏日绝句",
+  "dynasty": "",
+  "author": "",
+  "fullText": "生当作人杰，死亦为鬼雄。至今思项羽，不肯过江东。",
+  "sentences": [
+    "生当作人杰，",
+    "死亦为鬼雄。",
+    "至今思项羽，",
+    "不肯过江东。"
+  ],
+  "audioUrl": "./audio/reading/053.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/053/1.png",
+    "2": "./images/puzzle/053/2.png",
+    "3": "./images/puzzle/053/3.png",
+    "4": "./images/puzzle/053/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "生当作人杰",
+        "死亦为鬼雄",
+        "至今思项羽",
+        "不肯过江东"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《夏日绝句》的作者是（）",
+          "options": [
+            "A. 李清照",
+            "B. 辛弃疾"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“人杰”的意思是（）",
+          "options": [
+            "A. 人中豪杰",
+            "B. 普通的人"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“鬼雄”的意思是（）",
+          "options": [
+            "A. 鬼中英雄",
+            "B. 胆小的鬼"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "生当作人杰",
+          "options": [
+            "A. 活着要做人中豪杰",
+            "B. 活着要做普通人"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "死亦为鬼雄",
+          "options": [
+            "B. 死了也要做鬼中英雄",
+            "A. 死了就什么都不是"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "至今思项羽",
+          "options": [
+            "A. 到现在还思念项羽",
+            "B. 到现在还讨厌项羽"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "不肯过江东",
+          "options": [
+            "A. 项羽不肯退回江东",
+            "B. 项羽愿意退回江东"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：生当（）人杰，死亦（）鬼雄。至今（）项羽，不肯（）江东。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 爱国情怀与宁死不屈的气节",
+            "B. 胆小懦弱"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现气节的诗句是（）",
+          "options": [
+            "A. 生当作人杰",
+            "B. 汗滴禾下土"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

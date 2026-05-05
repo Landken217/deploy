@@ -1,0 +1,154 @@
+{
+  "id": "003",
+  "title": "江南",
+  "dynasty": "",
+  "author": "",
+  "fullText": "汉乐府江南可采莲，莲叶何田田。鱼戏莲叶间。鱼戏莲叶东，鱼戏莲叶西，鱼戏莲叶南，鱼戏莲叶北。",
+  "sentences": [
+    "汉乐府",
+    "江南可采莲，",
+    "莲叶何田田。",
+    "鱼戏莲叶间。",
+    "鱼戏莲叶东，",
+    "鱼戏莲叶西，",
+    "鱼戏莲叶南，",
+    "鱼戏莲叶北。"
+  ],
+  "audioUrl": "./audio/reading/003.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/003/1.png",
+    "2": "./images/puzzle/003/2.png",
+    "3": "./images/puzzle/003/3.png",
+    "4": "./images/puzzle/003/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "江南可采莲",
+        "莲叶何田田",
+        "鱼戏莲叶间",
+        "鱼戏莲叶东",
+        "鱼戏莲叶西",
+        "鱼戏莲叶南",
+        "鱼戏莲叶北"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《江南》的体裁是（）",
+          "options": [
+            "A. 唐诗",
+            "B. 汉乐府"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“莲叶何田田”中“田田”的意思是（）",
+          "options": [
+            "A. 田地很多",
+            "B. 荷叶茂盛的样子"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "这首诗描写的季节是（）",
+          "options": [
+            "A. 冬天",
+            "B. 夏天"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "江南可采莲",
+          "options": [
+            "A. 江南可以采摘梅花",
+            "B. 江南可以采摘莲子"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "莲叶何田田",
+          "options": [
+            "A. 荷叶长得稀稀拉拉",
+            "B. 荷叶长得十分茂盛"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "鱼戏莲叶间",
+          "options": [
+            "A. 鸟儿在莲叶间飞翔",
+            "B. 鱼儿在莲叶间玩耍"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：江南可采（），莲叶何（）（）。鱼戏莲叶（）。鱼戏莲叶（），鱼戏莲叶（），鱼戏莲叶（），鱼戏莲叶（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 思念家乡亲人",
+            "B. 喜爱江南荷塘，热爱自然"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现荷塘美景的诗句是（）",
+          "options": [
+            "A. 低头思故乡",
+            "B. 莲叶何田田"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

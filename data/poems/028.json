@@ -1,0 +1,163 @@
+{
+  "id": "028",
+  "title": "望洞庭",
+  "dynasty": "",
+  "author": "",
+  "fullText": "湖光秋月两相和，潭面无风镜未磨。遥望洞庭山水翠，白银盘里一青螺。",
+  "sentences": [
+    "湖光秋月两相和，",
+    "潭面无风镜未磨。",
+    "遥望洞庭山水翠，",
+    "白银盘里一青螺。"
+  ],
+  "audioUrl": "./audio/reading/028.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/028/1.png",
+    "2": "./images/puzzle/028/2.png",
+    "3": "./images/puzzle/028/3.png",
+    "4": "./images/puzzle/028/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "湖光秋月两相和",
+        "潭面无风镜未磨",
+        "遥望洞庭山水翠",
+        "白银盘里一青螺"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《望洞庭》的作者是（）",
+          "options": [
+            "A. 刘禹锡",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“镜未磨”中“磨”的意思是（）",
+          "options": [
+            "A. 打磨",
+            "B. 破碎"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“白银盘”比喻的是（）",
+          "options": [
+            "A. 洞庭湖水面",
+            "B. 白色的盘子"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "湖光秋月两相和",
+          "options": [
+            "A. 湖水月光和谐交融",
+            "B. 湖水阳光相互映衬"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "潭面无风镜未磨",
+          "options": [
+            "A. 湖面有风像打磨的镜子",
+            "B. 湖面无风像没磨的铜镜"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "遥望洞庭山水翠",
+          "options": [
+            "A. 远看洞庭湖山水翠绿",
+            "B. 近看洞庭湖山水枯黄"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "白银盘里一青螺",
+          "options": [
+            "A. 洞庭湖中的君山像青螺",
+            "B. 盘子里装着一只青色海螺"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：湖光秋月两（）和，潭面无风（）未磨。遥望洞庭山（）翠，白银盘里一（）螺。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 赞美洞庭湖的宁静秀美",
+            "B. 思念家乡的亲人"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现洞庭美景的诗句是（）",
+          "options": [
+            "A. 白银盘里一青螺",
+            "B. 粒粒皆辛苦"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

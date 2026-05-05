@@ -1,0 +1,171 @@
+{
+  "id": "057",
+  "title": "清平乐・村居",
+  "dynasty": "",
+  "author": "",
+  "fullText": "茅檐低小，溪上青青草。醉里吴音相媚好，白发谁家翁媪？大儿锄豆溪东，中儿正织鸡笼。最喜小儿亡赖，溪头卧剥莲蓬。",
+  "sentences": [
+    "茅檐低小，",
+    "溪上青青草。",
+    "醉里吴音相媚好，",
+    "白发谁家翁媪？",
+    "大儿锄豆溪东，",
+    "中儿正织鸡笼。",
+    "最喜小儿亡赖，",
+    "溪头卧剥莲蓬。"
+  ],
+  "audioUrl": "./audio/reading/057.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/057/1.png",
+    "2": "./images/puzzle/057/2.png",
+    "3": "./images/puzzle/057/3.png",
+    "4": "./images/puzzle/057/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "茅檐低小",
+        "溪上青青草",
+        "醉里吴音相媚好",
+        "白发谁家翁媪",
+        "大儿锄豆溪东",
+        "中儿正织鸡笼",
+        "最喜小儿亡赖",
+        "溪头卧剥莲蓬"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首词的作者是（）",
+          "options": [
+            "A. 辛弃疾",
+            "B. 苏轼"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 清"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“翁媪”指的是（）",
+          "options": [
+            "A. 老翁和老妇",
+            "B. 年轻人"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“亡赖”的意思是（）",
+          "options": [
+            "A. 顽皮、淘气",
+            "B. 不务正业"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "茅檐低小，溪上青青草",
+          "options": [
+            "A. 茅屋矮小，溪边青草",
+            "B. 高楼高大，路边鲜花"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "醉里吴音相媚好",
+          "options": [
+            "A. 吴地方言温柔好听",
+            "B. 大声说话很吵闹"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "大儿锄豆溪东",
+          "options": [
+            "A. 大儿子在溪东锄豆",
+            "B. 大儿子在溪边玩耍"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "最喜小儿亡赖",
+          "options": [
+            "A. 最喜欢顽皮的小儿子",
+            "B. 最讨厌小儿子"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：茅檐低（），溪上青青（）。醉里吴音相媚（），白发谁家翁（）。大儿锄豆溪（），中儿正织鸡（）。最喜小儿亡（），溪头卧剥莲（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首词表达的情感是（）",
+          "options": [
+            "A. 喜爱田园生活的温馨美好",
+            "B. 讨厌乡村生活"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现温馨的诗句是（）",
+          "options": [
+            "A. 溪头卧剥莲蓬",
+            "B. 粒粒皆辛苦"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

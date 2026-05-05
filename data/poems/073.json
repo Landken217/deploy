@@ -1,0 +1,163 @@
+{
+  "id": "073",
+  "title": "渔歌子",
+  "dynasty": "",
+  "author": "",
+  "fullText": "西塞山前白鹭飞，桃花流水鳜鱼肥。青箬笠，绿蓑衣，斜风细雨不须归。",
+  "sentences": [
+    "西塞山前白鹭飞，",
+    "桃花流水鳜鱼肥。",
+    "青箬笠，绿蓑衣，",
+    "斜风细雨不须归。"
+  ],
+  "audioUrl": "./audio/reading/073.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/073/1.png",
+    "2": "./images/puzzle/073/2.png",
+    "3": "./images/puzzle/073/3.png",
+    "4": "./images/puzzle/073/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "西塞山前白鹭飞",
+        "桃花流水鳜鱼肥",
+        "青箬笠，绿蓑衣",
+        "斜风细雨不须归"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《渔歌子》作者是（）",
+          "options": [
+            "A. 张志和",
+            "B. 韦应物"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 明"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“箬笠”指的是（）",
+          "options": [
+            "A. 斗笠",
+            "B. 帽子"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“不须归”的意思是（）",
+          "options": [
+            "A. 不必回家",
+            "B. 必须回家"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "西塞山前白鹭飞",
+          "options": [
+            "A. 西塞山前白鹭自由飞翔",
+            "B. 西塞山前乌鸦飞翔"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "桃花流水鳜鱼肥",
+          "options": [
+            "A. 桃花盛开水流潺潺，鳜鱼肥美",
+            "B. 冬天雪花飘落，鱼儿瘦小"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "青箬笠，绿蓑衣",
+          "options": [
+            "A. 头戴斗笠身披蓑衣",
+            "B. 穿雨衣戴雨帽"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "斜风细雨不须归",
+          "options": [
+            "A. 斜风细雨不必回家",
+            "B. 大雨倾盆赶紧回家"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：西塞山前白（）飞，桃花流水鳜鱼（）。青箬（），绿蓑（），斜风细雨不须（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达诗人（）",
+          "options": [
+            "A. 热爱自然、悠闲自在",
+            "B. 向往官场生活"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现悠闲自在的诗句是（）",
+          "options": [
+            "A. 斜风细雨不须归",
+            "B. 低头思故乡"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

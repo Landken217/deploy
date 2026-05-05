@@ -1,0 +1,163 @@
+{
+  "id": "049",
+  "title": "雪梅",
+  "dynasty": "",
+  "author": "",
+  "fullText": "梅雪争春未肯降，骚人阁笔费评章。梅须逊雪三分白，雪却输梅一段香。",
+  "sentences": [
+    "梅雪争春未肯降，",
+    "骚人阁笔费评章。",
+    "梅须逊雪三分白，",
+    "雪却输梅一段香。"
+  ],
+  "audioUrl": "./audio/reading/049.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/049/1.png",
+    "2": "./images/puzzle/049/2.png",
+    "3": "./images/puzzle/049/3.png",
+    "4": "./images/puzzle/049/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "梅雪争春未肯降",
+        "骚人阁笔费评章",
+        "梅须逊雪三分白",
+        "雪却输梅一段香"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《雪梅》的作者是（）",
+          "options": [
+            "A. 卢钺",
+            "B. 杨万里"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“降”的意思是（）",
+          "options": [
+            "A. 服输",
+            "B. 降落"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“逊”的意思是（）",
+          "options": [
+            "A. 不及、比不上",
+            "B. 谦虚"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "梅雪争春未肯降",
+          "options": [
+            "A. 梅花和雪花争春不肯服输",
+            "B. 梅花和雪花和平相处"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "骚人阁笔费评章",
+          "options": [
+            "A. 诗人放下笔难以评判",
+            "B. 诗人拿起笔轻松评判"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "梅须逊雪三分白",
+          "options": [
+            "A. 梅花比雪白三分",
+            "B. 梅花比不上雪白三分"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "雪却输梅一段香",
+          "options": [
+            "A. 雪比不上梅花香",
+            "B. 雪比梅花香"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：梅雪争春未肯（），骚人阁笔费评（）。梅须逊雪三（）白，雪却输梅一（）香。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗告诉我们（）",
+          "options": [
+            "A. 万物各有长短，要取长补短",
+            "B. 梅花比雪花更好"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现哲理的诗句是（）",
+          "options": [
+            "A. 梅须逊雪三分白",
+            "B. 春风吹又生"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

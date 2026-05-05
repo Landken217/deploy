@@ -1,0 +1,163 @@
+{
+  "id": "035",
+  "title": "饮湖上初晴后雨",
+  "dynasty": "",
+  "author": "",
+  "fullText": "水光潋滟晴方好，山色空蒙雨亦奇。欲把西湖比西子，淡妆浓抹总相宜。",
+  "sentences": [
+    "水光潋滟晴方好，",
+    "山色空蒙雨亦奇。",
+    "欲把西湖比西子，",
+    "淡妆浓抹总相宜。"
+  ],
+  "audioUrl": "./audio/reading/035.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/035/1.png",
+    "2": "./images/puzzle/035/2.png",
+    "3": "./images/puzzle/035/3.png",
+    "4": "./images/puzzle/035/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "水光潋滟晴方好",
+        "山色空蒙雨亦奇",
+        "欲把西湖比西子",
+        "淡妆浓抹总相宜"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "这首诗的作者是（）",
+          "options": [
+            "A. 苏轼",
+            "B. 王安石"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“西子”指的是（）",
+          "options": [
+            "A. 西施",
+            "B. 女子"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“相宜”的意思是（）",
+          "options": [
+            "A. 合适、美丽",
+            "B. 奇怪"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "水光潋滟晴方好",
+          "options": [
+            "A. 晴天西湖波光闪闪很美",
+            "B. 雨天西湖景色很美"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "山色空蒙雨亦奇",
+          "options": [
+            "A. 雨天山色朦胧很奇妙",
+            "B. 晴天山色清晰很普通"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "欲把西湖比西子",
+          "options": [
+            "A. 想把西湖比作美女西施",
+            "B. 想把西湖比作大海"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "淡妆浓抹总相宜",
+          "options": [
+            "A. 无论晴雨都十分美丽",
+            "B. 只有晴天才美丽"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：水光潋滟晴（）好，山色空蒙雨（）奇。欲把西湖比（）子，淡妆浓抹总（）宜。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 赞美西湖晴雨皆美的景色",
+            "B. 讨厌雨天的潮湿"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现西湖美景的诗句是（）",
+          "options": [
+            "A. 欲把西湖比西子",
+            "B. 汗滴禾下土"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

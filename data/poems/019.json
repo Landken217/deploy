@@ -1,0 +1,163 @@
+{
+  "id": "019",
+  "title": "夜宿山寺",
+  "dynasty": "",
+  "author": "",
+  "fullText": "危楼高百尺，手可摘星辰。不敢高声语，恐惊天上人。",
+  "sentences": [
+    "危楼高百尺，",
+    "手可摘星辰。",
+    "不敢高声语，",
+    "恐惊天上人。"
+  ],
+  "audioUrl": "./audio/reading/019.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/019/1.png",
+    "2": "./images/puzzle/019/2.png",
+    "3": "./images/puzzle/019/3.png",
+    "4": "./images/puzzle/019/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "危楼高百尺",
+        "手可摘星辰",
+        "不敢高声语",
+        "恐惊天上人"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《夜宿山寺》的作者是（）",
+          "options": [
+            "A. 白居易",
+            "B. 李白"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“危楼”的意思是（）",
+          "options": [
+            "A. 危险的楼",
+            "B. 高楼"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“恐惊”的意思是（）",
+          "options": [
+            "A. 想要惊动",
+            "B. 害怕惊动"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "危楼高百尺",
+          "options": [
+            "A. 矮楼只有一尺高，十分矮小",
+            "B. 高楼有百尺高，十分高大"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "手可摘星辰",
+          "options": [
+            "A. 伸手能摘下树上的果子",
+            "B. 伸手好像能摘下星星"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "不敢高声语",
+          "options": [
+            "A. 不敢小声说话",
+            "B. 不敢大声说话"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "恐惊天上人",
+          "options": [
+            "A. 害怕惊动地上的行人",
+            "B. 害怕惊动天上的仙人"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：危楼（）百尺，手可（）星辰。不敢（）声语，恐惊（）上人。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 害怕住在高处",
+            "B. 赞美山寺的高耸和夜空的神奇"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现山寺高耸的诗句是（）",
+          "options": [
+            "A. 远上寒山石径斜",
+            "B. 危楼高百尺，手可摘星辰"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "103",
+  "title": "竹石",
+  "dynasty": "",
+  "author": "",
+  "fullText": "咬定青山不放松，立根原在破岩中。千磨万击还坚劲，任尔东西南北风。",
+  "sentences": [
+    "咬定青山不放松，",
+    "立根原在破岩中。",
+    "千磨万击还坚劲，",
+    "任尔东西南北风。"
+  ],
+  "audioUrl": "./audio/reading/103.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/103/1.png",
+    "2": "./images/puzzle/103/2.png",
+    "3": "./images/puzzle/103/3.png",
+    "4": "./images/puzzle/103/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "咬定青山不放松",
+        "立根原在破岩中",
+        "千磨万击还坚劲",
+        "任尔东西南北风"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《竹石》作者是（）",
+          "options": [
+            "A. 郑燮",
+            "B. 唐寅"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 清",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“咬定”指（）",
+          "options": [
+            "A. 紧紧扎根",
+            "B. 用嘴咬"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“坚劲”指（）",
+          "options": [
+            "A. 坚韧挺拔",
+            "B. 有力气"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "咬定青山不放松",
+          "options": [
+            "A. 竹子紧紧扎根青山，绝不放松",
+            "B. 竹子扎根不深，容易摇晃"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "立根原在破岩中",
+          "options": [
+            "A. 原本扎根在破裂的岩石中",
+            "B. 扎根在肥沃的泥土里"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "千磨万击还坚劲",
+          "options": [
+            "A. 历经无数磨难打击，依然坚韧挺拔",
+            "B. 历经磨难，变得脆弱"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "任尔东西南北风",
+          "options": [
+            "A. 任凭你刮东西南北风",
+            "B. 害怕风吹雨打"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：咬定青山不松（），立根原在破岩（）。千磨万击还坚（），任尔东西南北（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗赞颂竹子（）",
+          "options": [
+            "A. 顽强坚韧、不屈不挠的品格",
+            "B. 脆弱不堪、容易折断"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现品格的诗句是（）",
+          "options": [
+            "A. 千磨万击还坚劲",
+            "B. 粒粒皆辛苦"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

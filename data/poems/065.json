@@ -1,0 +1,163 @@
+{
+  "id": "065",
+  "title": "蝉",
+  "dynasty": "",
+  "author": "",
+  "fullText": "垂緌饮清露，流响出疏桐。居高声自远，非是藉秋风。",
+  "sentences": [
+    "垂緌饮清露，",
+    "流响出疏桐。",
+    "居高声自远，",
+    "非是藉秋风。"
+  ],
+  "audioUrl": "./audio/reading/065.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/065/1.png",
+    "2": "./images/puzzle/065/2.png",
+    "3": "./images/puzzle/065/3.png",
+    "4": "./images/puzzle/065/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "垂緌饮清露",
+        "流响出疏桐",
+        "居高声自远",
+        "非是藉秋风"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《蝉》的作者是（）",
+          "options": [
+            "A. 虞世南",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 宋",
+            "B. 唐"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“藉”的意思是（）",
+          "options": [
+            "A. 凭借",
+            "B. 稻草"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“疏桐”指的是（）",
+          "options": [
+            "A. 稀疏的梧桐",
+            "B. 茂密的松树"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "垂緌饮清露",
+          "options": [
+            "A. 蝉垂下触角吸食清甜露水",
+            "B. 蝴蝶吸食花蜜"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "流响出疏桐",
+          "options": [
+            "A. 蝉鸣声从梧桐间传出",
+            "B. 琴声从屋里传出"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "居高声自远",
+          "options": [
+            "A. 身处高处声音自然传远",
+            "B. 声音大所以传得远"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "非是藉秋风",
+          "options": [
+            "A. 并不是依靠秋风传送",
+            "B. 是依靠秋风传送"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：垂緌饮（）露，流响出（）桐。居高声自（），非是（）秋风。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗赞美蝉（）",
+          "options": [
+            "A. 品格高洁、不攀附权贵",
+            "B. 声音响亮"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现高洁品格的诗句是（）",
+          "options": [
+            "A. 非是藉秋风",
+            "B. 床前明月光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

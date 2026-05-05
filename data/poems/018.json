@@ -1,0 +1,170 @@
+{
+  "id": "018",
+  "title": "敕勒歌",
+  "dynasty": "",
+  "author": "",
+  "fullText": "北朝民歌敕勒川，阴山下。天似穹庐，笼盖四野。天苍苍，野茫茫，风吹草低见牛羊。",
+  "sentences": [
+    "北朝民歌",
+    "敕勒川，",
+    "阴山下。",
+    "天似穹庐，",
+    "笼盖四野。",
+    "天苍苍，",
+    "野茫茫，",
+    "风吹草低见牛羊。"
+  ],
+  "audioUrl": "./audio/reading/018.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/018/1.png",
+    "2": "./images/puzzle/018/2.png",
+    "3": "./images/puzzle/018/3.png",
+    "4": "./images/puzzle/018/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "敕勒川",
+        "阴山下",
+        "天似穹庐",
+        "笼盖四野",
+        "天苍苍",
+        "野茫茫",
+        "风吹草低见牛羊"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《敕勒歌》的体裁是（）",
+          "options": [
+            "A. 唐诗",
+            "B. 北朝民歌"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“穹庐”的意思是（）",
+          "options": [
+            "A. 方形的房屋",
+            "B. 圆顶的帐篷"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“见牛羊”中“见”的意思是（）",
+          "options": [
+            "A. 看见",
+            "B. 显现、露出"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "这首诗描写的是（）",
+          "options": [
+            "A. 山林风光",
+            "B. 草原风光"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "敕勒川，阴山下",
+          "options": [
+            "A. 敕勒族生活的山林在阴山脚下",
+            "B. 敕勒族生活的平原在阴山脚下"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "天似穹庐，笼盖四野",
+          "options": [
+            "A. 天空像方形房屋，笼罩着四方大地",
+            "B. 天空像圆顶帐篷，笼罩着四方大地"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "天苍苍，野茫茫",
+          "options": [
+            "A. 天空灰暗，草原狭窄",
+            "B. 天空湛蓝，草原辽阔无边"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "风吹草低见牛羊",
+          "options": [
+            "A. 风吹过，草长高了，遮住牛羊",
+            "B. 风吹过，草弯下腰，露出牛羊"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：敕勒（），阴山（）。天似（）庐，笼盖四（）。天苍（），野茫（），风吹草低（）牛羊。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 思念家乡的村庄",
+            "B. 热爱草原的辽阔壮美"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "体现草原辽阔的诗句是（）",
+          "options": [
+            "A. 大漠孤烟直",
+            "B. 天苍苍，野茫茫"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

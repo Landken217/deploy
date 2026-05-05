@@ -1,0 +1,167 @@
+{
+  "id": "072",
+  "title": "长相思",
+  "dynasty": "",
+  "author": "",
+  "fullText": "山一程，水一程，身向榆关那畔行，夜深千帐灯。风一更，雪一更，聒碎乡心梦不成，故园无此声。",
+  "sentences": [
+    "山一程，水一程，",
+    "身向榆关那畔行，",
+    "夜深千帐灯。",
+    "风一更，雪一更，",
+    "聒碎乡心梦不成，",
+    "故园无此声。"
+  ],
+  "audioUrl": "./audio/reading/072.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/072/1.png",
+    "2": "./images/puzzle/072/2.png",
+    "3": "./images/puzzle/072/3.png",
+    "4": "./images/puzzle/072/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "山一程，水一程",
+        "身向榆关那畔行",
+        "夜深千帐灯",
+        "风一更，雪一更",
+        "聒碎乡心梦不成",
+        "故园无此声"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《长相思》作者是（）",
+          "options": [
+            "A. 纳兰性德",
+            "B. 李白"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 清",
+            "B. 宋"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "“聒”的意思是（）",
+          "options": [
+            "A. 声音嘈杂",
+            "B. 安静"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“故园”指的是（）",
+          "options": [
+            "A. 家乡",
+            "B. 旧院子"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "山一程，水一程，身向榆关那畔行",
+          "options": [
+            "A. 跋山涉水向山海关进发",
+            "B. 在家乡悠闲散步"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "夜深千帐灯",
+          "options": [
+            "A. 深夜军营帐篷灯火通明",
+            "B. 深夜屋里点着灯"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "风一更，雪一更，聒碎乡心梦不成",
+          "options": [
+            "A. 风雪交加，嘈杂声碎了思乡梦",
+            "B. 风平浪静，睡得很香"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "故园无此声",
+          "options": [
+            "A. 家乡没有这样的风雪声",
+            "B. 家乡也有这样的声音"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：山一（），水一（），身向榆关那畔（），夜深千帐（）。风一（），雪一（），聒碎乡心梦不（），故园无此（）。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首词表达词人（）",
+          "options": [
+            "A. 风雪途中的思乡之情",
+            "B. 喜欢军旅生活"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现思乡的诗句是（）",
+          "options": [
+            "A. 聒碎乡心梦不成",
+            "B. 粒粒皆辛苦"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}

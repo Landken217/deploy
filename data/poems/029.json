@@ -1,0 +1,163 @@
+{
+  "id": "029",
+  "title": "山行",
+  "dynasty": "",
+  "author": "",
+  "fullText": "远上寒山石径斜，白云生处有人家。停车坐爱枫林晚，霜叶红于二月花。",
+  "sentences": [
+    "远上寒山石径斜，",
+    "白云生处有人家。",
+    "停车坐爱枫林晚，",
+    "霜叶红于二月花。"
+  ],
+  "audioUrl": "./audio/reading/029.mp3",
+  "puzzleImages": {
+    "1": "./images/puzzle/029/1.png",
+    "2": "./images/puzzle/029/2.png",
+    "3": "./images/puzzle/029/3.png",
+    "4": "./images/puzzle/029/4.png"
+  },
+  "modules": {
+    "m1": {
+      "name": "诗韵朗读",
+      "score": 15,
+      "description": "听AI朗读，跟读练习"
+    },
+    "m2": {
+      "name": "诗句排序",
+      "score": 15,
+      "description": "将打乱的诗句拖拽到正确的位置",
+      "correctOrder": [
+        "远上寒山石径斜",
+        "白云生处有人家",
+        "停车坐爱枫林晚",
+        "霜叶红于二月花"
+      ]
+    },
+    "m3": {
+      "name": "诗典辨析",
+      "score": 10,
+      "description": "选择题，考验你对诗人和诗句的理解",
+      "questions": [
+        {
+          "question": "《山行》的作者是（）",
+          "options": [
+            "A. 杜甫",
+            "B. 杜牧"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "作者所处朝代是（）",
+          "options": [
+            "A. 唐",
+            "B. 明"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“坐爱”中“坐”的意思是（）",
+          "options": [
+            "A. 因为",
+            "B. 坐下"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "“霜叶”指的是（）",
+          "options": [
+            "A. 枫叶",
+            "B. 树叶"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "m4": {
+      "name": "诗意速判",
+      "score": 10,
+      "description": "判断每句诗的正确解释",
+      "questions": [
+        {
+          "question": "远上寒山石径斜",
+          "options": [
+            "A. 远处山间石头小路弯曲",
+            "B. 远处平原小路笔直"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "白云生处有人家",
+          "options": [
+            "A. 白云升起的地方有房屋",
+            "B. 白云下面没有人家"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "停车坐爱枫林晚",
+          "options": [
+            "A. 停车因为喜爱傍晚枫林",
+            "B. 停车因为害怕夜晚山路"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "霜叶红于二月花",
+          "options": [
+            "A. 枫叶比春天的花还红",
+            "B. 枫叶没有春天的花红"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m5": {
+      "name": "诗趣背诵",
+      "score": 15,
+      "description": "看提示，背诵全诗",
+      "blanks": [
+        {
+          "position": 0,
+          "answer": "挖字词"
+        }
+      ],
+      "template": "（挖字词）：远上寒山（）径斜，白云（）处有人家。停车（）爱枫林晚，霜叶（）于二月花。"
+    },
+    "m6": {
+      "name": "诗画拼图",
+      "score": 15,
+      "description": "拖动拼图块，还原诗中美景",
+      "gridSize": 2
+    },
+    "m7": {
+      "name": "诗情感悟",
+      "score": 10,
+      "description": "感受诗人的情感",
+      "questions": [
+        {
+          "question": "这首诗表达的情感是（）",
+          "options": [
+            "A. 喜爱秋日枫林的美景",
+            "B. 讨厌秋天的寒冷"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "体现喜爱枫林的诗句是（）",
+          "options": [
+            "A. 停车坐爱枫林晚",
+            "B. 春眠不觉晓"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    "m8": {
+      "name": "诗乐吟诵",
+      "score": 10,
+      "description": "跟着古风音乐，有感情地朗诵全诗",
+      "bgmUrl": "./audio/bgm.mp3"
+    }
+  }
+}
